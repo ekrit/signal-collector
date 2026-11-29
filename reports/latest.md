@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-11-28 20:13 UTC · 5209 tracked signals · 115 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
+_Last updated 2026-11-29 07:37 UTC · 5167 tracked signals · 115 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 238 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 3 | $40.0k | 30 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 20 |
-| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 6 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 3 | $8.0k | 18 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 237 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 3 | $40.0k | 27 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 22 |
+| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 3 | $8.0k | 19 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 19 |
 | [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 13 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 13 | $3.9k | 28 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 12 |
-| [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 1 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 16 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 13 | $3.9k | 29 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 13 |
+| [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 3 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 15 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -163,19 +163,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Atomic Layer Deposition Market to Reach USD 8.76 Billion by 2035 - openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDhoTVZXNmE1cnZlemY5d2tfSkVZNVhKSDVKNmVjTjNWMkpONWxXbWVSZHZKWVIwanExb0c3czFleVB4RDc5a2JTZkh3OUNOT1BoNjVsazlVLU1CenBhalpWOTNCb1hScWQ2WlRwWVFhdTZNTUtIS1VBY0NvUWFRX25yZTRXRWg0TndtOTdZWG94aV9RMXc1YUtCWXZ5Yi15alE?oc=5) (2026-11-27)
 
 **E-commerce & creator tooling**
+- [Kids Underwear Set Market To 2035: Premium Comfort and Sustainability Drive Forward Growth - News and Statistics - Inde…](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYy0tNGtGcUZJNWNvR0owZDJXNm5KMHZvWnRtS2tSUlU0YWFOakdiTng1WlFHbk1ObkJOdkZadnFNRkpGTlVSOFNhWlppTTdVUERTbXZzeW5aQlE1OTBrdE1PX1I2ZlNDUVVlVG01MmdZeTJlbXI2MjJCcHA2RkF5NTkyR2xWMlVZcTl1ZENoUy1CUldEV2hLOWJhOTFnMnFTVV93STJGcFJjY3c2dk13ZHB2LXNDQVd0MF9xUDBOMzdHMDE5ZHQ4WUx6eDdZOHN1Rnc?oc=5) (2026-11-28)
+- [Mobile Robot Base Units Market To 2035: Warehouse Automation Fuels 14–18% CAGR - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDBrckF0ZHdGVGpVNEZyNHdqNDFUODhOZTV3azlLUVdibG90S1FtV0w2Sk5CdjBFclhPMGxtUGxKR0dNOTR1SEs0VWxMVEdrVktsN0pUanQ5czNndERGZ0FWeDdBTV8yQ1pESWdKQVBSS0ltSXR3dzRhRWxmcVBaUEFES2xlNkdaMlFwbnRZcl9KZmV3anBxWmtodXlSVXpUZmRlNlVLN2pZWFBMbFBxai14NFIzZkFBY3MtdFZyeXM?oc=5) (2026-11-28)
 - [Beta-Glucan Polysaccharide Market To 2035: Immune-Health Demand Supports 8–10% CAGR - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkpMUlBVeDhMN2IxZmFjNDNZWVBBMzByU0J0YWRLMDkyVWQyQjUzSEFwRFJvSkJZUUdTQy1MUDBnbl9GX05LcG1seUJqNVZwVWdHRkJhRkVLOVB5aExVblp1blJycTFfaTFFMU85dUt2NmVtbDdHektaMElOQjNoN2tydEhoc08tVDFFTUNwNUQ2X1pGdzdydF84dHZWZjVxNjl3dmtGWWJ6a2lob0Rkbm81TzM2SVpwQ0ZtUWxNc2liOGM?oc=5) (2026-11-28)
-- [Shopify vs. Wix.com: Which E-Commerce Stock Holds the Advantage Currently? - RS Web Solutions](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2k4WUVqYWE0TEc5SVF0azU2alZ3Mk9JenV0MmFCd3NVLWxCSU1pZXhjSUs5R0QtZEdwVFk5aHlRVlE3WUM3RHpXMWw2bVl2UlZGeUdwWHZqSEJ3NXpxSmpwSEdpRWJHX21XTERPUWhSVGl3TG5HTFN0N21xZUw4T0NhWW5KRjkzT0M2ZjNBZmxDbWdNRlYtVUdjcE9HVGlTMWdBcVZ3?oc=5) (2026-11-28)
-- [Concrete Densifier Coatings Market To 2035: Infrastructure Renewal and Warehouse Floors Support 4–6% CAGR - News and St…](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYVZNNnRkN0dZSk1MZ1RIdkhNcVE1OGpFX1Z6RHVFQzY2ODlBNGFySjdLVzV4Zkg2cHRfWHNVNU1LMFp4SDM1Ul9nWmgzQlg4M3daWjNFYmZibTltRU42VWc1bnh1dWxSajU1MTFIRnM2Y0t2OEFoa2hhazU5ZXpmc0pOY1Y4Nkw5OUN5RjJlaVJZZ1dPRlZyODR2R3JJT2pid2VjcWlFUGJlc3B3ellmYWducldOLXpMTTZKQTNsZ0ZSMFh4NGR4dW1GdnZxcjlNY3IxZE1zdXNuTWJxd2FwQ3dtbw?oc=5) (2026-11-28)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 41 | ok |
-| hackernews | 275 | ok |
-| rss | 67 | ok |
-| google_news | 113 | ok |
-| devto | 399 | ok |
+| producthunt | 42 | ok |
+| rss | 70 | ok |
+| hackernews | 283 | ok |
+| google_news | 105 | ok |
+| devto | 397 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -184,8 +184,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 23,
-  "not_modified": 23,
+  "ok": 11,
+  "not_modified": 35,
   "retries": 0,
   "errors": {}
  },
@@ -197,13 +197,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 6,
+  "requests": 2,
   "ok": 1,
-  "not_modified": 0,
-  "retries": 4,
-  "errors": {
-   "502": 5
-  }
+  "not_modified": 1,
+  "retries": 0,
+  "errors": {}
  },
  "medium.com": {
   "requests": 5,
@@ -227,14 +225,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 54,
+  "requests": 56,
   "ok": 0,
   "not_modified": 0,
-  "retries": 40,
+  "retries": 42,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 49
+   "429": 51
   }
  }
 }
