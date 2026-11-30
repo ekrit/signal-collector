@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-11-29 20:39 UTC · 5139 tracked signals · 115 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 21 new this run_
+_Last updated 2026-11-30 08:34 UTC · 5122 tracked signals · 116 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 49 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 230 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 3 | $40.0k | 25 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 22 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 253 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 3 | $40.0k | 28 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 23 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 3 | $8.0k | 22 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 15 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 13 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 3 | $8.0k | 24 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 11 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 16 |
 | [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 13 | $3.9k | 26 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 15 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 17 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 3 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 14 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 13 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -119,22 +119,22 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 ## Latest market intelligence
 
 **AI agents & workflow automation**
+- [Robotic Process Automation (RPA) Market to Reach US$ 83.11 - openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0N0RmkwakJBSmdqSEJNZkZWckJMdVZaelVyX2ZVa1VLalI0b0p4QTlrZE9uYTdoTHgxRms0REdHTmpPMU5lQXNta3IwUHlWUHY3TnJiRVRnTEVxZXhwT3p1Rm9icy1nOEp0UVV3bE4tU0tnMGZ5SUtlNFQ4TGJDZWpwN1EtX05hV183ckRneFdQeU9EZ1E?oc=5) (2026-11-30)
+- [Agentic Manufacturing Platform Market to Hit USD 56.19 Billion - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxObm14VWFPSkRLVjdSMmdQc0M3NTFoemVxdUItRDItZmpkY2pWZE9qR1JqX0lYcVpJY3dsZEZ6Q1A3b3JEVU5QWmpaaUt5OHRQOWhacDJ1eG92UUtvSUE2SUNtNTNfcE5LV3ROVDFDX25wRnhqbDRMcnRKR2VpMHk1U0FQanFDZGprMHJ2YTJ0cFJheTBSNHJ5WFRaQUJUa00?oc=5) (2026-11-30)
 - [Forecast Indicates Petrochemical Feedstock Market Will Grow at a 4.6% CAGR Through 2030 - openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1FGaUFMUGVCcHpxMlltUEs4NUVyeW1qMHRlcTE3Q0kwaUJWbE03SWRjdzgwMllhaVpnUGRPczBnMXNXS2J4Wno5UzFRbURsZ2FKZHRRZTlJa3dra3YwNC1OUEpGd05VWFQxUkZYY3ZZbjRsbzEzdVNhbXpxMFZoTTUteHRrem1LU2d2R2wyc3Q3UFdYY3NSM1JxTQ?oc=5) (2026-11-27)
-- [Agentic AI Tools Market Outlook 2027: Why AI Agents Will Become Mandatory Colleagues in Every Office - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1FkZVZwMlpHblJnYW4tYms1cU1kT0dUdzJxWGZ2WUgyVXJ6b0gwUHp5aUlGbEJHbXc3VDBKc3R1dV8zYmFiVTE3a0xFbDRJQU5ULVVJNGZfb2VXREhHUzI1c3lwR2RkVGVELVdqbndja2ZrSS01eXhyN0I3OTYxczROa2dwMnRaRWhKandEVHRRaHRtVkI1UHFnbUVtbGM?oc=5) (2026-11-27)
-- [The Privileged Identity Management Market is Expected to Grow at a CAGR of 24.8% Through 2030 - openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOU245bkVRcW40RE01czZaTlFlVVJPd0VtVGk1STRnS0NTV0hqTXd1QmhmNC1TeUxkMjFTRHllNEpobkVsWW4wSDhyT2p3LU1Eb3lHeXU2ZlJ5Y1hsU3I0RXVwZzhENzNiZlFLeXpiT3RVTGVXaWVrVU1JWjJnWjF0Sk4tSWdWTXpUUEo1OWZPOGFqXzBMX3lnRF9GcTFDQQ?oc=5) (2026-11-27)
 
 **Vertical AI SaaS (industry-specific AI tools)**
 - [Modulate raises $25M for native AI-based frontier audio - SaasRise](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjA3QkUxSzU4SHVmY1JjbWhEVE15WVVQM1RYQ3lmM24wc25xaFJCdnRvRW1odFZnX3V2djFGd3BBTkFZU3Q0ckdxYXZuejg3QWFLUC16c0VaYS15MjFNRGZqY0pGRERfTmRkcjZhT2tUY1Z0M1pEb3lHN2QwUkUtX3l0cVFEdzVfUkU5eVJqdXhqenhtaHB4Z242eXBKVEs1aTgxelQxdnJFeEpVOEZmOWZTbTFtWDZzX2wwcG00dw?oc=5) (2026-09-28)
 
 **Healthcare AI & digital health**
+- [AI-Powered Clinical Decision Support Systems Market to Hit USD - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlV3c01uTEo2UnY5OFkxTlNGWTdUUVhEOHZobVQwNFpsS1k4UHJpd2NOYnpIT0g4SFl3LWpEQ3FIajM3R1hzNmVBYWRyZHJ0MkJydUdTU1lyUnBybFRqME5XclZrQ0NXSlVkN3lNSU1qak5CWmtPVFhFTW5JMDlmanRHakFsUGV5dDQ1QjlhcjZLWElVQ1lxUVY1RHlnNjg?oc=5) (2026-11-30)
 - [AI in healthcare market to cross USD 1,078.42B - Medical Buyer](https://news.google.com/rss/articles/CBMifkFVX3lxTE9aeVNRUzhKY2dpV2pNZFVjWUpDc29BZ21GalBWRnkyUW16b3NLaFlqdTBIaUJVdzNCYlBLeWdJYjJUd2Zwb082S3MtRUNoLUVaSWctaTIwdTJqUU5KVFBrYUZrbEpFYVpJRWxhbWRoeVAzUkRkNldGSkJuaG9fdw?oc=5) (2026-11-28)
 - [AI in Healthcare Market to Reach US$ 1,078.42 Billion by 2034 at 45.3% CAGR, as Generative AI Transforms Healthcare Del…](https://news.google.com/rss/articles/CBMilAFBVV95cUxONzg1ZTRpVWttaEN5SV9JaWM3Rk1oV0xfaEd1SVl5bXlVbHV6THk1aThnelg2Vl8zVVE4YzJJalFCcHFnRzlSQTFRTTNscjM2Z3dVdXNscmFqX0NXeVFlRzRNNnk2bVNSTGlvQTMxME9HaTBVTm9PclE1cWJzUm4tb0FhbUlvUkw4bHJWZjRDcGt3R3o4?oc=5) (2026-11-26)
-- [Algorithmic Clinical Audit Trail Market Competitive Analysis: - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnIycDFaZ1RqUTZSZzM2OHd6N1N6Zm1SNGtIVWppMk9FeDM4R1VlcDRxRTBuNnpsamZubEhrNUxjbWN1QnFYOXB4Z0RHcjV1Wlc3Snc2NzMtN016amdsUTRNX09QV0NVZFpSN0VDWWtKdS1vNFRwYXM3VmVVMGltSUdqSmJZTW9hdEVZYzhCWjlDVHFHejlsT2xaRmw?oc=5) (2026-11-25)
 
 **AI in education & e-learning**
+- [AI Developer and Teaching Kits Market Evolution: Powering Hands-On AI Learning and Scalable Skills Development - openPR…](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkNtbjMxXzBTaFZWOGRCZF8xS2V0UWtEdTI3YzJmSlQ3aHN3SGlYaGMta3VBUEtjZjdHZlhfMlkzV0wwV1BDQ0g0MFpGNkhJTDhTckJrWXd4YVdYTzk1WjJIc21CWU1mZUJuQVFYd3ZxWXZiWTlSSXRCSXAwWXNqekU5MVRrZVhER0d2OTJmcVJ3MDlDQXZB?oc=5) (2026-11-30)
 - [🎮🤖 Asia-Pacific Game-Based Learning with AI - openPR.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNEZoMGQ4MExMVzN6cHlzLWhsZXVZTVVGbUFoazB2ZWZfMkFmbzFQNE1ad1Y2NEVYcm1LazJtakI0cE1yTXM4eWhrLVBuYW9Jd1ZlWldGbVh0cmFBNXViTXMza1NWcHFjRDBpSWFydmhETkFvUnR0Y0lXalF6aDNPdi13?oc=5) (2026-11-26)
 - [Net Zero-as-a-Service Market to Reach USD 96.0 Billion by 2036 as - openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPX3ZPWEhiXy1YcWtZQUluRnRXMWtuTFBlRW4wQWo1bjd1M3pXQWNNcm9WeGpzeWpaeU9VMFQ3aUFDV3ZqU2xVa0NNV1p5N3d5LVpRSndXQVlOdW9lb3c4VFk4WTctbURYSUgzdE1yeW9nSmItWHM3cXlOQ1NacFlqRElIaE9iaUI2U0RRY1l0WkhnRFF4cmdPNFZGMnJldVRCS3Iw?oc=5) (2026-11-26)
-- [Insurance Marketing Statistics By Market Growth And Region (2026) - TechnoTrenz](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRTmVMa3NLUlpIeEwwOXVCWlN4TXNSb2QtemFGSW5WWGhHZG5HcDYxS3hZZks1TWRaQnd3UVNNb1B3X3YwTTNjeWM5UGQ2a1gxelZfZ25RcHp6UXBLWnlmWDNkOXo4QQ?oc=5) (2026-11-26)
 
 **Legal AI & compliance automation**
 - [Agentic AI in Legal and Regulatory Tech - Market Size, - GlobeNewswire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQYU8zTEpYSFdxbTRRdUdqZzNfQXk3bk9tQ2lWVHpIRTViaFRrbjQyUEN5VDVIYURRZFRnVEpDbThFZmkwTk9vRGxRaXU2TG1haURRZjJqQmY0LWRYNklxSEFZU3ljVmIxa2Y4dTRhUG9ZZDgtU0dJQ1drRmJMeThSSVBpY0tIOTBpN0hjeDNiYjBZUUNNYVRhWENIbWRFclQtOHdpSGd3NkxBeG9mLWJkNHNzaUxDM1lTWFVONlM5eTJ5QmdtX29ubXdhZHJJWEhKVWtKb3NwTHBBZHIzb2ZPOG5lMW1WUTEwUVZiOUlycjUtcGdvR1lIa3NpYjlvcmYwWDJ6NldBbm5EVy04NHVSNjJMYUlQWTVoNmxGampNMkpSQVpSNFQtR0t6RWhBaWJwUVo3aTl5ZTNBZXVTaGs1Vy10cjVFbFctd0ZJTm5aSHNTbUxM?oc=5) (2026-11-26)
@@ -163,19 +163,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Atomic Layer Deposition Market to Reach USD 8.76 Billion by 2035 - openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDhoTVZXNmE1cnZlemY5d2tfSkVZNVhKSDVKNmVjTjNWMkpONWxXbWVSZHZKWVIwanExb0c3czFleVB4RDc5a2JTZkh3OUNOT1BoNjVsazlVLU1CenBhalpWOTNCb1hScWQ2WlRwWVFhdTZNTUtIS1VBY0NvUWFRX25yZTRXRWg0TndtOTdZWG94aV9RMXc1YUtCWXZ5Yi15alE?oc=5) (2026-11-27)
 
 **E-commerce & creator tooling**
-- [Aluminum Blister Foil Market To 2035: Pharmaceutical Demand Supports Forward Growth - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQY05mR0ZZZzFnYUk1SklCMFU2eS1LWGlrcTJCOXdGR1Q0Z19teEVkSXd5dGE4elRQbWNwa2dnbFhqdnFhYXBPa2tWUnBUOGNVWHNuc1Zzc1BoV3lROG1BaE5XX1ZpTHFPWUJmX0ZuMFgtZ0RvZ3VxeUd2U242VlptQnVHVG9YZ0h0RTdJVGxYNnJQUHFyOXcxS3k5NkZmWjVvOTczSWp4bjZvTTFmMEZuU3Z4WUh4b2dsUXJjXy1DTGY4T2dEY2c?oc=5) (2026-11-29)
-- [Clamshell Packaging Machines Market To 2035: Retail-Ready Packaging Demand Drives Growth - News and Statistics - IndexB…](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDNDSlZLanNGek9SQlRVanktZFRtN1Z2SVQwVGpubnd1Z05Zbkl6X3JndWN4aDYyRTJRSUJSUVhJSkZwWWJPeENSREFwUUM4WU9qWnZyVlhWa09SX3VfazYzRVJCOXEtbHBhUC1HdXcxbllGU3hUNTEwY2Y2UDFBTWk4eXlpYVVCODBkT3dQMjhEN0t6M3g4WTU4S1pVZ3pLUExSZGdqMWJUd2J2STVuZ2diSmx0c0xKNldNSTRYaw?oc=5) (2026-11-29)
-- [Gusseting Machines Market To 2035: E-Commerce Packaging Demand Supports 4.2% CAGR - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQlRWNFd4bVl3cTBfUTluWlpsTV9aQjhEc3lEUnBqekdYT2tQb1p6Z28zQ3l0bzBWbVcwMkVoUzd1VnhPbm56VkNlMjd2Q2I3RkZtZHVGUGEtWmxjZE5Qb2lkXy1NX1N2b1NXWFl3UjdHSDVhUnhkaE1vWnIweDZXQl8yOVZITkJLemxiNlpfQ25hWEF2NXFaNGpIR2NtY1duNUVWeXdjTnYwZk9UVHRQS0FqTQ?oc=5) (2026-11-29)
+- [Baby Apparel Market to Reach US$65.6 Bn by 2032 at 5.3% CAGR \| Persistence Market Research - openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTRpaXZoa2ZrN1BURFhjOUhhTlJ4UWVoS3hNSzVCOExCWEtfcWVjVXJ0MUlPNVhJdHlsSDdUd1VaVUtWWXFUQVpfYWRiclZXSjYtWHVFaXFoVDNCS29qNmhMUlRub0pVN2xqa3dGYW0xZHRRaTVNeUg1N1QxMzFiZ1ViZDFLRGJxZDNoRUhocl9LZkVaOU5hRzZWYw?oc=5) (2026-11-30)
+- [Merchandise Assortment Management Applications Market to Reach US$2.6 Billion by 2033, Growing at 9.5% CAGR - openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJ1eWhpNXRUT1k1cC1SMXkwX3I1ZmlNUGNTRTRDY1RyYVZSM1BsOW0xdGVidFNwRmFUeFVhSkZmeUF2NVZlQjJ2NFEtTDVQQ0lmWkN0VGFJU2Y0ZDFZX2R5SGVrekFkLUJXXzFJQzRWeV96SVl4R1dFQXN4VFZyWWV4RlZnWHo5R3pqS19GZWViQWs?oc=5) (2026-11-30)
+- [Web Application Firewall Market to Reach US$29.3 Billion by 2033, Growing at 14.9% CAGR - openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEkwOTRITjBvQzFxWUdMd1ZjSEFvMTJYei1TdXVpdDdzaXAyUEtKQk5mUVBzbi1EdndhVjJFNkpoaDFHb1QwWEtLRWgzMGlPWWFOdEZ6NHN0dS16ZzEwbXA1enhZUTJhaTd4ejl0dm1DUklabl95aW9scE85Yy0wY0cxY0hRSXRkU0FqR05lLTNiQVlvSGww?oc=5) (2026-11-30)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 32 | ok |
+| producthunt | 38 | ok |
 | rss | 68 | ok |
-| hackernews | 291 | ok |
-| google_news | 105 | ok |
-| devto | 402 | ok |
+| hackernews | 288 | ok |
+| google_news | 103 | ok |
+| devto | 397 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -184,8 +184,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 20,
-  "not_modified": 26,
+  "ok": 24,
+  "not_modified": 22,
   "retries": 0,
   "errors": {}
  },
@@ -197,13 +197,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 4,
+  "requests": 2,
   "ok": 1,
   "not_modified": 1,
-  "retries": 2,
-  "errors": {
-   "502": 2
-  }
+  "retries": 0,
+  "errors": {}
  },
  "medium.com": {
   "requests": 5,
@@ -227,14 +225,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 55,
+  "requests": 53,
   "ok": 0,
   "not_modified": 0,
-  "retries": 41,
+  "retries": 39,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 50
+   "429": 48
   }
  }
 }
