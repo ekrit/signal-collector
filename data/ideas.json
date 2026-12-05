@@ -56,6 +56,34 @@
  {
   "rank": 3,
   "source": "devto",
+  "source_id": "5191269",
+  "title": "Strategic Product Launch Planning for SaaS Founders",
+  "url": "https://dev.to/mehtaj_shaik_81d70dea7658/strategic-product-launch-planning-for-saas-founders-1j6b",
+  "text": "\n![Startup Team Brainstorming Session](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/oc7mcq0a6kc1731cpgav.png)\n\n## **Product Launch Planning for SaaS Founders: Plan the Twelve Months, Not Just the Day**\nDecember 2026\nEvery founder has a launch day in their head. The email goes out, the post goes live, signups tick upward. By Thursday the graph has flattened.\nThe problem isn’t the day. It’s that most **product launch** plans stop there.\nNew benchmark data published this month by ChartMogul puts numbers on what many founders are feeling. In its analysis of B2B SaaS companies above $250k in ARR, retention was roughly unchanged from the year before, yet new-customer additions among companies with $1–20 million in ARR fell by 15–25%. Customers already inside a product mostly stay. Winning new ones got harder.\n\nThat changes what good **product launch planning** looks like. For **SaaS founders**, a launch can’t be one burst of attention. It has to be a sequence that proves demand, earns the first customers, and sets up the retention curve you’ll be living with for years. In other words, a **long term strategy** rather than a campaign.\n\n## **What is SaaS product launch planning?**\n\nSaaS product launch planning is the process of validating demand, defining positioning and pricing, releasing a product in stages, and measuring adoption and retention afterward, so that the right customers find the product and keep using it.\n\nThe framework in this article runs about twelve months and is built around four phases: validate, private launch, public launch, and retention. It sets targets for activation, retention and acquisition before launch day rather than after it.\n\n## **What the 2026 data says about launching a SaaS product**\n\nStart with the environment, because it sets the targets your plan should be built around.\nSaaS Capital’s 15th annual survey of more than 1,000 private B2B SaaS companies, completed in March 2026, found a median growth rate of 22%, down from 25% in 2024. Bootstrapped companies reported a median of 20%; equity-backed companies, 25%.\n\nChartMogul’s December 2026 report, based on actual subscription data rather than self-reporting, breaks growth down by stage:\n\n- **Early stage ($250k–$1M ARR):**\n  - Median growth: 11%\n  - Top-quartile growth: 48%, down from 86% a year earlier\n\n- **Early growth ($1M–$5M ARR):**\n  - Median growth: 13%\n  - Top-quartile growth: 43%, down from 62%\n\n- **Growth stage ($5M–$20M ARR):**\n  - Median growth: 18%\n  - Top-quartile growth: 40%\n\n**Two things are worth drawing from this.**\n\nFirst, a launch plan that quietly assumes the doubling-and-tripling growth of the 2021 funding boom will be wrong from month one. Anchor your targets to today’s distribution, and treat the top quartile as a stretch, not a baseline.\n\nSecond, ChartMogul’s analyst, Kyle Poyar, locates the problem in acquisition rather than churn. Customers aren’t abandoning SaaS in large numbers, and they aren’t building their own replacements any faster than before. They’re just not arriving. His summary of the shift is that shipping software used to be the hard part and distribution now is. For launch planning, that means the plan should be weighted toward how your first customers will find you, not toward how polished the release is.\n\n## **Why SaaS launches fail: running out of cash and building what nobody needs**\n\nCB Insights’ analysis of 111 startup post-mortems found that 38% of founders cited running out of cash or failing to raise capital, and 35% cited no market need. About 20% said they were outcompeted. Founders often named several causes, so the figures overlap. In CB Insights’ earlier 2014 study of 101 post-mortems, no market need topped the list at 42%.\n\nThere’s a caveat: post-mortems are founders’ own explanations, written by people who chose to publish them. Treat the percentages as a pattern, not a measurement.\n\nThe pattern is still useful, because the two leading causes are connected. A big public launch spends cash before demand has been demonstrated. If the demand isn’t there, the money is gone by the time you find out. The fix is structural: **stage your spending behind evidence**, so each phase of the launch has to earn the budget for the next one.\n\n## **A four-phase SaaS launch plan**\nThis is a framework built from the data above, not a standard. Adjust the timing to your sales cycle.\n\n**Phase 1:Validate and position (roughly 8–12 weeks before launch)**\nWrite down four things: the narrow problem, the specific buyer, what that buyer uses today, and why switching is worth the effort. “What they use today” is usually a spreadsheet, an incumbent tool or a manual process, and it is your real competitor.\nTalk to prospective buyers until you stop being surprised by what they say. Draft a pricing hypothesis (more on why in the next section). Finish with a one-sentence positioning statement and a list of named prospects, not an audience of “everyone who might be interested.”\n\n**Phase 2:Private launch with your first accounts (weeks 0–8)**\nOnboard a small group by hand. Watch how they actually use the product, and define what “activated” means: the first action that correlates with someone coming back. ChartMogul’s research on early customers makes the case that your first hundred shape what your company becomes, which is a good reason to choose them deliberately.\nMove on when several accounts reach activation without your help and you can explain, in their words, why they chose you.\n\n**Phase 3:Public launch (months 2–4)**\nPick one or two channels where your named buyers already spend time, and go deep rather than wide. Before going live, have the pricing page, onboarding flow, documentation and at least one customer story from phase 2 ready.\n\nMeasure activated accounts, not signups. Signups are the easiest number to inflate and the least useful to plan around.\n\n**Phase 4: Retention and expansion (months 3–12)**\nThis is where most launch plans go quiet. Review cohorts monthly, fix the first 30 days of the customer experience, and test annual plans. Return to the criteria you set in phase 1 and decide, honestly, whether to double down, change the segment or price, or pivot.\n\n- **Validate**\nGoal: Confirm a painful, specific problem | Metric: Qualified prospects named | Common failure: Validating with friends, not buyers\n\n- **Private launch** \nGoal: Reach activation with first accounts | Metric: Activation rate | Common failure: Choosing customers who are easy, not representative\n\n- **Public launch**\nGoal: Repeatable acquisition in one channel | Metric: New activated accounts per month | Common failure: Counting signups and spreading across channels\n\n- **Retention**\nGoal: Durable revenue | Metric: Gross and net revenue retention | Common failure: Treating launch as finished\n\n## **Pricing is a launch decision, not a later one**\n\nMost founders set price late and revise it casually. The data suggests it deserves attention before launch, because deal size is closely tied to how well customers stay.\nChartMogul’s 2026 data groups B2B SaaS companies by average revenue per account. These are top-quartile figures, which means they show what the best performers in each band achieve:\n\n- **Under $30 per month:**\nGross revenue retention: 63%\nNet revenue retention: 74%\n\n- **$30–$299 per month:**\nGross revenue retention: 69%\nNet revenue retention: 87%\n\n- **$300–$2,999 per month:**\nGross revenue retention: 82%\nNet revenue retention: 100%\n\nA separate ChartMogul analysis of 3,500 software companies, published in December 2025, found the same pattern in AI-native products. Those selling for under $50 a month had a gross retention of 23% and net retention of 32%. At more than $250 a month, the figures were 70% and 85%, close to conventional B2B SaaS. The report’s phrase for the cause is that products that are easy to buy are easy to cancel.\n\nWhat this means in practice: a $19-a-month product can’t be rescued by better onboarding emails. It needs high acquisition volume and has to plan for heavy churn, or it needs a deliberate route to larger accounts. Neither is wrong, but you should choose before launch, not discover it in month six. The same research suggests annual plans help: it cites data that median net retention is 10 to 20 percentage points higher on annual plans than on monthly ones.\n\nOne limit on all of this: the sample consists of companies that already reached meaningful revenue, so survivors are over-represented.\n\n## **Build, buy or assemble: how to shorten time to launch**\nTime to launch is a strategic variable. Every month spent rebuilding authentication, billing and admin screens is a month not spent with customers, and with cash being the second-biggest cause of failure in the CB Insights data, runway matters.\n\nThe workable rule is to build what customers pay you for being different at, and buy or adapt everything else. A founder whose edge is a proprietary scoring model shouldn’t spend a quarter on settings pages.\n\nThere are now several routes: building custom, adapting pre-built software, or assembling from components. Companies such as Heloix, which offers [pre-built and customizable software products spanning web](url), mobile, SaaS and AI use cases, illustrate the second route. The trade-offs are real, so check code quality, licensing terms, security posture and how much of the roadmap you will actually control before committing. Speed that locks you into a product you can’t differentiate isn’t a saving.\n\n## **The metrics worth putting on a launch dashboard**\n\n- **Activation rate**\n\n  -What it tells you: Whether signups reach first value\n  -Reference point: Define your own in phase 2\n\n- **New customers per month**\n\n  -What it tells you: Whether acquisition is working\n  -Reference point: ChartMogul says new additions are down 15–25% year over year at $1–20M ARR\n\n- **Gross revenue retention**\n\n  -What it tells you: How much revenue leaks\n  -Reference point: SaaS Capital reports a 91% median for bootstrapped companies at $3–20M ARR\n\n- **Net revenue retention**\n\n  -What it tells you: Whether expansion offsets churn\n  -Reference point: SaaS Capital reports a 103% median for the same group. ChartMogul puts top-quartile NRR in the mid-to-high 90s across a broader set\n\n- **Growth rate**\n\n  -What it tells you: Overall trajectory\n  -Reference point: SaaS Capital reports a 22% median across private B2B SaaS\n\nNotice the gap between those two NRR figures. They aren’t contradictory; they measure different populations. SaaS Capital’s bootstrapped group is a $3–20M ARR cohort, while ChartMogul’s set starts at $250k and includes smaller, leakier businesses. Always check who is in a benchmark before you hold yourself to it.\n\n## **Long term strategy: decisions to lock in before launch day**\n\nA launch plan becomes a strategy when it answers four questions in writing.\n\n- **Who is this for, at what price?** \nThis sets your retention ceiling (see above).\n\n- **Which channel will we master first?**\n One channel, understood well, beats five tried lightly.\n\n- **What will we learn, and by when?**\n Name the questions each phase must answer.\n\n- **What would make us change course?**\n Write kill or pivot criteria while you’re calm. It is much harder to be objective after months of work.\n\nThe competitive context also deserves a sentence. ChartMogul’s analysis notes that established SaaS companies with more than $5M in ARR have held up best this year, partly by shipping AI features to existing customers, and suggests buyers often prefer new AI capabilities from vendors they already trust. For a new entrant, that argues for a narrow wedge: a specific workflow solved so well that an incumbent’s feature doesn’t substitute for it.\n\n## **Five launch planning mistakes worth avoiding**\n\n- Setting growth targets from 2021-era benchmarks rather than current ones.\n- Treating signups as success and activation as an afterthought.\n- Choosing a price because it feels comfortable, not because of who it will attract.\n- Launching in five channels at once and learning nothing from any of them.\n- Declaring the launch “done” when the post goes live, and leaving month three to chance.\n\n## **FAQ**\n**How long should a SaaS product launch take?**\nPlan for about twelve months from validation to a first retention review, with the public launch itself landing around months two to four. The launch event can be a day. The launch process is longer, because the outcome you care about, retained revenue, only shows up in cohort data after a few months.\n**When should a SaaS founder launch publicly?**\nOnce a small group of private customers is reaching activation without hands-on help and you can say why they chose you. If you can’t, a bigger audience will mostly magnify the confusion.\n**What are the most important SaaS launch metrics?**\nActivation rate, new activated customers per month, gross revenue retention and net revenue retention. Signups and traffic are useful context, but they are easy to inflate and weakly linked to revenue.\n**How much does pricing affect launch success?**\nA lot. ChartMogul’s 2026 data shows top-quartile gross retention of 63% for products under $30 a month versus 82% for those at $300–$2,999 a month. Deal size shapes how much you must spend to acquire customers and how long they stay.\n**Should I build the whole product myself or use pre-built components?**\nBuild the parts that differentiate you and adapt the rest. Adapting pre-built software, such as the software products Heloix offers, can shorten time to market, but evaluate licensing, security and customization limits first.\n**Is a big public launch still worth it?**\nIt can be, once the earlier phases have given you proof, positioning and a customer story to show. As a first move, it spends cash before demand is demonstrated, which is the pattern behind the two leading failure causes in the CB Insights data.\n\n## **The takeaway**\n\nIf retention is stable and acquisition is the bottleneck, the most valuable launch work happens before and after the day itself: choosing a buyer and a price you can retain, earning your first accounts by hand, and treating the first year as a series of experiments with exit criteria. Founders who plan that way spend less and learn more per dollar than those who plan for the day.\n\n## **Sources & Research**\n\n- ChartMogul and Kyle Poyar, “The SaaSpocalypse, by the numbers,” December 2, 2026. https://chartmogul.com/reports/saaspocalypse-by-the-numbers/ (2,755 software companies; 661 B2B SaaS companies above $250k ARR analysed.)\n- ChartMogul and Kyle Poyar, “The SaaS Retention Report: The AI churn wave,” December 10, 2025. https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/ (about 3,500 software companies.)\n- SaaS Capital, “2026 Private B2B SaaS Company Growth Rate Benchmarks” (15th annual survey, 1,000+ companies, completed March 2026). https://www.saas-capital.com/research/private-saas-company-growth-rate/\n- SaaS Capital, “2026 Benchmarking Metrics for Bootstrapped SaaS Companies,” April 24, 2026. https://www.saas-capital.com/benchmark\n- CB Insights, “The Top 12 Reasons Startups Fail” (analysis of 111 post-mortems; earlier 2014 study of 101 post-mortems, reported by Fortune). https://www.cbinsights.com/research/startup-failure-post-mortem/\n",
+  "author": "mehtaj_shaik_81d70dea7658",
+  "created_at": "2026-12-05T13:52:00Z",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 1666666.67,
+  "revenue_evidence": "3% - Top-quartile growth: 43%, down from 62% - **Growth stage ($5M–$20M ARR):** - Median growth: 18% - Top-quar",
+  "revenue_confidence": 0.8,
+  "industries": [
+   "edtech_ai"
+  ],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 66.0,
+  "llm": null,
+  "first_seen": "2026-12-05T20:37:23+00:00",
+  "last_seen": "2026-12-05T20:37:23+00:00",
+  "uid": "69066b04c273a9d1"
+ },
+ {
+  "rank": 4,
+  "source": "devto",
   "source_id": "4852752",
   "title": "I pulled verified revenue for 5,596 startups. Here's exactly what to build in 2026 (11 benchmarks, 25 templates)",
   "url": "https://dev.to/rudratosh/i-pulled-verified-revenue-for-5596-startups-heres-exactly-what-to-build-in-2026-11-benchmarks-4eij",
@@ -84,7 +112,7 @@
   "uid": "a6a92e01e251e9f5"
  },
  {
-  "rank": 4,
+  "rank": 5,
   "source": "devto",
   "source_id": "4823739",
   "title": "I audited 13 real cases of AI agents making money. Every one of them sells a tool, not a tutorial.",
@@ -113,7 +141,7 @@
   "uid": "0d060e0078e56b5d"
  },
  {
-  "rank": 5,
+  "rank": 6,
   "source": "reddit/r/SaaS",
   "source_id": "1xaak7b",
   "title": "You didn't kill SaaS. You just invented a new form of unemployment.",
@@ -138,7 +166,7 @@
   "uid": "508fb182e14c770e"
  },
  {
-  "rank": 6,
+  "rank": 7,
   "source": "hackernews",
   "source_id": "50518749",
   "title": "Looking for a remote CTO for my micro SaaS ($600K ARR, $250k Profit)",
@@ -166,7 +194,7 @@
   "uid": "0d65a1271e432e46"
  },
  {
-  "rank": 7,
+  "rank": 8,
   "source": "reddit/r/SaaS",
   "source_id": "1xk4ns4",
   "title": "Can we stop upvoting MRR screenshots that conveniently crop out the ad spend?",
@@ -191,7 +219,7 @@
   "uid": "98b97044f02ecd78"
  },
  {
-  "rank": 8,
+  "rank": 9,
   "source": "hackernews/thread",
   "source_id": "50293624",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -219,7 +247,7 @@
   "uid": "43d3bce5510f4b7b"
  },
  {
-  "rank": 9,
+  "rank": 10,
   "source": "devto",
   "source_id": "4875630",
   "title": "The 5% MoR Illusion: Exact US LLC + Stripe Breakeven for Non-US SaaS Founders (2026)",
@@ -247,7 +275,7 @@
   "uid": "e7b8a5339abde94f"
  },
  {
-  "rank": 10,
+  "rank": 11,
   "source": "devto",
   "source_id": "4904157",
   "title": "How much do AI agent businesses make? Median $13,894/month across 25 verified ones",
@@ -276,7 +304,7 @@
   "uid": "f445303feb73f3ec"
  },
  {
-  "rank": 11,
+  "rank": 12,
   "source": "reddit/r/sweatystartup",
   "source_id": "1x9yse2",
   "title": "28 years old, former Army equipment operator, current business owner. Thinking about starting a small excavation company.",
@@ -301,7 +329,7 @@
   "uid": "da39142383d70f42"
  },
  {
-  "rank": 12,
+  "rank": 13,
   "source": "reddit/r/SaaS",
   "source_id": "1xcne90",
   "title": "The Indie App Builder Canon Events, in Chronological Order:",
@@ -326,7 +354,7 @@
   "uid": "f4c0a9320982cdf4"
  },
  {
-  "rank": 13,
+  "rank": 14,
   "source": "reddit/r/SaaS",
   "source_id": "1wzpmj5",
   "title": "I'm 40, I've been a developer for years, and I still haven't figured out how to make money from my own software. What am I missing?",
@@ -351,7 +379,7 @@
   "uid": "19c0dcde46e43300"
  },
  {
-  "rank": 14,
+  "rank": 15,
   "source": "reddit/r/SaaS",
   "source_id": "1x2f4zk",
   "title": "We spent €3,000 on UGC creators, got 500,000 views, and acquired ONE paying customer",
@@ -377,7 +405,7 @@
   "uid": "15dc30dadddb9b21"
  },
  {
-  "rank": 15,
+  "rank": 16,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/7957a0def699",
   "title": "I Analyzed 228+ Solo-Founder Apps Making $10K to $500K/mo MRR.",
@@ -400,7 +428,7 @@
   "uid": "4d5b2b054be00439"
  },
  {
-  "rank": 16,
+  "rank": 17,
   "source": "reddit/r/SaaS",
   "source_id": "1xr1l28",
   "title": "My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)",
@@ -423,7 +451,7 @@
   "uid": "ef2d4c72e9aa1bf5"
  },
  {
-  "rank": 17,
+  "rank": 18,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xmwe5n",
   "title": "quitting with 250k of debt and sold for $8 million",
@@ -448,7 +476,7 @@
   "uid": "39055c87a6b4ee8c"
  },
  {
-  "rank": 18,
+  "rank": 19,
   "source": "reddit/r/SaaS",
   "source_id": "1wyfoqp",
   "title": "$1.6M ARR, 370 B2B customers, almost half pay late. Looking for advice on finding a mentor or coach.",
@@ -471,7 +499,7 @@
   "uid": "d1909365a05ef6ef"
  },
  {
-  "rank": 19,
+  "rank": 20,
   "source": "reddit/r/Entrepreneur",
   "source_id": "1wyfq2m",
   "title": "12 years running a B2B company in the Caribbean, ~$1.6M ARR, and I've never had a mentor. How did you find yours?",
@@ -494,7 +522,7 @@
   "uid": "aadadb76ef91cb82"
  },
  {
-  "rank": 20,
+  "rank": 21,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/0fc560f4d1e6",
   "title": "How I Built a $1.2M ARR SaaS Business Without Raising Funding",
@@ -517,7 +545,7 @@
   "uid": "e169657367a4d024"
  },
  {
-  "rank": 21,
+  "rank": 22,
   "source": "devto",
   "source_id": "5087546",
   "title": "The Brutal Math of Mobile App Monetization: Where Your First $10,000 Actually Goes",
@@ -545,7 +573,7 @@
   "uid": "b5494daa1bb44a05"
  },
  {
-  "rank": 22,
+  "rank": 23,
   "source": "hackernews",
   "source_id": "50293829",
   "title": "My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -571,7 +599,7 @@
   "uid": "7fe8510cee3ca6f7"
  },
  {
-  "rank": 23,
+  "rank": 24,
   "source": "reddit/r/SaaS",
   "source_id": "1wyqlev",
   "title": "Founders: what term do you actually search when you need help getting early distribution?",
@@ -596,7 +624,7 @@
   "uid": "d5f9264797821da5"
  },
  {
-  "rank": 24,
+  "rank": 25,
   "source": "reddit/r/microsaas",
   "source_id": "1x7furi",
   "title": "Looking to feature founders on my youtube channel",
@@ -621,7 +649,7 @@
   "uid": "2fee8a343cd01a42"
  },
  {
-  "rank": 25,
+  "rank": 26,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xomm3l",
   "title": "Audited a client’s ads expecting a targeting problem. Found something much simpler.",
@@ -646,7 +674,7 @@
   "uid": "a5d9d46596ab0eb0"
  },
  {
-  "rank": 26,
+  "rank": 27,
   "source": "reddit/r/SaaS",
   "source_id": "1x97sm5",
   "title": "Rented someone else SaaS and scaled to $3.9k MRR 😅",
@@ -671,7 +699,7 @@
   "uid": "aeb9d96eb36e6cf8"
  },
  {
-  "rank": 27,
+  "rank": 28,
   "source": "hackernews/comment",
   "source_id": "50293830",
   "title": "Comment on: My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -697,7 +725,7 @@
   "uid": "c70753256afc6010"
  },
  {
-  "rank": 28,
+  "rank": 29,
   "source": "reddit/r/SaaS",
   "source_id": "1xb4gj8",
   "title": "Why is payment recovery so hard and what other Saas companies do about failed charges?",
@@ -720,7 +748,7 @@
   "uid": "a5fe7f76dc334988"
  },
  {
-  "rank": 29,
+  "rank": 30,
   "source": "devto",
   "source_id": "5013789",
   "title": "From sketch to launch as a solo builder: 8 notes on journey maps, PWA packaging, free SEO tools and AI product revenue",
@@ -746,7 +774,7 @@
   "uid": "3b51c17ebdb93007"
  },
  {
-  "rank": 30,
+  "rank": 31,
   "source": "devto",
   "source_id": "5023971",
   "title": "The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh and TypingMind",
@@ -772,7 +800,7 @@
   "uid": "91afffecf3126b7f"
  },
  {
-  "rank": 31,
+  "rank": 32,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/09cd81d71336",
   "title": "I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Instead.",
@@ -795,7 +823,7 @@
   "uid": "c65c4bb99f94447f"
  },
  {
-  "rank": 32,
+  "rank": 33,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/a3b4cbeb5994",
   "title": "B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong",
@@ -818,7 +846,7 @@
   "uid": "da558ee8d11b48e8"
  },
  {
-  "rank": 33,
+  "rank": 34,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xavtx9",
   "title": "I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s how.",
@@ -841,7 +869,7 @@
   "uid": "6a372a89830c2d39"
  },
  {
-  "rank": 34,
+  "rank": 35,
   "source": "devto",
   "source_id": "4876037",
   "title": "Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent & IRS Form 5472 Cost for Non-US Founders",
@@ -871,7 +899,7 @@
   "uid": "c16ec379ad69fea7"
  },
  {
-  "rank": 35,
+  "rank": 36,
   "source": "reddit/r/microsaas",
   "source_id": "1x1fqnj",
   "title": "I’m pouring my heart and soul into this project… subscriptions are trickling in, but I’ve got ADHD and I’m not going down without a fight, haha.",
@@ -894,7 +922,7 @@
   "uid": "2c8edf751e2adcca"
  },
  {
-  "rank": 36,
+  "rank": 37,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3dndd",
   "title": "Four months from launch to exit. This is the new world of business.",
@@ -917,7 +945,7 @@
   "uid": "97e07dd067ecda2f"
  },
  {
-  "rank": 37,
+  "rank": 38,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/b7db8aae4627",
   "title": "The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went to Zero.",
@@ -940,7 +968,7 @@
   "uid": "1c546cffb94f0dbb"
  },
  {
-  "rank": 38,
+  "rank": 39,
   "source": "reddit/r/SaaS",
   "source_id": "1x4310s",
   "title": "paid $99 for an SEO tool making $20k MRR (I got scammed..)",
@@ -963,7 +991,7 @@
   "uid": "6fda2f3d36e8a321"
  },
  {
-  "rank": 39,
+  "rank": 40,
   "source": "reddit/r/SaaS",
   "source_id": "1xgw4ib",
   "title": "Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building in the same space, so I studied how",
@@ -986,7 +1014,7 @@
   "uid": "32135262536794e0"
  },
  {
-  "rank": 40,
+  "rank": 41,
   "source": "reddit/r/SaaS",
   "source_id": "1xm717z",
   "title": "Halving cancellations = doubling signups. Same MRR.",
@@ -1009,7 +1037,7 @@
   "uid": "81c8ac18d021c311"
  },
  {
-  "rank": 41,
+  "rank": 42,
   "source": "reddit/r/SaaS",
   "source_id": "1xaunb0",
   "title": "I checked 46 AI startups with \"verified\" revenue. The top 2 haven't updated their numbers in month",
@@ -1032,7 +1060,7 @@
   "uid": "82ac292c1b9e7ce9"
  },
  {
-  "rank": 42,
+  "rank": 43,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x50la2",
   "title": "I productized my old agency and got backed by Y Combinator. Here's 5 things I learnt along the way:",
@@ -1055,7 +1083,7 @@
   "uid": "8dc77651de734391"
  },
  {
-  "rank": 43,
+  "rank": 44,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xdjnlc",
   "title": "Entrepreneurs, for the love of god, stop contributing to AI slop. Here's what we do instead at a $200K ARR business:",
@@ -1078,7 +1106,7 @@
   "uid": "100f52a299ebe8d0"
  },
  {
-  "rank": 44,
+  "rank": 45,
   "source": "reddit/r/microsaas",
   "source_id": "1xl8gru",
   "title": "i talked about my microsaas on reddit for a year. here's how it got us to $200K ARR",
@@ -1101,7 +1129,7 @@
   "uid": "27cae60be63f5a20"
  },
  {
-  "rank": 45,
+  "rank": 46,
   "source": "reddit/r/SaaS",
   "source_id": "1xajfa0",
   "title": "Why does our infrastructure keep breaking, and should a startup just outsource it?",
@@ -1124,7 +1152,7 @@
   "uid": "e3c0669b9dfe86c7"
  },
  {
-  "rank": 46,
+  "rank": 47,
   "source": "reddit/r/startups",
   "source_id": "1xf5mwo",
   "title": "Advice Starting Business for High Income Earners (I will not promote)",
@@ -1147,7 +1175,7 @@
   "uid": "43dbcb2d185285ac"
  },
  {
-  "rank": 47,
+  "rank": 48,
   "source": "reddit/r/SaaS",
   "source_id": "1x1d8by",
   "title": "how many years did it take you before saas actually paid your bills?",
@@ -1170,7 +1198,7 @@
   "uid": "5bcdb27de01ac8d1"
  },
  {
-  "rank": 48,
+  "rank": 49,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xfb8n0",
   "title": "using my own product to scale my product ($120k now btw) is the most meta feedback loop ever",
@@ -1193,7 +1221,7 @@
   "uid": "305ff582cfbf2ddb"
  },
  {
-  "rank": 49,
+  "rank": 50,
   "source": "reddit/r/SaaS",
   "source_id": "1x1kv73",
   "title": "It took us 7 months to reach $1K MRR on Stripe. Here's what actually happened.",
@@ -1218,7 +1246,7 @@
   "uid": "4384632d3989beae"
  },
  {
-  "rank": 50,
+  "rank": 51,
   "source": "reddit/r/microsaas",
   "source_id": "1x3v6h7",
   "title": "We were so focused on growing our SaaS internationally that we almost overlooked the customers in our own country.",
@@ -1243,7 +1271,7 @@
   "uid": "cbe9ecfc0ee23897"
  },
  {
-  "rank": 51,
+  "rank": 52,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x58c6l",
   "title": "We finally figured out how to get customers for our SaaS. Now we have a different problem.",
@@ -1268,7 +1296,7 @@
   "uid": "31469b887e85b4c2"
  },
  {
-  "rank": 52,
+  "rank": 53,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/1b90c84f7dec",
   "title": "Solo Founder. Zero Ads. Zero Employees. $20,400 MRR. Here Is Exactly How.",
@@ -1291,7 +1319,7 @@
   "uid": "9bb5d91d5b3143af"
  },
  {
-  "rank": 53,
+  "rank": 54,
   "source": "devto",
   "source_id": "5159852",
   "title": "2.9% Stripe = 7.21% Global SaaS? Effective Fee Audit Across Payment Gateways & MoRs",
@@ -1317,11 +1345,11 @@
   "score": 28.78,
   "llm": null,
   "first_seen": "2026-12-02T02:47:48+00:00",
-  "last_seen": "2026-12-04T08:01:06+00:00",
+  "last_seen": "2026-12-05T20:37:23+00:00",
   "uid": "78aa714b859960f6"
  },
  {
-  "rank": 54,
+  "rank": 55,
   "source": "reddit/r/microsaas",
   "source_id": "1xbcsd4",
   "title": "I stopped building AI apps and started doing Reddit marketing by hand. $17k MRR, two YC clients and a $1B enterprise.",
@@ -1344,7 +1372,7 @@
   "uid": "964e4ca93ab0cffc"
  },
  {
-  "rank": 55,
+  "rank": 56,
   "source": "devto",
   "source_id": "5127964",
   "title": "From Agency Burnout and One Year of Savings to $15K MRR: How Daniel Nguyen Built BoltAI",
@@ -1370,7 +1398,7 @@
   "uid": "5065fa908d52015a"
  },
  {
-  "rank": 56,
+  "rank": 57,
   "source": "reddit/r/SaaS",
   "source_id": "1xkz59g",
   "title": "quick game if you run a SaaS",
@@ -1393,7 +1421,7 @@
   "uid": "bf1bd61b95622fb4"
  },
  {
-  "rank": 57,
+  "rank": 58,
   "source": "devto",
   "source_id": "5076274",
   "title": "App Store & RevenueCat Fees: 15% vs 30% Tiers (The True Net Margin Guide)",
@@ -1421,7 +1449,7 @@
   "uid": "0c1fa248ee62294d"
  },
  {
-  "rank": 58,
+  "rank": 59,
   "source": "reddit/r/alphaandbetausers",
   "source_id": "1xhunnt",
   "title": "4 months ago, I posted my instagram post builder app in here with 57 downloads and like 5 subs. Here is what has changed since.",
@@ -1444,7 +1472,7 @@
   "uid": "b8c418ea30e8f80c"
  },
  {
-  "rank": 59,
+  "rank": 60,
   "source": "devto",
   "source_id": "5106954",
   "title": "What Stripe, Polar and Sendclap each take from a $5 tip and a $50 sale",
@@ -1475,7 +1503,7 @@
   "uid": "bd790620af4cad2d"
  },
  {
-  "rank": 60,
+  "rank": 61,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xbtpt8",
   "title": "I thought I had a $799/month SaaS business figured out. Then 3 potential customers told me they wouldn't pay for it.",
@@ -1498,7 +1526,7 @@
   "uid": "92614843dde9ba11"
  },
  {
-  "rank": 61,
+  "rank": 62,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/d78bb1e48665",
   "title": "The Unseen Infrastructure: How Solo Founders Are Quietly Earning $23,000 to $100,000 a Month…",
@@ -1521,7 +1549,7 @@
   "uid": "02eb80a4bb5f17ad"
  },
  {
-  "rank": 62,
+  "rank": 63,
   "source": "reddit/r/SaaS",
   "source_id": "1xm6xx9",
   "title": "[USA-CO][TECH] Bootstrapped dealership software with paying customers seeking sales & marketing cofounder (buy-in, up to 30%)",
@@ -1544,7 +1572,7 @@
   "uid": "d0ef160ad332f1ab"
  },
  {
-  "rank": 63,
+  "rank": 64,
   "source": "reddit/r/SaaS",
   "source_id": "1wvryxj",
   "title": "$3K5 MRR in 1 month how would you scale this to $100K MRR?",
@@ -1571,7 +1599,7 @@
   "uid": "e96bd6d1e279aa0e"
  },
  {
-  "rank": 64,
+  "rank": 65,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgq2w",
   "title": "Dumber Ideas Get Better Reach",
@@ -1594,7 +1622,7 @@
   "uid": "60f816b083d185bd"
  },
  {
-  "rank": 65,
+  "rank": 66,
   "source": "reddit/r/SaaS",
   "source_id": "1xgywvf",
   "title": "Day 196 of $10k MRR building Journey",
@@ -1617,7 +1645,7 @@
   "uid": "60e43e0f02471b8e"
  },
  {
-  "rank": 66,
+  "rank": 67,
   "source": "reddit/r/SaaS",
   "source_id": "1xstvay",
   "title": "Day 205 of $10k MRR journey",
@@ -1640,7 +1668,7 @@
   "uid": "3869ccc4a07cd9ab"
  },
  {
-  "rank": 67,
+  "rank": 68,
   "source": "reddit/r/SaaS",
   "source_id": "1x2ytlu",
   "title": "Day 60 Building in Public: $2K in Sales, $24K ARR, and Chasing $5K MRR",
@@ -1663,7 +1691,7 @@
   "uid": "87d6c40ee5a0d407"
  },
  {
-  "rank": 68,
+  "rank": 69,
   "source": "reddit/r/SaaS",
   "source_id": "1xbst67",
   "title": "When did you move beyond Stripe for usage based SaaS billing?",
@@ -1686,7 +1714,7 @@
   "uid": "7f4c3587b8f2df37"
  },
  {
-  "rank": 69,
+  "rank": 70,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTFBMMkkwMDFWbXVwZjVRSWZteG5nVEZ6dFJEZnlNYXpRODhEN19wdlRJSzdHUmh0RW9LS1lXbHhMV0ZWNDc5VU9oUnRXQlRPUXBnbFBKWVZXQUtaaFdEd2RR",
   "title": "This app is making $2,000 PER DAY｜Starter Story - finance.biggo.com",
@@ -1709,7 +1737,7 @@
   "uid": "906e0e7c45fe4249"
  },
  {
-  "rank": 70,
+  "rank": 71,
   "source": "rss/medium_bootstrapping",
   "source_id": "https://medium.com/p/4b88c9961a16",
   "title": "FeedbackPanda Hit $55,000 a Month With No Employees. Its Founders Call That a Mistake",
@@ -1728,11 +1756,11 @@
   "score": 24.66,
   "llm": null,
   "first_seen": "2026-11-30T08:34:31+00:00",
-  "last_seen": "2026-12-05T07:57:24+00:00",
+  "last_seen": "2026-12-05T20:37:23+00:00",
   "uid": "72e209204862d6cf"
  },
  {
-  "rank": 71,
+  "rank": 72,
   "source": "reddit/r/SaaS",
   "source_id": "1xgu4pq",
   "title": "What payment data from 24 small products taught me about pricing: credits, one-time sales, lifetime deals and decay",
@@ -1755,7 +1783,7 @@
   "uid": "6130e52ee253a318"
  },
  {
-  "rank": 72,
+  "rank": 73,
   "source": "reddit/r/SaaS",
   "source_id": "1xn5avl",
   "title": "944 signups. 9 paid users. $89.91 in revenue. I’ve never worked harder for ninety bucks in my life, and I’ve never been prouder.",
@@ -1778,7 +1806,7 @@
   "uid": "1a8560060617023c"
  },
  {
-  "rank": 73,
+  "rank": 74,
   "source": "reddit/r/SaaS",
   "source_id": "1x7bh9i",
   "title": "My side project is making more than my 9-5",
@@ -1801,7 +1829,7 @@
   "uid": "36be12bc82761ba0"
  },
  {
-  "rank": 74,
+  "rank": 75,
   "source": "reddit/r/SideProject",
   "source_id": "1x9h1yz",
   "title": "My side project outgrew my 9-5 salary",
@@ -1824,7 +1852,7 @@
   "uid": "71a93d238e3d6175"
  },
  {
-  "rank": 75,
+  "rank": 76,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3vko7",
   "title": "My solo iOS app made $7.6k in the last 28 days. I chose to build the hard parts myself.",
@@ -1847,7 +1875,7 @@
   "uid": "846c975f08e8cc96"
  },
  {
-  "rank": 76,
+  "rank": 77,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xklobj",
   "title": "I just generated $3700 MRR in 17 days with my new SaaS. Here's my strategy",
@@ -1870,7 +1898,7 @@
   "uid": "5bb52c95c8d63f68"
  },
  {
-  "rank": 77,
+  "rank": 78,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTE1KWjMtNVFUc0VsLV9GV1gwbmZJcl91TmJSal9seWR4bllsdXp0Rzlyckp2RzRNWnY5Y0kyTUNic3R0V1FwQXVacV9TbG9wUnJRVjdkSkI5T3I3MW03T3Zz",
   "title": "My First SaaS Project Just Hit $11K/Month｜Starter Story - finance.biggo.com",
@@ -1893,7 +1921,7 @@
   "uid": "236b709e17095ac8"
  },
  {
-  "rank": 78,
+  "rank": 79,
   "source": "reddit/r/SaaS",
   "source_id": "1wz4u1r",
   "title": "how i got my first software to €3k mrr with zero ad spend",
@@ -1916,7 +1944,7 @@
   "uid": "50baa5d844b4b308"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "source": "reddit/r/SaaS",
   "source_id": "1wzakqc",
   "title": "My first AI-built app just got its first organic customer",
@@ -1939,7 +1967,7 @@
   "uid": "2656f7c2e34dcb2d"
  },
  {
-  "rank": 80,
+  "rank": 81,
   "source": "hackernews/comment",
   "source_id": "50572799",
   "title": "Comment on: UK government forced to admit it issued Apple a secret encryption order",
@@ -1965,7 +1993,7 @@
   "uid": "56d39902e3e7ce96"
  },
  {
-  "rank": 81,
+  "rank": 82,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf6g7v",
   "title": "I recently launched my 8th product and scaled to $8000 purely organic. Here's the playbook.",
@@ -1988,7 +2016,7 @@
   "uid": "138ff969b020b3be"
  },
  {
-  "rank": 82,
+  "rank": 83,
   "source": "reddit/r/microsaas",
   "source_id": "1wqr1cy",
   "title": "an ai website builder made my one-person SaaS look like a real company, and churn talk changed",
@@ -2011,7 +2039,7 @@
   "uid": "d7d7b9cb1f6fa4ed"
  },
  {
-  "rank": 83,
+  "rank": 84,
   "source": "hackernews/comment",
   "source_id": "50421607",
   "title": "Comment on: Ask HN: What are you working on? (November 2026)",
@@ -2037,7 +2065,7 @@
   "uid": "40570aef3dc7df37"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2060,7 +2088,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2083,7 +2111,7 @@
   "uid": "ea4e86c3ae035657"
  },
  {
-  "rank": 86,
+  "rank": 87,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgrcp",
   "title": "I thought I was making $2K MRR. The actual number was closer to $1.4K",
@@ -2106,7 +2134,7 @@
   "uid": "0bfb36656ddfeb81"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "source": "reddit/r/SaaS",
   "source_id": "1xje03l",
   "title": "How do you deal with aggressive/malicious competition?",
@@ -2129,7 +2157,7 @@
   "uid": "66eb015a75f28bef"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "source": "reddit/r/microsaas",
   "source_id": "1x8z75b",
   "title": "Bootstrapped AI SaaS doing ~$10.7K/month in revenue - exploring an exit",
@@ -2152,7 +2180,7 @@
   "uid": "0529e7594e0e6c94"
  },
  {
-  "rank": 89,
+  "rank": 90,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf5jvv",
   "title": "Been doing this since I was 19, now trying to figure out how to find the right long-term fit, how’d you approach that?",
@@ -2175,7 +2203,7 @@
   "uid": "4f844cf7c91045cc"
  },
  {
-  "rank": 90,
+  "rank": 91,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xobrto",
   "title": "Is it possible to sell an online clothing brand that’s doing over $10,000 a month",
@@ -2198,7 +2226,7 @@
   "uid": "72f88d81e036cc8a"
  },
  {
-  "rank": 91,
+  "rank": 92,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/93669876f9ea",
   "title": "How a Solo Founder Reached $10K MRR — And What You Can Learn From His Journey",
@@ -2221,7 +2249,7 @@
   "uid": "3ab4825af67feb1d"
  },
  {
-  "rank": 92,
+  "rank": 93,
   "source": "reddit/r/SaaS",
   "source_id": "1wwzue4",
   "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do",
@@ -2244,7 +2272,7 @@
   "uid": "702d68052b74f4b4"
  },
  {
-  "rank": 93,
+  "rank": 94,
   "source": "reddit/r/SaaS",
   "source_id": "1x7lvaz",
   "title": "My SaaS just crossed $1.5k mrr and i just cant believe it",
@@ -2267,7 +2295,7 @@
   "uid": "5b533b21e4013bcd"
  },
  {
-  "rank": 94,
+  "rank": 95,
   "source": "reddit/r/SideProject",
   "source_id": "1xase0i",
   "title": "I made a pizzeria its own ordering app so regulars stop paying DoorDash 30%. First paying customer is live",
@@ -2290,7 +2318,7 @@
   "uid": "8e8171f07db7e4c7"
  },
  {
-  "rank": 95,
+  "rank": 96,
   "source": "reddit/r/SaaS",
   "source_id": "1wy4wbu",
   "title": "Too good to be true? 13k installs, 4.7 stars, ~€22k revenue. All in I'm still in the minus",
@@ -2313,7 +2341,7 @@
   "uid": "459947a9ecb91e05"
  },
  {
-  "rank": 96,
+  "rank": 97,
   "source": "reddit/r/microsaas",
   "source_id": "1x6bz8w",
   "title": "7 pricing mistakes that quietly cap a micro-SaaS at $2k MRR",
@@ -2336,7 +2364,7 @@
   "uid": "0f2a1714ca916651"
  },
  {
-  "rank": 97,
+  "rank": 98,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -2359,7 +2387,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -2382,7 +2410,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -2405,7 +2433,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 100,
+  "rank": 101,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -2428,7 +2456,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -2451,7 +2479,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -2474,7 +2502,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -2497,7 +2525,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -2523,7 +2551,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 105,
+  "rank": 106,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -2546,7 +2574,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -2569,7 +2597,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -2592,7 +2620,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -2615,7 +2643,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -2638,7 +2666,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -2661,7 +2689,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -2684,7 +2712,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -2709,7 +2737,7 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -2735,7 +2763,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -2760,7 +2788,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -2786,7 +2814,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -2814,7 +2842,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
