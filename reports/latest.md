@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-04 20:57 UTC · 4935 tracked signals · 117 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 57 new this run_
+_Last updated 2026-12-05 07:57 UTC · 4870 tracked signals · 117 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 30 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 251 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 5 | $13.9k | 246 |
 | [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 3 | $40.0k | 22 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 24 |
-| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 2 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 18 |
+| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 3 |
 | [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 22 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 9 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 10 |
 | [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 20 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 13 | $3.9k | 35 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 19 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 13 | $3.9k | 39 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 18 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 4 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 6 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 5 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -83,7 +83,7 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 |---|---|---|---|---|
 | 55 | [Why are VCs paying 30–90x ARR for AEO startups when there are already 300+ comp…](https://www.reddit.com/r/SaaS/comments/1x7hfjs/why_are_vcs_paying_3090x_arr_for_aeo_startups/) | AI agents & workflow automation | 0▲ 0💬 | reddit/r/SaaS |
 | 42 | [Show HN: Indigene – native plants for where you stand](https://indigene.app/) | AI agents & workflow automation | 101▲ 20💬 | hackernews |
-| 41 | [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) | AI agents & workflow automation | 54▲ 51💬 | devto |
+| 41 | [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) | AI agents & workflow automation | 57▲ 54💬 | devto |
 | 41 | [One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @…](https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h) | AI agents & workflow automation | 54▲ 34💬 | devto |
 | 40 | [Stop Trusting Random AI Chatbots With Islamic Finance Questions. Start With The…](https://medium.com/@scientistsyeda/stop-trusting-random-ai-chatbots-with-islamic-finance-questions-start-with-these-7-ce1f90d3eae2?source=rss------islamic_finance-5) | Islamic fintech & Shariah-compliant finance, Halal economy & Muslim lifestyle | 0▲ 0💬 | rss/medium_islamic_finance |
 | 40 | [💬 Why would they burn Jewish owned businesses in Marseille and leave Muslim own…](https://news.ycombinator.com/item?id=50141837) | AI in education & e-learning, Halal economy & Muslim lifestyle | 0▲ 0💬 | hackernews/comment |
@@ -120,9 +120,9 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 ## Latest market intelligence
 
 **AI agents & workflow automation**
+- [VOC.AI Opens Amazon Review Data to Product Teams, Marketers - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmdobGltWUI0LWNEeXBmNEFjT1JEMWMzWWxSdGhYR0RodVhDcXF1MV8tbXR2N3JNU1J3SlNYc1RHUmdsZDZQeVFFS0xtbXF6Z0FON2Vwb0x3eDZfQWt1ZF9VT3llYWpCSFhvNkduQ1poelNzaURTTUJaT2ZuUjNNby0tRUY2alRiYlNlckdqQWg5RFlidFVFZzln?oc=5) (2026-12-05)
 - [Global AI DevOps Market Analysis Report 2026-2030 \| Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Ora…](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyalAydklvS0d5VmRoekNBenNrYlZLWnV5dzJyU3FvM3NXRlJlVkJ3S2xlRF84c1JIMkpOUXRpZHhMWFVYbHNzM1hscGFrVUlJeDVkLWhuT0xuaV8ta1pyQnhn?oc=5) (2026-12-04)
-- [Property Management Software Market: How AI And Cloud Tools Are Changing Rental Operations - SNS Insider](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TWWQ0VVc0aGtrWWZ2UVdiQU05VF80LTcwN0V3YjdReDc4TU05VnBfWTZ0YnI2WWN4TThvRkJTejg4QldGakpxVFEtVy1nLU1SSHZvRjB5NUt0YktfQkFRSU5OODk0WGUwRnQ5WXdqc0cycERLc1YxOGp3?oc=5) (2026-12-04)
-- [Autonomous Process Orchestration Market to Reach USD 65.70 Billion by 2036 at 17.5% CAGR - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHh2VE5iRGNRWjZGYVBTc2FKS20yZmZVUG1jWHNLSTRZZjlPUXhoQ3ljYU5faFZyRDNVWHI1bFBvb3o1eEZ5WWlMbDBvUDFoTU5lM1oyc3VFTnVaZ2lybXRtSFpjRnZMUTFGd2h1eXp4UTMzc3MxaC1kNU0yMXM5Q1JyUGJ6QVR3WnFNWGxEMEM2Zi16NkpKa1ln?oc=5) (2026-12-04)
+- [Non-Silicone Release Agent Market Outlook 2026-2032: Competitive Insights and Demand Forecast - openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDVCZjNyTjN1WWNxN01aenhWQ3VIMUxsUE9xX2lnWi1JdjRQbTktZkJzZzN4YzBGcjJUZ2NncWhNeGE3TmJwWFF1T1Y3LWZPSXZkQ2NueWFZZlktU2RXSjlxM21SaUtFNnJ1STVqZ01neVZUbjN3RHFtNGJtd3VId2VpRWpPb1NhZzBTZ3ZUYTQ?oc=5) (2026-12-04)
 
 **Healthcare AI & digital health**
 - [GEHC Expands AI Collaboration With DeepHealth Into X-ray Imaging - The Globe and Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdUNibTZhRGpBaGhNZUY4Z2NpR19ZYmdHWDdNN0dYT1NRcDJHdTNScEU1TXU2QjFFX1FPcm1MREtFekNmdHptRFBrMXlUaktLZ2VxWUdlQ1UwNkFMUWRHbnNmMGxSeGllQ2RsbzY3WmFnWFlDNlNxUTRBVnBBQWpVR3J2SUp2U3h4cnBJaVJUYWJZWUlyd2JHQkhuR3RyZVM4VXBNZkpfUW5hTFRkUURoMnlXdWJyVmRxOVhKeC1JajV6OW04ekJfWjVOMGdLYkVDNG5aR20wcjN2bkljaWNoZUpIaw?oc=5) (2026-12-03)
@@ -140,9 +140,9 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Legal AI Software Market worth $21.43 billion by 2031 - Report by MarketsandMarkets™ - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFdDSEdYYWZDTXBTRTZ4VkRUSjBlNjF4djZEM2dXWGZNT25wcm8xMW02RF80NFRjOHVEU1RvMjYyNEEwWXMzU1BoVUhfckZTdFg0M2pjRDlTSXF1MmlXMUNqTzV1cTZOUVd6bG1taVRZTEc5TjBzbFEyOW1ONUU0emFTWUh6Yll6MnpZM01SaHBXVGZZRWtkRnlB?oc=5) (2026-12-01)
 
 **AI cybersecurity**
+- [Tech ETF Areas That Benefit From Rising Cybersecurity Demand - Nasdaq](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVkzNVZiTHlDX01YUllEYWFPWENZZFFzLXFqZlpveU1UbkUwLVlLOXIyUFROSVdGSmsydm5OSDVkZDFyNFRweUlhb0tSUXMzZWRPTC1famx1RjVhMlh6UWxUbE9nNEs5Q3dpRmI0a3JzZlR4MUJGM2dTbnQtaVZYRHIzNHVwVVVJN2c?oc=5) (2026-12-04)
 - [New Report Reveals About Half of Small Business AI Tasks Are Now Autonomous, Highlighting Both Opportunity and Risks fo…](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRk56VnY4VnpRNEhwaC1rTTRVRi1MYzR0bE56c1k5OUh1VlhKVmluV0pSV1VTYlZZUDlLbTJMdldZVXBYWFNSV3Bod2xYT3luYWpfZnJPb1lOLWtFTjY5a0ltVE9MZS12bmJzQXd1Qmk5SDJSNmdiU2prdzlWUXJJd3I0eUh0MFNsVVdn?oc=5) (2026-12-03)
 - [Thales and Netcompany Bet on Sovereignty to Win Europe’s Cyber Market - The Futurum Group](https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXh2SWFiZmxWUEZfQmZMUlBUdGViaW5tRDNWSU9vZ0lTU1dsRThoQmU0R3U1dnF3ei04dVRjU0phOEdOOHk5QlY5cUxEeEdxVUJEdlZZNEVVTDYtWUJodzMxdXVod3YtVkI4M2NWMTh6bDY3NUltZTNMT2hBZEpvNjRzeV9tZnV0NlVWNmlhb1R2LUs0OTYyQnktc0hJWkpNOVg2Snpn?oc=5) (2026-11-13)
-- [Sekoia recognized as an Innovator in Frost & Sullivan’s Frost Radar™: AI SOC - Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWJ4cHZTMHYxc2N1TXVDaXozcjZaSmNoLXdMck83dVJKTW1KMlo3bktUN1F0WFA2ZUpqNVoxOGJtYk1EcGRpTm82b3hqZEtoUlgzX01KYkJzbnV5ZGJ6RkZqXzJQZDhXTVdiMnBtSGZjZmN5LXFRai1Lbmg1R0d1VU1ZeEdkR2lGYXdJc2p0RTR4WmhKY0E?oc=5) (2026-11-12)
 
 **Islamic fintech & Shariah-compliant finance**
 - [Malaysia Private Equity Market Size, Share, Trends, Industry Growth and Comprehensive Analysis 2026-2034 - openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVmotbUNPY2wxOGt1bUtvOHV0TC15WkhpWThVbnVvcnVyazZGQTBuQzNnU3k4c01Uc0FEVFdld2haZ0M3ekw2Wng4QlZzTFBPUFRYUXJERDUtZzZPaGFzTWhnd1ljUURMQUt3dDA2eTZnS2RJQjUwcTRVQW5GZG9Ya3hhWEtHZjFDdGRaT2F6OEdsLWRBdENReg?oc=5) (2026-10-06)
@@ -170,10 +170,10 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | Source | Signals | Status |
 |---|---|---|
 | producthunt | 38 | ok |
+| hackernews | 279 | ok |
 | rss | 63 | ok |
-| hackernews | 299 | ok |
-| google_news | 67 | ok |
-| devto | 398 | ok |
+| google_news | 114 | ok |
+| devto | 401 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -196,8 +196,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
  },
  "hnrss.org": {
   "requests": 2,
-  "ok": 2,
-  "not_modified": 0,
+  "ok": 0,
+  "not_modified": 2,
   "retries": 0,
   "errors": {}
  },
@@ -223,14 +223,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 53,
+  "requests": 54,
   "ok": 0,
   "not_modified": 0,
-  "retries": 39,
+  "retries": 40,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 48
+   "429": 49
   }
  }
 }
