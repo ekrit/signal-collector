@@ -218,7 +218,7 @@
   "score": 56.29,
   "llm": null,
   "first_seen": "2026-12-06T07:43:19+00:00",
-  "last_seen": "2026-12-08T18:39:36+00:00",
+  "last_seen": "2026-12-09T11:35:29+00:00",
   "uid": "77430086c056d744"
  },
  {
@@ -1230,6 +1230,34 @@
  },
  {
   "rank": 50,
+  "source": "devto",
+  "source_id": "5214222",
+  "title": "HubSpot Total Cost of Ownership (2026): Onboarding, Contact Tiers & Renewal Audit",
+  "url": "https://dev.to/tcoaudit/hubspot-total-cost-of-ownership-2026-onboarding-contact-tiers-renewal-audit-5ejh",
+  "text": "At 25,000 marketing contacts and five Core Seats, HubSpot Marketing Hub Professional totals **$82,740 over 36 months** at steady list rates.\n\nAdd five separate Sales Hub Professional seats and the second onboarding fee, and that three-year bill climbs to **$102,240**. At 50,000 contacts on Enterprise, our modeled example hits **$208,500**.\n\n## Quick Verdict: HubSpot vs. Flat-Cap Stacks\n\nMost growing teams do not need enterprise multi-touch attribution. They need clean funnels, email automation, and a pipeline that does not punish list growth.\n\nAt a 25,000-contact workload over 36 months, flat-cap alternatives cut the bill by 84% to 96%:\n\n- **Systeme.io Unlimited** ($97/month ceiling, $0 onboarding) totals **$3,492** over 36 months ($2,910 on annual billing at $970/year).\n- **Beehiiv 25k Subscriber Tier** ($199/month, 0% paid revenue share, $0 onboarding) totals **$7,164**.\n- **GoHighLevel Agency Unlimited** ($377/month including LeadConnector email and SMS wallets, $0 onboarding) totals **$13,572**.\n\nYou can test your exact contact count and seat mix in the [TCO Audit SaaS Tax Calculator](https://tcoaudit.com/tco-calculator).\n\n## 1. The Four Meters Inside HubSpot's 2026 Rate Card\n\nHubSpot publishes its core plans openly. The trap is not secrecy; it is how four separate meters stack on top of each other once you sign an annual order form.\n\n**1. Mandatory onboarding fees ($1,500 to $7,000 per Hub):** Direct contracts enforce a one-time onboarding fee of $3,000 for Marketing Hub Pro, $7,000 for Marketing Hub Enterprise, $1,500 for Sales Hub Pro, and $3,500 for Sales Hub Enterprise.\n\nBuy Marketing Pro and Sales Pro together and you pay $4,500 on day one for remote setup coaching, with no custom migration included.\n\nHubSpot only waives its direct fee if you hire a certified Solutions Partner, which typically costs $5,000 to $15,000 anyway.\n\n**2. Marketing contact tiers:** Marketing Hub Pro starts at $890/month with 2,000 marketing contacts included. The first four 5,000-contact blocks cost $250/month each, and the next four cost $225/month each.\n\nAt 25,000 marketing contacts, four $250 blocks plus one $225 block add $1,225/month (covering up to 27,000 contacts). Marketing Hub Enterprise starts at $3,600/month with 10,000 contacts included and adds capacity in 10,000-contact blocks.\n\n**3. Paid seats:** Marketing Hub Pro includes three Core Seats and charges $50/month for each extra Core Seat. Sales Hub Pro lists Sales Seats at $100/month each, and Sales Hub Enterprise at $150/month each.\n\nA Sales Seat includes Core Seat access for the same user. Adding five separate Sales Hub Pro users on top of five Core Seat users adds $19,500 over 36 months at steady rates, including Sales Hub onboarding.\n\n**4. Commitment and renewal rules:** Under HubSpot's General Terms (section 3.2), subscription fees may rise to the list price in effect at renewal, with at least 30 days' advance notice. Crossing your marketing contact tier triggers an automatic upgrade, prorated for the rest of the current term.\n\nThink of HubSpot's pricing ladder as a ratchet wrench. It clicks upward effortlessly and refuses to spin backward mid-term.\n\n## 2. Modeled 36-Month HubSpot TCO (25,000 & 50,000 Contacts)\n\nThe table below uses published USD list rates for the Marketing Contacts model and includes one-time onboarding across three 12-month terms.\n\nThe 5% column applies a hypothetical 5% increase to recurring fees at each of the two annual renewals.\n\n| CRM / Funnel Stack | Upfront Onboarding | Year 1 Run Rate | 36-Month Baseline | 36 Months (5% Renewal Increases) |\n|---|---|---|---|---|\n| **HubSpot Mktg Ent + Sales Ent** (50k contacts, 5 Core + 10 Sales Seats) | $10,500 | $5,500/mo | **$208,500** | $218,565 |\n| **HubSpot Mktg Pro + Sales Pro** (25k contacts, 5 Core + 5 separate Sales Seats) | $4,500 | $2,715/mo | **$102,240** | $107,208 |\n| **HubSpot Marketing Hub Pro** (25k contacts, 5 Core Seats) | $3,000 | $2,215/mo | **$82,740** | $86,793 |\n| **GoHighLevel Agency Unlimited** (25k + LC Wallet) | $0 | $377/mo | **$13,572** | N/A |\n| **Beehiiv 25k Subscriber Tier** (0% Paid Rev Share) | $0 | $199/mo | **$7,164** | N/A |\n| **Systeme.io Unlimited** (Unlimited Contacts & Sends) | $0 | **$97/mo** | **$3,492** | N/A |\n\n*Worked math notes:*\n- **Marketing Hub Pro:** $890 base (3 Core Seats) + $100 (2 extra Core Seats) + $1,225 (contact blocks) = **$2,215/month**. Over 36 months plus $3,000 onboarding = **$82,740**.\n- **Combined Pro:** Adds five separate $100 Sales Seats ($2,715/month) and $1,500 Sales Hub onboarding ($4,500 total onboarding) = **$102,240**. (If the same users hold both roles, overlapping Sales Seats reduce total seat count.)\n- **Enterprise:** $3,600 base (5 Core Seats) + four $100 contact blocks (40k extra) + ten separate $150 Sales Seats = **$5,500/month** plus $10,500 onboarding = **$208,500**.\n- **5% renewal scenario:** `12 * monthly_rate * (1 + 1.05 + 1.05^2) + onboarding`, rounded to the nearest dollar.\n\n## 3. Three Practical Ways to Cut a HubSpot Bill Before Renewal\n\nIf you are already inside an annual contract, do not panic and rip everything out next Tuesday. Use three targeted moves before your renewal window locks.\n\n**1. Scrub marketing contacts ahead of renewal:** Set inactive or unengaged contacts to non-marketing status. The status change takes effect on your next contact update date (generally the first of the next month or your renewal date, whichever comes first), though your billed tier stays locked until renewal.\n\nHubSpot asks Professional and Enterprise customers to request a tier downgrade through their Contract Manager at least five business days before renewal. At published Pro rates, dropping from 25,000 to 10,000 marketing contacts cuts contact charges from $1,225 to $500/month, saving $725/month once active.\n\n**2. Decouple broadcast email and funnels from your CRM:** Check how much of your paid contact tier goes toward newsletters or top-of-funnel lead magnets. Keep active sales pipeline accounts inside your CRM, and move newsletters to Beehiiv or funnels to Systeme.io Unlimited.\n\n**3. Negotiate renewal caps in writing:** Never sign a Year 1 discount without writing a hard 3% to 5% renewal cap off the *discounted* rate (not list price) into the order form. Otherwise, a 30% Year 1 promo turns into a 43% Year 2 bill shock.\n\n## 4. The Honest Catch: When HubSpot Earns Its Price\n\nAlthough HubSpot's contact-tier math punishes newsletter and funnel businesses, pretending Systeme.io replaces an enterprise CRM is dishonest.\n\nHubSpot earns its $82,740 to $208,500 three-year bill when you have 10+ B2B account executives running multi-stage deals, strict territory permissions, native attribution across paid ads and closed-won ARR, and a RevOps manager maintaining custom objects.\n\nIf your team has fewer than five sales reps and mainly captures leads, sends email sequences, and sells digital products or retainers, you are paying enterprise rent for a studio apartment. Move the database before your next renewal auto-locks.\n\nRead the full audit and FAQ on [TCO Audit](https://tcoaudit.com/articles/hubspot-total-cost-of-ownership-hidden-fees-audit), review the parent [CRM, Funnel & Newsletter TCO Guide (2026)](https://tcoaudit.com/articles/crm-newsletter-funnel-tco-guide), or model your contact tier in the [SaaS Tax Calculator](https://tcoaudit.com/tco-calculator).",
+  "author": "tcoaudit",
+  "created_at": "2026-12-08T11:39:07Z",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 5500.0,
+  "revenue_evidence": "Ent + Sales Ent** (50k contacts, 5 Core + 10 Sales Seats) | $10,500 | $5,500/mo | **$208,500** | $218,565 | | **HubSpot",
+  "revenue_confidence": 0.6,
+  "industries": [
+   "ecommerce_tools"
+  ],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 30.55,
+  "llm": null,
+  "first_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-09T11:35:29+00:00",
+  "uid": "3bfccd0a4a6a691e"
+ },
+ {
+  "rank": 51,
   "source": "reddit/r/SaaS",
   "source_id": "1x1d8by",
   "title": "how many years did it take you before saas actually paid your bills?",
@@ -1252,7 +1280,7 @@
   "uid": "5bcdb27de01ac8d1"
  },
  {
-  "rank": 51,
+  "rank": 52,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xfb8n0",
   "title": "using my own product to scale my product ($120k now btw) is the most meta feedback loop ever",
@@ -1275,7 +1303,7 @@
   "uid": "305ff582cfbf2ddb"
  },
  {
-  "rank": 52,
+  "rank": 53,
   "source": "reddit/r/SaaS",
   "source_id": "1x1kv73",
   "title": "It took us 7 months to reach $1K MRR on Stripe. Here's what actually happened.",
@@ -1300,7 +1328,7 @@
   "uid": "4384632d3989beae"
  },
  {
-  "rank": 53,
+  "rank": 54,
   "source": "reddit/r/microsaas",
   "source_id": "1x3v6h7",
   "title": "We were so focused on growing our SaaS internationally that we almost overlooked the customers in our own country.",
@@ -1325,7 +1353,7 @@
   "uid": "cbe9ecfc0ee23897"
  },
  {
-  "rank": 54,
+  "rank": 55,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x58c6l",
   "title": "We finally figured out how to get customers for our SaaS. Now we have a different problem.",
@@ -1350,7 +1378,7 @@
   "uid": "31469b887e85b4c2"
  },
  {
-  "rank": 55,
+  "rank": 56,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/1b90c84f7dec",
   "title": "Solo Founder. Zero Ads. Zero Employees. $20,400 MRR. Here Is Exactly How.",
@@ -1373,7 +1401,7 @@
   "uid": "9bb5d91d5b3143af"
  },
  {
-  "rank": 56,
+  "rank": 57,
   "source": "devto",
   "source_id": "5159852",
   "title": "2.9% Stripe = 7.21% Global SaaS? Effective Fee Audit Across Payment Gateways & MoRs",
@@ -1403,7 +1431,7 @@
   "uid": "78aa714b859960f6"
  },
  {
-  "rank": 57,
+  "rank": 58,
   "source": "reddit/r/microsaas",
   "source_id": "1xbcsd4",
   "title": "I stopped building AI apps and started doing Reddit marketing by hand. $17k MRR, two YC clients and a $1B enterprise.",
@@ -1426,7 +1454,7 @@
   "uid": "964e4ca93ab0cffc"
  },
  {
-  "rank": 58,
+  "rank": 59,
   "source": "devto",
   "source_id": "5127964",
   "title": "From Agency Burnout and One Year of Savings to $15K MRR: How Daniel Nguyen Built BoltAI",
@@ -1452,7 +1480,7 @@
   "uid": "5065fa908d52015a"
  },
  {
-  "rank": 59,
+  "rank": 60,
   "source": "reddit/r/SaaS",
   "source_id": "1xkz59g",
   "title": "quick game if you run a SaaS",
@@ -1475,7 +1503,7 @@
   "uid": "bf1bd61b95622fb4"
  },
  {
-  "rank": 60,
+  "rank": 61,
   "source": "devto",
   "source_id": "5076274",
   "title": "App Store & RevenueCat Fees: 15% vs 30% Tiers (The True Net Margin Guide)",
@@ -1503,7 +1531,7 @@
   "uid": "0c1fa248ee62294d"
  },
  {
-  "rank": 61,
+  "rank": 62,
   "source": "reddit/r/alphaandbetausers",
   "source_id": "1xhunnt",
   "title": "4 months ago, I posted my instagram post builder app in here with 57 downloads and like 5 subs. Here is what has changed since.",
@@ -1526,7 +1554,7 @@
   "uid": "b8c418ea30e8f80c"
  },
  {
-  "rank": 62,
+  "rank": 63,
   "source": "devto",
   "source_id": "5106954",
   "title": "What Stripe, Polar and Sendclap each take from a $5 tip and a $50 sale",
@@ -1557,7 +1585,7 @@
   "uid": "bd790620af4cad2d"
  },
  {
-  "rank": 63,
+  "rank": 64,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xbtpt8",
   "title": "I thought I had a $799/month SaaS business figured out. Then 3 potential customers told me they wouldn't pay for it.",
@@ -1580,7 +1608,7 @@
   "uid": "92614843dde9ba11"
  },
  {
-  "rank": 64,
+  "rank": 65,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/d78bb1e48665",
   "title": "The Unseen Infrastructure: How Solo Founders Are Quietly Earning $23,000 to $100,000 a Month…",
@@ -1603,7 +1631,7 @@
   "uid": "02eb80a4bb5f17ad"
  },
  {
-  "rank": 65,
+  "rank": 66,
   "source": "devto",
   "source_id": "5196755",
   "title": "What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026)",
@@ -1625,11 +1653,11 @@
   "score": 26.51,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-08T18:39:36+00:00",
+  "last_seen": "2026-12-09T11:35:29+00:00",
   "uid": "09b3ac0de01fdbc9"
  },
  {
-  "rank": 66,
+  "rank": 67,
   "source": "reddit/r/SaaS",
   "source_id": "1xm6xx9",
   "title": "[USA-CO][TECH] Bootstrapped dealership software with paying customers seeking sales & marketing cofounder (buy-in, up to 30%)",
@@ -1652,7 +1680,7 @@
   "uid": "d0ef160ad332f1ab"
  },
  {
-  "rank": 67,
+  "rank": 68,
   "source": "reddit/r/SaaS",
   "source_id": "1wvryxj",
   "title": "$3K5 MRR in 1 month how would you scale this to $100K MRR?",
@@ -1679,7 +1707,7 @@
   "uid": "e96bd6d1e279aa0e"
  },
  {
-  "rank": 68,
+  "rank": 69,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgq2w",
   "title": "Dumber Ideas Get Better Reach",
@@ -1702,7 +1730,7 @@
   "uid": "60f816b083d185bd"
  },
  {
-  "rank": 69,
+  "rank": 70,
   "source": "reddit/r/SaaS",
   "source_id": "1xgywvf",
   "title": "Day 196 of $10k MRR building Journey",
@@ -1725,7 +1753,7 @@
   "uid": "60e43e0f02471b8e"
  },
  {
-  "rank": 70,
+  "rank": 71,
   "source": "reddit/r/SaaS",
   "source_id": "1xstvay",
   "title": "Day 205 of $10k MRR journey",
@@ -1748,7 +1776,7 @@
   "uid": "3869ccc4a07cd9ab"
  },
  {
-  "rank": 71,
+  "rank": 72,
   "source": "reddit/r/SaaS",
   "source_id": "1x2ytlu",
   "title": "Day 60 Building in Public: $2K in Sales, $24K ARR, and Chasing $5K MRR",
@@ -1771,7 +1799,7 @@
   "uid": "87d6c40ee5a0d407"
  },
  {
-  "rank": 72,
+  "rank": 73,
   "source": "reddit/r/SaaS",
   "source_id": "1xbst67",
   "title": "When did you move beyond Stripe for usage based SaaS billing?",
@@ -1794,7 +1822,7 @@
   "uid": "7f4c3587b8f2df37"
  },
  {
-  "rank": 73,
+  "rank": 74,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTFBMMkkwMDFWbXVwZjVRSWZteG5nVEZ6dFJEZnlNYXpRODhEN19wdlRJSzdHUmh0RW9LS1lXbHhMV0ZWNDc5VU9oUnRXQlRPUXBnbFBKWVZXQUtaaFdEd2RR",
   "title": "This app is making $2,000 PER DAY｜Starter Story - finance.biggo.com",
@@ -1817,7 +1845,7 @@
   "uid": "906e0e7c45fe4249"
  },
  {
-  "rank": 74,
+  "rank": 75,
   "source": "rss/medium_bootstrapping",
   "source_id": "https://medium.com/p/4b88c9961a16",
   "title": "FeedbackPanda Hit $55,000 a Month With No Employees. Its Founders Call That a Mistake",
@@ -1840,7 +1868,7 @@
   "uid": "72e209204862d6cf"
  },
  {
-  "rank": 75,
+  "rank": 76,
   "source": "reddit/r/SaaS",
   "source_id": "1xgu4pq",
   "title": "What payment data from 24 small products taught me about pricing: credits, one-time sales, lifetime deals and decay",
@@ -1863,7 +1891,7 @@
   "uid": "6130e52ee253a318"
  },
  {
-  "rank": 76,
+  "rank": 77,
   "source": "reddit/r/SaaS",
   "source_id": "1xn5avl",
   "title": "944 signups. 9 paid users. $89.91 in revenue. I’ve never worked harder for ninety bucks in my life, and I’ve never been prouder.",
@@ -1886,7 +1914,7 @@
   "uid": "1a8560060617023c"
  },
  {
-  "rank": 77,
+  "rank": 78,
   "source": "reddit/r/SaaS",
   "source_id": "1x7bh9i",
   "title": "My side project is making more than my 9-5",
@@ -1909,7 +1937,7 @@
   "uid": "36be12bc82761ba0"
  },
  {
-  "rank": 78,
+  "rank": 79,
   "source": "reddit/r/SideProject",
   "source_id": "1x9h1yz",
   "title": "My side project outgrew my 9-5 salary",
@@ -1932,7 +1960,7 @@
   "uid": "71a93d238e3d6175"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3vko7",
   "title": "My solo iOS app made $7.6k in the last 28 days. I chose to build the hard parts myself.",
@@ -1955,7 +1983,7 @@
   "uid": "846c975f08e8cc96"
  },
  {
-  "rank": 80,
+  "rank": 81,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xklobj",
   "title": "I just generated $3700 MRR in 17 days with my new SaaS. Here's my strategy",
@@ -1978,7 +2006,7 @@
   "uid": "5bb52c95c8d63f68"
  },
  {
-  "rank": 81,
+  "rank": 82,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTE1KWjMtNVFUc0VsLV9GV1gwbmZJcl91TmJSal9seWR4bllsdXp0Rzlyckp2RzRNWnY5Y0kyTUNic3R0V1FwQXVacV9TbG9wUnJRVjdkSkI5T3I3MW03T3Zz",
   "title": "My First SaaS Project Just Hit $11K/Month｜Starter Story - finance.biggo.com",
@@ -2001,7 +2029,7 @@
   "uid": "236b709e17095ac8"
  },
  {
-  "rank": 82,
+  "rank": 83,
   "source": "reddit/r/SaaS",
   "source_id": "1wz4u1r",
   "title": "how i got my first software to €3k mrr with zero ad spend",
@@ -2024,7 +2052,7 @@
   "uid": "50baa5d844b4b308"
  },
  {
-  "rank": 83,
+  "rank": 84,
   "source": "reddit/r/SaaS",
   "source_id": "1wzakqc",
   "title": "My first AI-built app just got its first organic customer",
@@ -2047,7 +2075,7 @@
   "uid": "2656f7c2e34dcb2d"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "source": "hackernews/comment",
   "source_id": "50572799",
   "title": "Comment on: UK government forced to admit it issued Apple a secret encryption order",
@@ -2073,7 +2101,7 @@
   "uid": "56d39902e3e7ce96"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf6g7v",
   "title": "I recently launched my 8th product and scaled to $8000 purely organic. Here's the playbook.",
@@ -2096,7 +2124,7 @@
   "uid": "138ff969b020b3be"
  },
  {
-  "rank": 86,
+  "rank": 87,
   "source": "devto",
   "source_id": "5197144",
   "title": "Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.",
@@ -2118,11 +2146,11 @@
   "score": 20.71,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-08T18:39:36+00:00",
+  "last_seen": "2026-12-09T11:35:29+00:00",
   "uid": "28c83161a856e7d9"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "source": "reddit/r/microsaas",
   "source_id": "1wqr1cy",
   "title": "an ai website builder made my one-person SaaS look like a real company, and churn talk changed",
@@ -2145,7 +2173,7 @@
   "uid": "d7d7b9cb1f6fa4ed"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "source": "hackernews/comment",
   "source_id": "50421607",
   "title": "Comment on: Ask HN: What are you working on? (November 2026)",
@@ -2171,7 +2199,7 @@
   "uid": "40570aef3dc7df37"
  },
  {
-  "rank": 89,
+  "rank": 90,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2194,7 +2222,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 90,
+  "rank": 91,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2217,7 +2245,7 @@
   "uid": "ea4e86c3ae035657"
  },
  {
-  "rank": 91,
+  "rank": 92,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgrcp",
   "title": "I thought I was making $2K MRR. The actual number was closer to $1.4K",
@@ -2240,7 +2268,7 @@
   "uid": "0bfb36656ddfeb81"
  },
  {
-  "rank": 92,
+  "rank": 93,
   "source": "reddit/r/SaaS",
   "source_id": "1xje03l",
   "title": "How do you deal with aggressive/malicious competition?",
@@ -2263,7 +2291,7 @@
   "uid": "66eb015a75f28bef"
  },
  {
-  "rank": 93,
+  "rank": 94,
   "source": "reddit/r/microsaas",
   "source_id": "1x8z75b",
   "title": "Bootstrapped AI SaaS doing ~$10.7K/month in revenue - exploring an exit",
@@ -2286,7 +2314,7 @@
   "uid": "0529e7594e0e6c94"
  },
  {
-  "rank": 94,
+  "rank": 95,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf5jvv",
   "title": "Been doing this since I was 19, now trying to figure out how to find the right long-term fit, how’d you approach that?",
@@ -2309,7 +2337,7 @@
   "uid": "4f844cf7c91045cc"
  },
  {
-  "rank": 95,
+  "rank": 96,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xobrto",
   "title": "Is it possible to sell an online clothing brand that’s doing over $10,000 a month",
@@ -2332,7 +2360,7 @@
   "uid": "72f88d81e036cc8a"
  },
  {
-  "rank": 96,
+  "rank": 97,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/93669876f9ea",
   "title": "How a Solo Founder Reached $10K MRR — And What You Can Learn From His Journey",
@@ -2355,7 +2383,7 @@
   "uid": "3ab4825af67feb1d"
  },
  {
-  "rank": 97,
+  "rank": 98,
   "source": "reddit/r/SaaS",
   "source_id": "1wwzue4",
   "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do",
@@ -2378,7 +2406,7 @@
   "uid": "702d68052b74f4b4"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "source": "reddit/r/SaaS",
   "source_id": "1x7lvaz",
   "title": "My SaaS just crossed $1.5k mrr and i just cant believe it",
@@ -2401,7 +2429,7 @@
   "uid": "5b533b21e4013bcd"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "source": "reddit/r/SideProject",
   "source_id": "1xase0i",
   "title": "I made a pizzeria its own ordering app so regulars stop paying DoorDash 30%. First paying customer is live",
@@ -2424,7 +2452,7 @@
   "uid": "8e8171f07db7e4c7"
  },
  {
-  "rank": 100,
+  "rank": 101,
   "source": "reddit/r/SaaS",
   "source_id": "1wy4wbu",
   "title": "Too good to be true? 13k installs, 4.7 stars, ~€22k revenue. All in I'm still in the minus",
@@ -2447,7 +2475,7 @@
   "uid": "459947a9ecb91e05"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "source": "reddit/r/microsaas",
   "source_id": "1x6bz8w",
   "title": "7 pricing mistakes that quietly cap a micro-SaaS at $2k MRR",
@@ -2470,7 +2498,7 @@
   "uid": "0f2a1714ca916651"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -2493,7 +2521,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -2516,7 +2544,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -2539,7 +2567,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 105,
+  "rank": 106,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -2562,7 +2590,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -2585,7 +2613,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -2608,7 +2636,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -2631,7 +2659,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -2657,7 +2685,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -2680,7 +2708,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -2703,7 +2731,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -2726,7 +2754,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -2749,7 +2777,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "source": "devto",
   "source_id": "5192755",
   "title": "Sustainable Startup Sales for SaaS Ventures: Building Long Term Growth",
@@ -2771,11 +2799,11 @@
   "score": 13.29,
   "llm": null,
   "first_seen": "2026-12-06T07:43:19+00:00",
-  "last_seen": "2026-12-08T18:39:36+00:00",
+  "last_seen": "2026-12-09T11:35:29+00:00",
   "uid": "ba0709b288d1f71d"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -2798,7 +2826,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -2821,7 +2849,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -2844,7 +2872,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -2869,7 +2897,7 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 119,
+  "rank": 120,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -2895,7 +2923,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -2920,7 +2948,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 121,
+  "rank": 122,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -2946,7 +2974,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -2974,7 +3002,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
