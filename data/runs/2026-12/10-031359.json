@@ -1,0 +1,90 @@
+{
+ "sources": {
+  "producthunt": {
+   "count": 39,
+   "seconds": 0.1
+  },
+  "hackernews": {
+   "count": 289,
+   "seconds": 10.7
+  },
+  "rss": {
+   "count": 57,
+   "seconds": 25.2
+  },
+  "google_news": {
+   "count": 140,
+   "seconds": 26.1
+  },
+  "devto": {
+   "count": 422,
+   "seconds": 51.2
+  },
+  "reddit": {
+   "count": 0,
+   "seconds": 119.7
+  }
+ },
+ "http": {
+  "dev.to": {
+   "requests": 46,
+   "ok": 25,
+   "not_modified": 21,
+   "retries": 0,
+   "errors": {}
+  },
+  "hn.algolia.com": {
+   "requests": 10,
+   "ok": 10,
+   "not_modified": 0,
+   "retries": 0,
+   "errors": {}
+  },
+  "hnrss.org": {
+   "requests": 6,
+   "ok": 1,
+   "not_modified": 1,
+   "retries": 4,
+   "errors": {
+    "502": 4
+   }
+  },
+  "medium.com": {
+   "requests": 5,
+   "ok": 5,
+   "not_modified": 0,
+   "retries": 0,
+   "errors": {}
+  },
+  "news.google.com": {
+   "requests": 16,
+   "ok": 16,
+   "not_modified": 0,
+   "retries": 0,
+   "errors": {}
+  },
+  "www.producthunt.com": {
+   "requests": 1,
+   "ok": 1,
+   "not_modified": 0,
+   "retries": 0,
+   "errors": {}
+  },
+  "www.reddit.com": {
+   "requests": 52,
+   "ok": 0,
+   "not_modified": 0,
+   "retries": 38,
+   "errors": {
+    "403": 2,
+    "404": 3,
+    "429": 47
+   }
+  }
+ },
+ "started": "2026-12-10T03:13:51+00:00",
+ "new": 36,
+ "fetched": 947,
+ "tracked": 4740,
+ "finished": "2026-12-10T03:13:59+00:00"
+}

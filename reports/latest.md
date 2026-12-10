@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-09 11:35 UTC · 4782 tracked signals · 124 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 47 new this run_
+_Last updated 2026-12-10 03:13 UTC · 4740 tracked signals · 125 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 36 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,15 +8,15 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 6 | $22.9k | 257 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 4 | $61.7k | 32 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 34 |
-| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 2 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 6 | $22.9k | 275 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 4 | $61.7k | 34 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 35 |
+| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
 | [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 26 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 1 | $20.0k | 12 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 24 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 46 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 18 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 25 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 55 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 19 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 3 |
 | [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 11 |
 
@@ -114,35 +114,36 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [What Stripe, Polar and Sendclap each take from a $5 tip and a $50 sale](https://dev.to/backmeupplz/what-stripe-polar-and-sendclap-each-take-from-a-5-tip-and-a-50-sale-1mc) — needs review: crypto
 - [$3K5 MRR in 1 month how would you scale this to $100K MRR?](https://www.reddit.com/r/SaaS/comments/1wvryxj/3k5_mrr_in_1_month_how_would_you_scale_this_to/) — needs review: gaming
 - [From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a payi…](https://www.reddit.com/r/SaaS/comments/1xblvsx/from_0_to_1k_mrr_how_fixing_my_seo_funnel_turned/) — needs review: gaming
+- [💬 If you hover over a dot and pause for a sec, it shows the name of the college…](https://news.ycombinator.com/item?id=50832822) — needs review: music
 - [Show Me Your API Bill, Not Just Your MRR](https://dev.to/nodex/show-me-your-api-bill-not-just-your-mrr-1ghc) — needs review: crypto
 - [💬 > This isn’t iOS or a game console And iOS and game consoles aren't even the …](https://news.ycombinator.com/item?id=50048217) — needs review: gaming
 
 ## Latest market intelligence
 
 **AI agents & workflow automation**
-- [Top Conversational Systems Companies Driving Digital Transformation - Market.us](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTdnUURnRnl6OU45bjVXTTZVVGF1dTg1TnliQVpXeVhyZ3NDZFAweFhuNHB4dFdFWmQxSEs3Y0xVWmlIODh2N1BzbUtTOXZnU2Q4RHFXeS16QjNiVlYwU1pyVmQ3dmEzaW8yblJ4VXg5dzZkYWRnR3lhREZCMlRtNUFONVhCeWRaNUdCaA?oc=5) (2026-12-09)
-- [AI Agent Security Market to Reach $19.55 Billion by 2035 - TimesTech](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlNEUWxBRHhSaURZTnlvSDlibFZJZ2hodUNOcnpvNE41ektlQ2lzaFlSY1NmTXRLMi1iUDNhcTg1aF9ydWJvNkd0ekJQVGJFTEVtZjAwcDgtR2dLdUZDSkZZUmIyaWVkZ2FhaHc4NTZJYWxaQU1UUVFUbWQtczBLQzhvZw?oc=5) (2026-12-09)
-- [ElevenLabs Collapses Audio Post-Production Into a Single AI Step - The Futurum Group](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWVBd2NZdmNzMEhqZmloNE5LYlQwa1pxVzZpRG9Zb2FDNWVMTko1UnRibDAwakoxWi1lU3BtMVZxcW43X2FPNjBPZGRGbWEtTXhyZXhOU3RYYW81dGJUX3pSaTUzVGozT0Rtc2J4Mmd2WWozRFlJMVBqa0hWeGJSQm9BMTFKekxGR013bUJqbzRBVHJ6Nkk3dEM1R2M4Zktl?oc=5) (2026-12-08)
+- [Access Control as a Service Market to Grow to USD 5.10 Billion by 2032, Marketsandmarkets Projects - Wisevoter](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHhVMUZxdTNQMXlDTmQzMTJZU3oyVVAtZGdNSTctZFZfQ1k4WVN6UVMzRFo2OGJPUVpKeWNuTC1KckRNYkJvMEczdjhhVWNRaFlHTTJuQ1JjSms4QnBXWFBzLXBiQ2FBZ2tPQndqdTl0cVhVVlV2dzhLaUp0bFZ2VHVlRWhockpUYVo1d0NnblM?oc=5) (2026-12-09)
+- [Digital Lending Platforms Market Analysis 2026-2036 \| - GlobeNewswire](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPOUpNeVhzZ0dYcUhmU0lwVlZYR3ZMMG94M1J2NUpUVDh2U21rSWpDU0Y1djNLaUR6eDNjYkkzVFNPVHlDQVVSZU5HMXVZcXNJR2dzWk1MdURORVJpN25IR2dGZldDdElRM25xNlV2MWdpUjRNV2tkQkZKeUJ1X1lpelBMb21WWkFUQ1B6Ui1VNUVyNmY3LW4yQmdmZ1piWjlkV2FwVUdIMk9OcUdXOXhHZTdvTmN2VUgyVWZVbExhUEY2YXo0QWFrc1J5SlFiWkpvenh2Rk1rcmdsWmoyRjZ6VjVtXzBMcWtPMUlvY0lkaFh2SGhrUWlpU0MzUUpzdFZJYzk4UndfbDhRNWkzR29qamZEMk82RWFSc2NNOVJHUFFtZVpGS01sejBQUzI5YzJnaDl5eVFGd3V6bnlKd0p3TzdLQ2tWZ2RCcEgySHY3YVBRNEJ4MHc?oc=5) (2026-12-09)
+- [Agentic AI Market to Reach USD 114.89 Billion by 2033, Growing at 42.0% CAGR \| Coherent Market Insights - Business Ins…](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORkFWVC1WVVBCdGdxM09uN2oycnNuYmJwMkRoRWk1elBtSUVzUnlPZVdBbHY5cFpmNm83OWRWTnRJamx0X0RKeXJlRXlhMnEwMFU1V0J6N0cwdnlQZ0ZEUXNUZHozdExBMm5kNktZSkR5ZmFEeG1iN3BndXhrbzNiRFJCbmxoYXAxcUtUX0FzclBXa25ESkZLWXg5aF9CLUN3T21OTGF5aE9qNThoMW9DdDZNbUpoWUZRRS0xR0prZzVSMFhMSVJqUDhJM3FuWUFKS20weUZ2bXhEVi1PcDVtMkNkY25aTEhsQmJuZzlWUEVEWnBmd1FSSUFNZ19YMnJ1TVo3dlhfRkx2aGc?oc=5) (2026-12-09)
 
 **Healthcare AI & digital health**
+- [AI Red Teaming Market worth $1.92 billion by 2031 - Exclusive Report by MarketsandMarkets™ - PR Newswire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1FFb2hTOThZUzg2c1EzT09jZ1djdm1seW10b3h6QlZObHlKMTUxb3hXOEwwd3htY3Uzb2FBanRBTThTbHFmZ0M3OGIzN2dlNExpLW5oSWxXaHJxTnZVUnozYzhrX2c3bGppRjdqZmVNSzNVLWtVendBU0hwRUtvMzdWTTdGVG9RdUJuV0V1Q1FSeWVLVDBuMzhVRTNDMWN6bW9tWnJfd3V4WU13XzlrRlo0d3NFM3UzRVg3MUZLWGRXbGVwZVVmbWpBaTRHbGdKMzVRZ1E0TWZ0a2c?oc=5) (2026-12-09)
+- [Factors Driving the Pediatric Electronic Medical Record (EMR) - openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFaMzJVdG5ZazZqVE1RZFpxT1pqZXZta25GZzZsWHY1MEpRcTdVY3Q2Qi1jd2xhS3phQkhzcmhzdFdTMUVwWmRsekhIZG8yZkVnSmIyWEhKSWlrQTJtZXdXRk1UQlN4N0ZlbHdFa05kNm54cVg1T0dkM19rQVcwYjhqVXZaT3JLcllZMzlhaVUtSndycHhpZEhGNA?oc=5) (2026-12-09)
 - [Healthcare SaaS Statistics By Market Size And Region (2026) - TechnoTrenz](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xRlNJbWc2Q0JfRzVEOXhpcHA1YVRRN3FyT05vUDVleG1YVHJUUGhCQkYtU1JKbEQ1TnJmSjNVeHVOLUxIaXlZZmN6Q0M1azNEd1lvR1JmZm9OY0ZRODZpMQ?oc=5) (2026-12-08)
-- [Healthcare Consulting Services Market to Reach USD 75.95 Billion by 2034 as Dashboards and Proven Case Studies Change H…](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDZfUERESWQ4WERXRk9iZTk0cDd0dlFkRlJ5VXpWem41VGMtb1NoSHBUTVRqZlJEX3ZMcmViM0NqOWs5Q3FwQ2MxUUpuTHR1NnVNTHJqZHc4VHludnNER0YyQzg5MzhJdWZYQXNQM2xLWnVEeDZ4aU9IMGNCRFBFekhDZkFyc0JOSGpraGFDNWFuaEloNWZpWVZrZjVlSmFxeGxIczBSUQ?oc=5) (2026-12-07)
-- [Growth in the Healthcare Business Intelligence Market Fueled by Emerging Technologies and Increasing Demand - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUJ0ZHJESXNwZDFFazJkUExnTnZpcDNoc0MwZU9fUkM4VjVXeHRocXVmUEZKYjdJVWxZT2xlMlV4eVpUUHpaWWVWM3BUdEg5UEtvMWp4RkE1MVhEdVVUX2RCNTgtZ0R3S0NTVk8tS0c2YXE0WXFCNjNXQ1Y3UHZUSTBqSDFxS0pJaWR1dHIxcWt5X3dKeUFGYnhnX0Q?oc=5) (2026-12-07)
 
 **AI in education & e-learning**
-- [Capsule Hotels Market Is Booming Worldwide \| Major Giants Nine Hours, The Millennials, First Cabin - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXpieW9TenFIaGFrZ2c4a19oOUVaVU9RX0NxRnVjWnltOXRuMkJDT3J0SmVVbTFGWE9pWVpURHdTYzd4Vy0wVkNOOENYWkp2LWF1alJTdnl0Rkt0QXpSVHhJWVRSMUVBYjVVU1VzTE5JdHR1X2d4SGFvbHZIMDNWMGdxWFlpNDl6eTc4YzVyUGFwY1IwaWt5bm5yZU4?oc=5) (2026-12-08)
-- [Global AI in Education Market to Witness Strong Growth at a CAGR - openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVRpdzhsTnJVSTB5eWQ2c1lWZU5UaVJoQUFHUDY2Y1VOX0Rmd3A2QWl1c1ktOXZMMXpId2lrTC1mTjNyVTFuU2g4VTBKekoycTFhMVV1VzNrdHR3M0pXMW1HWnJVS1piSXNzVGkyRU9WUjRTWVBnTjF4d0pnU2FLZW1YZ1U0dDVtU3Vsc0pFLUFnUUYwbGMza2plaVFMWTBUdUE?oc=5) (2026-12-08)
-- [Hybrid AI Statistics By Industry Size And Impact (2026) - TechnoTrenz](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qU2hPd0lwUV9HdHF1QW5kaVg4Q3c4T2ZZaVpwaEtQa2RIeWpBRGhZS0s0eXotbnE3d0l6aGtYNFRHSV9FWnV1dVJWaGhiUlNnblpQNDFBdHc?oc=5) (2026-12-07)
+- [Beyond Traditional Retirement: FIRE Movement Strategies Market Set for 11.20% CAGR Growth Through 2032 - openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZW9TdzhhTlJXdnJxRE5neGpNMWZZVGpDM1VNU3RXUDFCZkhHSTkxSml1bXNPNkNEMjAwWlhhNWl6X1NNMFZ2SERjOWFYdjFubW9kTzZZNFhJQjlab3BUVlFnSnpNOEo1clA0RlozSnB1ZWp2Unp4VlQ1QWdRQXVXV2JZMmJaQ3dUekRGUEFOeUtIVVRM?oc=5) (2026-12-09)
+- [Secondary City Tourism Market to Reach USD 132.5 Billion by 2032, - openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNERZUnROTjN2QWdlMUtKOEkwQ0QtVDJNUzNKM3hDdDYzYXRoWlpxLUs3WVh2UktGYjZsRFkyc0NpMWxna1BObjQzVURGTGQxYmxnQ3BxRHVoTTJxeEpBUE83aGpFYTBqMldrX2RkT3VTdk5YZk5JeDRMVmFEalo2bTVXc2ZrRlNVakNZZnJ1SXo0MTVhVjdXZlI5V0s3VTFwY1E?oc=5) (2026-12-09)
+- [Global Frictionless Payment Market to Grow at a CAGR of 15.7% - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOXJJRWhTeU91N0paNHZFM3BvWGo1a3RWeUZuMlBUd0NldkJpUUE3THZVVFhjdkd4dERLdW5waDAwMlZoTmhEZ214aDhmekgzWk4ydDFGQ1NxTThEaDBvRl9rZDZiZjNvdlh4MzRwRFh2VEF6NXB5ZWY3b3BZV3FvLVBBbWJlcDlkTl82TkxETEdLZjFGZ2dBYmVGTzQ?oc=5) (2026-12-09)
 
 **Legal AI & compliance automation**
+- [Legal AI Hits 91% Adoption, But Governance Lags Behind - The Futurum Group](https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0JtVFFZM3RtUkpJdjVZSEdaREVqeFlfM0RHalVQaUJJYUIzdUJMRllTdDhBVUZPSkdZVjdmSVlkN1VILVRSY1NkWUhNMTlTRkRUOXN5enBXaXBXVk1keUhxUzlqaS1nZFpXYTNtNUZWU19iRjhadHFPczhCbnR2NE5oQVlTUUQ3Z0hRQ0VFb3A?oc=5) (2026-12-09)
 - [Automotive AI Market worth $60.43 billion by 2032 - Exclusive Report by MarketsandMarkets™ - PR Newswire UK](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSEg2QXY5eHhTbzBTLTJ3VlVRMjJyaU1hTTNRNGRPa0RxclJPblEzRlZXWGVsTU5DV2lldFltUnRsbGdMTXQzcU1qWnhtV3prblNqRklZdklGaEg1MkJLcmZmd3JvSFRIeFN2U3lDZEs3eFMxUThCN2hzam9uT3NIWlZkcElqMXMzaWhPS1ktWTRaSkFPVmxoSTJHNUN2YXFFRlRDalhkeDZpWjlOMDNiTkxTbUxzYlJ4M2Rvb1RuR1U1Um82RV9PS3VIakU0QTRPWEtfdlR4eS1VMVFrWThV?oc=5) (2026-12-01)
 - [Legal AI Software Market Worth $21.43 Billion by 2031 - Report by MarketsandMarketsTM - Moomoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeFgwUnhyRDA5OGJ6eGs1eUI4ZEYxbjRhT1FRaHpDTTVOX3ZoMHdzTC15U3U1d21wY1NGSzY4Z0E0YnkxX01ZSW9OWFV3Q012UmpOQ1h5T3lpUXRYaVcwSFFacHc3akVLQVdJUTBTZVA4Z2hfYlA2M0lwZmpNNWdBcHR3YXcxM1hCVlpKSVdFdEtnWTQ2YUtEcVM0TGE?oc=5) (2026-12-01)
-- [Legal AI Software Market worth $21.43 billion by 2031 - Report by MarketsandMarkets™ - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFdDSEdYYWZDTXBTRTZ4VkRUSjBlNjF4djZEM2dXWGZNT25wcm8xMW02RF80NFRjOHVEU1RvMjYyNEEwWXMzU1BoVUhfckZTdFg0M2pjRDlTSXF1MmlXMUNqTzV1cTZOUVd6bG1taVRZTEc5TjBzbFEyOW1ONUU0emFTWUh6Yll6MnpZM01SaHBXVGZZRWtkRnlB?oc=5) (2026-12-01)
 
 **AI cybersecurity**
+- [Rugged Servers Market to Reach US$ 1,376.46 Million by 2034 - GlobeNewswire](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNb1ZMXzhsZ3FSRzY0TDBUb21WRTZfSmludWU2VmxOY2VhbXp6eEV6R3JQZDNvM3hPRVZpWFhZV29pZGlmWE5Vc3E5cENDNFE2NGJCcUpYQ2lnRjdTN1NqeXZOLTVRWGFuRGg0MGVKN09iR0VjQlltd0VQWFhQdUEyT0J0TmlIVlJpTlhxbUhPajdZZjlGVmw2UXE4US04OG5Zc0tmd2V5ZFN4M0NVY3pIQ1h0bHRlbjMtemoyNTFHWXpqU05xSTFUa1BLX0R2SGNSWnVmVlhSUllYcEwtbHJzX0ZwRk80U3lUbGhXSXBsR1l6UFUtRnpZMjRuT1RrN0hocFpncUJMWTllamNqbkZtTkV5N1RkVTR2Q1FJdWJEYVdJUVlmRWk5a3pLM05uY0QyZ0JuZlZIM0VuenpCMTJxclQ2SFRnRzFlem9kZGMtQjhtRURlYlhmbQ?oc=5) (2026-12-09)
 - [Report: Spending on Cybersecurity to Double by 2031 - Security Boulevard](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTN1dEJaM1YxNk9tTm5mY0RoeDVaNlEyYUk1VmlRN1VyTlVqc2VXRm0xa0pOaEVoUjU3bkE0WTVPUGNBdFBCcWxPMlVVZUNJamlDZkV2NFFXM2JKZDJyckdGclpLaEdBTWxyNTY0VEgxS2M0SS1hUm93SjZOaW1FZ1E2T1BZY3lHZjBnOVFfSjFFVWM?oc=5) (2026-12-08)
 - [IFSEC India 2026 Showcases AI and Integrated Security Solutions - SMEStreet](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUTlDWmJQdHpuT2pEUGdnNGM1SFpEdnFHeHVLenN3UkNiZkc3ckZwR0txV0tROVUxU3hSczdJaXg1eTB2NUZKa2p5cVpQUFNWUEFVbVdZQkY1NjJxZFZEMUM5eDQ0ZzdYMXhtbnJlUHI1dTROaFZ6bTYtSTRBTERCUW9YX2NOYWJ0U1cyMUNSTDVITUpI0gGUAUFVX3lxTE1ROUNaYlB0em5PakRQZ2c0YzVIWkR2cUd4dUt6c3dSQ2JmRzdyRnBHS3FXS1E5VTFTeFJzN0lpeDV5MHY1RkpranlxWlBQU1ZQQVVtV1lCRjU2MnFkVkQxQzl4NDRnN1gxeG1ucmVQcjV1NE5oVnptNi1JNEFMREJRb1hfY05hYnRTVzIxQ1JMNUhNSkg?oc=5) (2026-12-05)
-- [Tech ETF Areas That Benefit From Rising Cybersecurity Demand - Nasdaq](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVkzNVZiTHlDX01YUllEYWFPWENZZFFzLXFqZlpveU1UbkUwLVlLOXIyUFROSVdGSmsydm5OSDVkZDFyNFRweUlhb0tSUXMzZWRPTC1famx1RjVhMlh6UWxUbE9nNEs5Q3dpRmI0a3JzZlR4MUJGM2dTbnQtaVZYRHIzNHVwVVVJN2c?oc=5) (2026-12-04)
 
 **Islamic fintech & Shariah-compliant finance**
 - [Malaysia Private Equity Market Size, Share, Trends, Industry Growth and Comprehensive Analysis 2026-2034 - openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVmotbUNPY2wxOGt1bUtvOHV0TC15WkhpWThVbnVvcnVyazZGQTBuQzNnU3k4c01Uc0FEVFdld2haZ0M3ekw2Wng4QlZzTFBPUFRYUXJERDUtZzZPaGFzTWhnd1ljUURMQUt3dDA2eTZnS2RJQjUwcTRVQW5GZG9Ya3hhWEtHZjFDdGRaT2F6OEdsLWRBdENReg?oc=5) (2026-10-06)
@@ -161,19 +162,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Micro-Location Technology Market to Reach US$126.2 Billion by 2033, Growing at 17.3% CAGR - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXNiS3RNcnpBN0doaGpkZ3NWVVE0aC1ZeVkwOEk3MmMydks3ODZpNWtZMDZwckh4aTJNMHd4d1lRTnBUTzNlXzZlbmd1eVcyempQZi04alI2eGhacjU4UExLOTJRVnNMekpvNUt0YV9EYWgtWFlMbk1wY21KQ1M0UXR4S0RLZWQ4LWZQOTFjejFzSTRuZ3haTnBR?oc=5) (2026-12-09)
 
 **E-commerce & creator tooling**
-- [Commercial Photography Market to Reach USD 7.7 Billion by 2036 at 2.8% CAGR - EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGx5WWVDNmota25Xbm43OGNCYXFpOVVlR0R0WnlmZDI3eXZCY0NNcGhSVlY5cVhWZ2lURWFSU0RtVmNXVktnWkYwaFBnNy1yRE9lQm1hU2hXaWNsZ0wxTm9BVmloWnJkcFFpQl9JWWJfblZiVF8tdFhtR0JvTVMzQ1V2aTBVMTVLUVpSOHVSbUwtVFl4WHB3QlcwNk5sejd1NV9lMFNJalFYZG5KUGRrUnVrT0djazg?oc=5) (2026-12-09)
-- [Growlers Market to Reach USD 7.76 Billion by 2036, China - CAGR - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQktEVXB3QURTS2VWZEI0SEF5MzZDZGNtakdOSnYtNXBJVV9DWkhOaW0teXJmTm9LODNyUjR1RWRvUW05cklYbXI1QmJnMWJ3X3pOZi1Hd0g3RzFGTzVrRS1fc3huX3hXdUoxWld6WDlHNHlUemphZEt1UDdINlRMbklsWmtGb1Z6dVh6RFZoTjZ4eDQ5cC1kcXk5VGs?oc=5) (2026-12-09)
-- [Conveyor System Market to Reach USD 7.46 Billion by 2036, Growing at 3.9% CAGR \| Fact.MR - EIN News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjNOb21vVTlhc3hRWmpzU1F2dWdtWS0yQ3JXQ3gwTGN0OG0xblZ5aVlhQ2RZSmprZ051cW01cGFvRlVBUnAxTkZkUHlENkdNek12TENDQlliTjBGd3ZjOS0wQjNkOTVIOUdFdjdGOUhXRDZqLXE0alp2dGJkSTdteENrYmEwOFFvSjNHMHBxNHlzbWVjUTRuaDlGSUc5SWc4SzBhcGpIV2w2Y1Q0Zkh6RTVyV09hUWpWVGZOb3hUR0xEN2Iw?oc=5) (2026-12-09)
+- [Compact Office Desk Market To 2035: Hybrid Work Fuels Demand for Space-Saving Desks - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHViSUZRNjlxQ2c5TjdlaDdCWFBhcUxHdFNGamRXdHRDd0hKcW1VWWFsWDVWOGVJUXdFZ1FmV25jTW5Mc0U5U1hwc01VVFBzWjZRUVY0OXBibjZ3Q2c1aENIRXZqTzd5RVloeXl4RmlQdG9NOEVnU3JtRVlsaDFqRXhWenFfWGplSnp5aUdvNFNLMEthZWxkUDZRLVphRUwzMkdjV1NzOEpPaHZXSEExYXAwSkhzek9EUzRHdmZCbw?oc=5) (2026-12-09)
+- [Consumer Reviews Platform Market to Grow at 11.8% CAGR Through - openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPUkZVdWNqVkJMYVdqcnNFOWpSYVRWQ3RTVlFCTjM4aWg1XzRPZDVSM1h2Wjl0bC1mYUNtV2w0bl9tTC14aHZJUm5FYlFYSTJRQTdJcnhYUEtJYUI0RTVCSVZsR0p6cURRRmNnSW1OMWtIR1VIZk9sYlJlME51c3FJMlk3cjlDeC1BVkZiaVUxN2w1aFRzMzVRSjV0SDhUdw?oc=5) (2026-12-09)
+- [Copy Writing Services Market to Reach USD 5.15 Billion by 2032 - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkFxSi1IVGFoUXlLNnUyODhhSjlodS1hYV9zcWw0RHpPdk44aUF4YkpVTmFlcVEwWkpObGNWYWxocTZxWVpNS0RjUmg2ZEFIQmJYNWdlX2FFQnpIYXRyV1daTGFHM1dQU2IzanNXWFFIeDY5ZGpzOWRxMmlsVDBkUTNOMlF3c19JYjZmRUtnVEx5WERMVVlPYVBrdlhsUUk?oc=5) (2026-12-09)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
 | producthunt | 39 | ok |
-| hackernews | 271 | ok |
-| rss | 61 | ok |
-| google_news | 127 | ok |
-| devto | 417 | ok |
+| hackernews | 289 | ok |
+| rss | 57 | ok |
+| google_news | 140 | ok |
+| devto | 422 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -182,8 +183,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 20,
-  "not_modified": 26,
+  "ok": 25,
+  "not_modified": 21,
   "retries": 0,
   "errors": {}
  },
@@ -196,11 +197,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
  },
  "hnrss.org": {
   "requests": 6,
-  "ok": 0,
+  "ok": 1,
   "not_modified": 1,
   "retries": 4,
   "errors": {
-   "502": 5
+   "502": 4
   }
  },
  "medium.com": {
@@ -225,14 +226,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 54,
+  "requests": 52,
   "ok": 0,
   "not_modified": 0,
-  "retries": 40,
+  "retries": 38,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 49
+   "429": 47
   }
  }
 }

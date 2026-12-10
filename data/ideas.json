@@ -199,7 +199,7 @@
   "source_id": "5194801",
   "title": "Gumroad vs Paddle vs App Store Fees (2026): What Indie Devs Actually Keep on $100",
   "url": "https://dev.to/toolspraktis/gumroad-vs-paddle-vs-app-store-fees-2026-what-indie-devs-actually-keep-on-100-h1g",
-  "text": "If you sell digital products, SaaS subscriptions, or mobile apps, headline fee percentages rarely match what lands in your bank account. Between payment-processing pass-throughs, Merchant of Record (MoR) tax handling, and small-business tiers, two platforms with similar-looking pricing pages can leave you with a **$8–$15 difference per $100 sale**.\n\nWhile updating our open 2026 fee dataset at **[SellerGauge](https://sellergauge.com)** (now **60 free calculators** across English and German `/de`), we audited the exact 2026 fee math for indie developers and digital creators.\n\n---\n\n## 1. Gumroad vs Paddle (Merchant of Record) on a $100 Sale\n\nMany creators assume Gumroad is a flat 10%, or that Paddle costs more because it handles global VAT/sales tax as a Merchant of Record. In reality:\n\n| Platform | 2026 Fee Formula | Total Fee on $100 | Net Payout |\n| --- | --- | --- | --- |\n| **Paddle (MoR)** | `5% + $0.50` all-in (tax & card fees included) | **$5.50** | **$94.50** |\n| **Gumroad (Direct)** | `10% + $0.50` + `2.9% + $0.30` processing | **$13.70** | **$86.30** |\n\nOn a $100 product, **Paddle nets $8.20 more** than Gumroad—and also remits EU VAT, UK VAT, and US sales tax for you as the Merchant of Record.\n\nYou can plug in your own price, refund rate, and Discover traffic split using the interactive **[Gumroad vs Paddle Fee Calculator](https://sellergauge.com/calculators/gumroad-vs-paddle-fee-calculator)**.\n\n---\n\n## 2. Apple App Store & Google Play: The 15% vs 30% Reality\n\nBoth Apple and Google offer a **15% Small Business Program** for developers earning under $1M/year, but it is **not automatic**—you must enroll, and subscription renewals vs first-year purchases have different rules.\n\nOn a **$19.99** in-app purchase or annual tier:\n\n- **15% Small Business tier:** $3.00 fee -> **$16.99 net**\n- **30% Standard tier:** $6.00 fee -> **$13.99 net**\n\nRun your exact SKU pricing and subscription mix in the **[App Store & Google Play Fee Calculator](https://sellergauge.com/calculators/app-store-fee-calculator)**.\n\n---\n\n## 3. Open 2026 Fee Dataset & DACH (/de) Calculators\n\nIf you are building pricing tools, financial dashboards, or LLM workflows, we also maintain a public, machine-readable JSON reference and markdown table on GitHub:\n\n- **GitHub Dataset:** [auw07/2026-seller-fee-reference](https://github.com/auw07/2026-seller-fee-reference)\n- **Live Calculators (60 tools, no sign-up):** [https://sellergauge.com](https://sellergauge.com)\n- **German / DACH Calculators:** [https://sellergauge.com/de](https://sellergauge.com/de)\n- **Printable Cheat Sheets:** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)\n\nWhat pricing model are you using for your side project in 2026—MoR (Paddle/Lemon Squeezy), Stripe direct, or App Store?",
+  "text": "If you sell digital products, SaaS subscriptions, or mobile apps, headline fee percentages rarely match what lands in your bank account. Between payment-processing pass-throughs, Merchant of Record (MoR) tax handling, and small-business tiers, two platforms with similar-looking pricing pages can leave you with a **$8–$15 difference per $100 sale**.\n\nWhile updating our open 2026 fee dataset at **[SellerGauge](https://sellergauge.com)** (now **60 free calculators** across English and German `/de`), we audited the exact 2026 fee math for indie developers and digital creators.\n\n---\n\n## 1. Gumroad vs Paddle (Merchant of Record) on a $100 Sale\n\nMany creators assume Gumroad is a flat 10%, or that Paddle costs more because it handles global VAT/sales tax as a Merchant of Record. In reality:\n\n| Platform | 2026 Fee Formula | Total Fee on $100 | Net Payout |\n| --- | --- | --- | --- |\n| **Paddle (MoR)** | `5% + $0.50` all-in (tax & card fees included) | **$5.50** | **$94.50** |\n| **Gumroad (Direct)** | `10% + $0.50` + `2.9% + $0.30` processing | **$13.70** | **$86.30** |\n\nOn a $100 product, **Paddle nets $8.20 more** than Gumroad—and also remits EU VAT, UK VAT, and US sales tax for you as the Merchant of Record.\n\nYou can plug in your own price, refund rate, and Discover traffic split using the interactive **[Gumroad vs Paddle Fee Calculator](https://sellergauge.com/calculators/gumroad-vs-paddle-fee-calculator)**.\n\n---\n\n## 2. Apple App Store & Google Play: The 15% vs 30% Reality\n\nBoth Apple and Google offer a **15% Small Business Program** for developers earning under $1M/year, but it is **not automatic**—you must enroll, and subscription renewals vs first-year purchases have different rules.\n\nOn a **$19.99** in-app purchase or annual tier:\n\n- **15% Small Business tier:** $3.00 fee -> **$16.99 net**\n- **30% Standard tier:** $6.00 fee -> **$13.99 net**\n\nRun your exact SKU pricing and subscription mix in the **[App Store & Google Play Fee Calculator](https://sellergauge.com/calculators/app-store-fee-calculator)**.\n\n---\n\n## 3. Open 2026 Fee Dataset & DACH (/de) Calculators\n\nIf you are building pricing tools, financial dashboards, or LLM workflows, we also maintain a public, machine-readable JSON reference and markdown table on GitHub:\n\n- **GitHub Dataset:** [auw07/2026-seller-fee-reference](https://github.com/auw07/2026-seller-fee-reference)\n- **Live Calculators (60 tools, no sign-up):** [https://sellergauge.com](https://sellergauge.com)\n- **German / DACH Calculators:** [https://sellergauge.com/de](https://sellergauge.com/de)\n- **Printable Cheat Sheets:** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)\n\nWhat pricing model are you using for your side project in 2026—MoR (Paddle/Lemon Squeezy), Stripe direct, or App Store?\n\n---\n\n## December 10, 2026 Update: Full App Store vs Web Guide\n\nWe just published a dedicated primary-source comparison guide breaking down **Apple App Store Small Business Program (15% <= $1M/yr)** and **Google Play (15% first $1M & subs)** against **30% standard store cuts**, **Paddle MoR (5% + $0.50)**, and **Stripe Direct (2.9% + $0.30)** across `$19.99`, `$99.00`, and VAT-inclusive UK/EU orders:\n\n- **[App Store vs Google Play vs Web Checkout Fees (2026): 15% vs 30%](https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026)**\n- **[Free App Store & Google Play Fee Calculator](https://sellergauge.com/calculators/app-store-fee-calculator)** (with 15% vs 30% + local VAT toggle)\n",
   "author": "toolspraktis",
   "created_at": "2026-12-06T01:18:01Z",
   "engagement": {
@@ -218,7 +218,7 @@
   "score": 56.29,
   "llm": null,
   "first_seen": "2026-12-06T07:43:19+00:00",
-  "last_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
   "uid": "77430086c056d744"
  },
  {
@@ -1238,8 +1238,8 @@
   "author": "tcoaudit",
   "created_at": "2026-12-08T11:39:07Z",
   "engagement": {
-   "points": 0,
-   "comments": 0
+   "comments": 0,
+   "points": 0
   },
   "kind": "idea",
   "mrr_usd": 5500.0,
@@ -1253,7 +1253,7 @@
   "score": 30.55,
   "llm": null,
   "first_seen": "2026-12-09T11:35:29+00:00",
-  "last_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
   "uid": "3bfccd0a4a6a691e"
  },
  {
@@ -1653,7 +1653,7 @@
   "score": 26.51,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
   "uid": "09b3ac0de01fdbc9"
  },
  {
@@ -2146,7 +2146,7 @@
   "score": 20.71,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
   "uid": "28c83161a856e7d9"
  },
  {
@@ -2799,7 +2799,7 @@
   "score": 13.29,
   "llm": null,
   "first_seen": "2026-12-06T07:43:19+00:00",
-  "last_seen": "2026-12-09T11:35:29+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
   "uid": "ba0709b288d1f71d"
  },
  {
@@ -2950,6 +2950,34 @@
  {
   "rank": 122,
   "source": "hackernews/comment",
+  "source_id": "50832822",
+  "title": "Comment on: Do pricier colleges pay more? An analysis of the College Scorecard data",
+  "url": "https://news.ycombinator.com/item?id=50832822",
+  "text": "If you hover over a dot and pause for a sec, it shows the name of the college.\nMusic schools are among the worst deals in these terms. Manhattan School of Music, New England Conservatory, are like $50k/yr with graduates making $40k/yr ten years later. That's pretty rough...",
+  "author": "montroser",
+  "created_at": "2026-12-10T02:49:06+00:00",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 3333.33,
+  "revenue_evidence": "sic, New England Conservatory, are like $50k/yr with graduates making $40k/yr ten years later. That's pretty rough...",
+  "revenue_confidence": 0.6,
+  "industries": [],
+  "halal_status": "review",
+  "halal_reasons": [
+   "needs review: music"
+  ],
+  "score": 9.59,
+  "llm": null,
+  "first_seen": "2026-12-10T03:13:52+00:00",
+  "last_seen": "2026-12-10T03:13:52+00:00",
+  "uid": "1e951d72553f94b7"
+ },
+ {
+  "rank": 123,
+  "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
   "url": "https://news.ycombinator.com/item?id=50300346",
@@ -2974,7 +3002,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -3002,7 +3030,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 124,
+  "rank": 125,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
