@@ -91,8 +91,8 @@
   "author": "blobxiaoyao",
   "created_at": "2026-12-13T01:34:12Z",
   "engagement": {
-   "points": 0,
-   "comments": 0
+   "comments": 0,
+   "points": 0
   },
   "kind": "idea",
   "mrr_usd": 44271.0,
@@ -108,7 +108,7 @@
   "score": 63.74,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-13T21:48:31+00:00",
   "uid": "7c63ff7ead9b3a77"
  },
  {
@@ -1706,7 +1706,7 @@
   "score": 26.51,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-13T21:48:31+00:00",
   "uid": "09b3ac0de01fdbc9"
  },
  {
@@ -2199,7 +2199,7 @@
   "score": 20.71,
   "llm": null,
   "first_seen": "2026-12-06T20:38:36+00:00",
-  "last_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-13T21:48:31+00:00",
   "uid": "28c83161a856e7d9"
  },
  {
@@ -2455,7 +2455,7 @@
   "score": 18.0,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-13T21:48:31+00:00",
   "uid": "ca914efc2002d606"
  },
  {
@@ -2629,8 +2629,8 @@
   "author": "piplustheta",
   "created_at": "2026-12-13T03:04:55Z",
   "engagement": {
-   "points": 0,
-   "comments": 1
+   "comments": 1,
+   "points": 0
   },
   "kind": "idea",
   "mrr_usd": 1111.0,
@@ -2642,7 +2642,7 @@
   "score": 15.01,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-13T21:48:31+00:00",
   "uid": "d5a1ede0b1194758"
  },
  {
