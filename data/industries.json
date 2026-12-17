@@ -13,7 +13,7 @@
   "source": "https://www.marketsandmarkets.com/PressReleases/ai-agents.asp",
   "qualified_ideas": 7,
   "median_mrr": 32000.0,
-  "signals_7d": 213
+  "signals_7d": 207
  },
  {
   "key": "edtech_ai",
@@ -29,7 +29,7 @@
   "source": "https://www.mordorintelligence.com/industry-reports/ai-in-education-market",
   "qualified_ideas": 5,
   "median_mrr": 40000.0,
-  "signals_7d": 35
+  "signals_7d": 38
  },
  {
   "key": "healthcare_ai",
@@ -45,7 +45,7 @@
   "source": "https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp",
   "qualified_ideas": 0,
   "median_mrr": null,
-  "signals_7d": 34
+  "signals_7d": 39
  },
  {
   "key": "vertical_ai_saas",
@@ -61,7 +61,7 @@
   "source": "https://marketintelo.com/report/vertical-ai-saas-platform-market",
   "qualified_ideas": 2,
   "median_mrr": 22083.335,
-  "signals_7d": 7
+  "signals_7d": 4
  },
  {
   "key": "legal_ai",
@@ -77,7 +77,7 @@
   "source": "https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html",
   "qualified_ideas": 4,
   "median_mrr": 4714.5,
-  "signals_7d": 25
+  "signals_7d": 26
  },
  {
   "key": "agritech_ai",
@@ -91,9 +91,9 @@
   "hypergrowth": false,
   "halal_economy": false,
   "source": "https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030",
-  "qualified_ideas": 1,
-  "median_mrr": 20000.0,
-  "signals_7d": 5
+  "qualified_ideas": 2,
+  "median_mrr": 85000.0,
+  "signals_7d": 7
  },
  {
   "key": "ai_cybersecurity",
@@ -125,7 +125,7 @@
   "source": "estimate \u2014 Shopify-app & creator-economy tooling (refresh from market-intel signals)",
   "qualified_ideas": 14,
   "median_mrr": 4700.0,
-  "signals_7d": 37
+  "signals_7d": 31
  },
  {
   "key": "climate_carbon",
@@ -157,7 +157,7 @@
   "source": "https://www.mordorintelligence.com/industry-reports/islamic-fintech-market",
   "qualified_ideas": 0,
   "median_mrr": null,
-  "signals_7d": 8
+  "signals_7d": 9
  },
  {
   "key": "halal_economy",
