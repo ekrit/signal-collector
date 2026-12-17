@@ -108,7 +108,7 @@
   "score": 63.74,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "7c63ff7ead9b3a77"
  },
  {
@@ -358,7 +358,7 @@
   "score": 52.78,
   "llm": null,
   "first_seen": "2026-12-14T14:20:26+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "1e3a258df0377bd7"
  },
  {
@@ -488,7 +488,7 @@
   "score": 47.64,
   "llm": null,
   "first_seen": "2026-12-17T06:00:43+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "ca5b82d15cf9478c"
  },
  {
@@ -1195,7 +1195,7 @@
   "score": 33.83,
   "llm": null,
   "first_seen": "2026-12-17T06:00:43+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "e97a7ad3adaea867"
  },
  {
@@ -1379,7 +1379,7 @@
   "score": 31.0,
   "llm": null,
   "first_seen": "2026-12-17T06:00:43+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "129b2ca04186efd1"
  },
  {
@@ -2377,6 +2377,32 @@
  },
  {
   "rank": 97,
+  "source": "devto",
+  "source_id": "5273472",
+  "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
+  "url": "https://dev.to/startupcafe/which-email-providers-indie-startups-use-from-the-dns-records-of-11000-domains-3nj4",
+  "text": "---\ntitle: \"Which email providers indie startups use, from the DNS records of 11,000 domains\"\ndescription: \"Resend is on 76% of indie startups with a detectable provider, but its share drops as revenue grows. How to read a provider from SPF, DKIM and MX, and the wildcard DNS problem that inflated my first results.\"\ntags: email, webdev, node, saas\n---\n\nI took about 11,000 indie startup domains with known monthly revenue and checked which transactional email provider each one has configured in DNS. A provider showed up for 5,013 of them.\n\nResend is on 76% of those 5,013. Its share depends on revenue, though: 78% of startups under $1k MRR, 60% between $1k and $10k, and 53% above $10k. In the top group SendGrid (24%), Amazon SES (23%), Mailgun (20%) and Postmark (16%) are much more common than at the bottom.\n\n![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/jiwtoo3b0sukwhv1f822.png)\n\nRows add up to more than 100% because 643 startups have more than one provider configured. The $10k+ row has only 105 startups in it.\n\nMandrill is on 20 domains out of the whole set.\n\n## Reading a provider from DNS\n\nA provider can't send mail as your domain until you publish some records, and those records are public. I looked at three places.\n\nSPF on the root domain lists every service allowed to send for it: `sendgrid.net`, `amazonses.com`, `mailgun.org`, `spf.mtasv.net` for Postmark, `spf.mandrillapp.com`. Root SPF also includes Google Workspace and marketing tools, so on its own it's noisy.\n\nMost transactional providers ask for a separate return-path subdomain, so I checked TXT, MX and CNAME on `send.`, `mail.`, `em.`, `bounce.`, `pm-bounces.`, `mg.` and a few others. Resend's default setup, for example, puts this on `send.yourdomain.com`:\n\n```plaintext\nMX   feedback-smtp.eu-west-1.amazonses.com\nTXT  v=spf1 include:amazonses.com ~all\n```\n\nResend sends through SES, so when a domain also has a Resend DKIM key I don't count these records as SES.\n\nDKIM records can't be listed, but the selector names are predictable: `resend._domainkey`, `mandrill._domainkey`, `mte1._domainkey` (Mandrill), `s1._domainkey` (SendGrid), `brevo1._domainkey`. Many are CNAMEs that point at the provider:\n\n```plaintext\ns1._domainkey.example.com    CNAME  s1.domainkey.u1234567.wl123.sendgrid.net\nmte1._domainkey.example.com  CNAME  dkim1.mandrillapp.com\n```\n\nNode has everything needed in `node:dns/promises`:\n\n```js\nimport { Resolver } from 'node:dns/promises';\n\nconst resolver = new Resolver({ timeout: 3000, tries: 2 });\nresolver.setServers(['1.1.1.1', '8.8.8.8']);\n\nconst txt = (name) => resolver.resolveTxt(name).then((r) => r.map((c) => c.join('')), () => []);\nconst cname = (name) => resolver.resolveCname(name).catch(() => []);\n\nconst records = await Promise.all([\n  txt('example.com'),\n  cname('s1._domainkey.example.com'),\n  txt('resend._domainkey.example.com'),\n]);\n```\n\nThat's about 60 lookups per domain. With 8 domains in parallel the run took well under an hour.\n\n## Wildcard DNS\n\nThe first run said 325 startups use Mandrill, which didn't match anything I'd expect.\n\nAbout 300 of the domains have a wildcard record (`*.example.com`), so every name I asked for resolved: `mandrill._domainkey`, `mailjet._domainkey`, `mlsend._domainkey`, all with the same answer, usually `v=spf1 -all` or a CNAME to Vercel. A check that only looks at whether the selector exists reads that as five providers on one domain.\n\nNow a selector only counts if it holds an actual DKIM key (`p=...`) and that key doesn't appear on other selectors of the same domain. Mandrill went from 325 to 20, and MailerSend and Mailjet each lost 70–80% of their matches. Providers detected by the value of a record (SES, SendGrid, Postmark, Mailgun) didn't change.\n\nA cheaper check is to resolve one random name like `zx81q._domainkey`. If it returns anything, the domain has a wildcard.\n\n## What the data doesn't show\n\nFor 54% of the domains I checked, no provider was visible. Some send straight from Google Workspace, some use a subdomain that wasn't on my list, and Postmark and SES generate random DKIM selector names that can't be guessed.\n\nDNS shows what's configured, not what's sending. A SendGrid record can be left over from a migration years ago.\n\nMarketing tools (Mailchimp, Klaviyo, HubSpot, Brevo) are counted separately, but the split between marketing and transactional isn't always clean.\n\nThe drop in Resend's share with revenue fits a simple explanation: people start with the provider that's easiest to set up and add a cheaper or older one as volume grows, often without removing the first. The data can't confirm that. It only shows the end state.\n\nI'm building [Senlo](https://senlo.io), an open-source email platform that runs on top of whichever provider you use, which is why I wanted these numbers.\n",
+  "author": "igorfilippov3",
+  "created_at": "2026-12-15T14:42:19Z",
+  "engagement": {
+   "comments": 2,
+   "points": 16
+  },
+  "kind": "idea",
+  "mrr_usd": 1000.0,
+  "revenue_evidence": "se 5,013. Its share depends on revenue, though: 78% of startups under $1k MRR, 60% between $1k and $10k, and 53% abov",
+  "revenue_confidence": 0.85,
+  "industries": [],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 19.85,
+  "llm": null,
+  "first_seen": "2026-12-16T08:40:47+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
+  "uid": "ac353f9040a0682b"
+ },
+ {
+  "rank": 98,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2399,7 +2425,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2420,32 +2446,6 @@
   "first_seen": "2026-10-15T11:38:31+00:00",
   "last_seen": "2026-10-20T21:43:36+00:00",
   "uid": "ea4e86c3ae035657"
- },
- {
-  "rank": 99,
-  "source": "devto",
-  "source_id": "5273472",
-  "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
-  "url": "https://dev.to/startupcafe/which-email-providers-indie-startups-use-from-the-dns-records-of-11000-domains-3nj4",
-  "text": "---\ntitle: \"Which email providers indie startups use, from the DNS records of 11,000 domains\"\ndescription: \"Resend is on 76% of indie startups with a detectable provider, but its share drops as revenue grows. How to read a provider from SPF, DKIM and MX, and the wildcard DNS problem that inflated my first results.\"\ntags: email, webdev, node, saas\n---\n\nI took about 11,000 indie startup domains with known monthly revenue and checked which transactional email provider each one has configured in DNS. A provider showed up for 5,013 of them.\n\nResend is on 76% of those 5,013. Its share depends on revenue, though: 78% of startups under $1k MRR, 60% between $1k and $10k, and 53% above $10k. In the top group SendGrid (24%), Amazon SES (23%), Mailgun (20%) and Postmark (16%) are much more common than at the bottom.\n\n![Image description](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/jiwtoo3b0sukwhv1f822.png)\n\nRows add up to more than 100% because 643 startups have more than one provider configured. The $10k+ row has only 105 startups in it.\n\nMandrill is on 20 domains out of the whole set.\n\n## Reading a provider from DNS\n\nA provider can't send mail as your domain until you publish some records, and those records are public. I looked at three places.\n\nSPF on the root domain lists every service allowed to send for it: `sendgrid.net`, `amazonses.com`, `mailgun.org`, `spf.mtasv.net` for Postmark, `spf.mandrillapp.com`. Root SPF also includes Google Workspace and marketing tools, so on its own it's noisy.\n\nMost transactional providers ask for a separate return-path subdomain, so I checked TXT, MX and CNAME on `send.`, `mail.`, `em.`, `bounce.`, `pm-bounces.`, `mg.` and a few others. Resend's default setup, for example, puts this on `send.yourdomain.com`:\n\n```plaintext\nMX   feedback-smtp.eu-west-1.amazonses.com\nTXT  v=spf1 include:amazonses.com ~all\n```\n\nResend sends through SES, so when a domain also has a Resend DKIM key I don't count these records as SES.\n\nDKIM records can't be listed, but the selector names are predictable: `resend._domainkey`, `mandrill._domainkey`, `mte1._domainkey` (Mandrill), `s1._domainkey` (SendGrid), `brevo1._domainkey`. Many are CNAMEs that point at the provider:\n\n```plaintext\ns1._domainkey.example.com    CNAME  s1.domainkey.u1234567.wl123.sendgrid.net\nmte1._domainkey.example.com  CNAME  dkim1.mandrillapp.com\n```\n\nNode has everything needed in `node:dns/promises`:\n\n```js\nimport { Resolver } from 'node:dns/promises';\n\nconst resolver = new Resolver({ timeout: 3000, tries: 2 });\nresolver.setServers(['1.1.1.1', '8.8.8.8']);\n\nconst txt = (name) => resolver.resolveTxt(name).then((r) => r.map((c) => c.join('')), () => []);\nconst cname = (name) => resolver.resolveCname(name).catch(() => []);\n\nconst records = await Promise.all([\n  txt('example.com'),\n  cname('s1._domainkey.example.com'),\n  txt('resend._domainkey.example.com'),\n]);\n```\n\nThat's about 60 lookups per domain. With 8 domains in parallel the run took well under an hour.\n\n## Wildcard DNS\n\nThe first run said 325 startups use Mandrill, which didn't match anything I'd expect.\n\nAbout 300 of the domains have a wildcard record (`*.example.com`), so every name I asked for resolved: `mandrill._domainkey`, `mailjet._domainkey`, `mlsend._domainkey`, all with the same answer, usually `v=spf1 -all` or a CNAME to Vercel. A check that only looks at whether the selector exists reads that as five providers on one domain.\n\nNow a selector only counts if it holds an actual DKIM key (`p=...`) and that key doesn't appear on other selectors of the same domain. Mandrill went from 325 to 20, and MailerSend and Mailjet each lost 70–80% of their matches. Providers detected by the value of a record (SES, SendGrid, Postmark, Mailgun) didn't change.\n\nA cheaper check is to resolve one random name like `zx81q._domainkey`. If it returns anything, the domain has a wildcard.\n\n## What the data doesn't show\n\nFor 54% of the domains I checked, no provider was visible. Some send straight from Google Workspace, some use a subdomain that wasn't on my list, and Postmark and SES generate random DKIM selector names that can't be guessed.\n\nDNS shows what's configured, not what's sending. A SendGrid record can be left over from a migration years ago.\n\nMarketing tools (Mailchimp, Klaviyo, HubSpot, Brevo) are counted separately, but the split between marketing and transactional isn't always clean.\n\nThe drop in Resend's share with revenue fits a simple explanation: people start with the provider that's easiest to set up and add a cheaper or older one as volume grows, often without removing the first. The data can't confirm that. It only shows the end state.\n\nI'm building [Senlo](https://senlo.io), an open-source email platform that runs on top of whichever provider you use, which is why I wanted these numbers.\n",
-  "author": "igorfilippov3",
-  "created_at": "2026-12-15T14:42:19Z",
-  "engagement": {
-   "comments": 1,
-   "points": 15
-  },
-  "kind": "idea",
-  "mrr_usd": 1000.0,
-  "revenue_evidence": "se 5,013. Its share depends on revenue, though: 78% of startups under $1k MRR, 60% between $1k and $10k, and 53% abov",
-  "revenue_confidence": 0.85,
-  "industries": [],
-  "halal_status": "ok",
-  "halal_reasons": [],
-  "score": 19.59,
-  "llm": null,
-  "first_seen": "2026-12-16T08:40:47+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
-  "uid": "ac353f9040a0682b"
  },
  {
   "rank": 100,
@@ -2769,7 +2769,7 @@
   "score": 15.98,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-17T06:00:43+00:00",
+  "last_seen": "2026-12-17T13:17:52+00:00",
   "uid": "d5a1ede0b1194758"
  },
  {
