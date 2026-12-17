@@ -108,7 +108,7 @@
   "score": 63.74,
   "llm": null,
   "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-17T13:17:52+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
   "uid": "7c63ff7ead9b3a77"
  },
  {
@@ -278,6 +278,34 @@
  },
  {
   "rank": 11,
+  "source": "devto",
+  "source_id": "5291376",
+  "title": "Prepaid Credits: DIY vs. Stripe Billing vs. RevenueCat vs. Lago vs. CreditFerry",
+  "url": "https://dev.to/allen_ling_dd8e5912474231/prepaid-credits-diy-vs-stripe-billing-vs-revenuecat-vs-lago-vs-creditferry-4jk1",
+  "text": "If you are building an AI app, voice agent, image/video generator, scraping API, or mobile+web tool, you have probably landed on **prepaid credits** (for example: *Pro plan includes 1,000 expiring monthly credits + optional permanent top-up packs*).\n\nOnce you decide to ship prepaid credits, you immediately hit an architecture choice:\n\n1. **Roll your own** (`users.credits` + custom ledger tables + webhook handlers)\n2. **Stripe Billing Credits / Credit Grants**\n3. **RevenueCat Virtual Currencies (In-App Currency)**\n4. **A full B2B billing engine (Lago, Orb, Metronome)**\n5. **A dedicated prepaid credit ledger API (CreditFerry)**\n\n> **Disclosure:** I built [CreditFerry](https://creditferry.dev), so I am obviously not neutral. That said, developers can smell a biased comparison table from a mile away—so this post is intentionally blunt about **when you should pick Stripe, RevenueCat, Lago, or DIY over CreditFerry**, and where each tool's actual trade-offs sit.\n\n---\n\n## Quick Comparison Matrix\n\n| Dimension | DIY Ledger | Stripe Billing Credits | RevenueCat Virtual Currencies | Lago (OSS / Cloud) | CreditFerry |\n| --- | --- | --- | --- | --- | --- |\n| **Payment providers** | Whatever you build | Stripe only | Apple, Google Play, Stripe, RC Billing | Stripe, Adyen, GoCardless (no Apple/Play IAP) | Stripe, Apple App Store, Google Play |\n| **Pricing model** | Your eng + infra time | Stripe Billing volume fees on applied credits | Free up to \\$2,500 MTR, then **1% of MTR** | Self-host (AGPLv3) or B2B Cloud tiers | Flat monthly tiers, **0% rev share** (Free up to 500 active wallets/mo) |\n| **Keep your own checkout & Stripe secret key?** | Yes | Uses Stripe Billing stack | Requires RevenueCat SDK / setup | Requires Stripe API key integration | **Yes** (webhook signing secret only) |\n| **Unit model** | Anything | **Monetary units only** (e.g., \\$10.00 USD) on metered prices | Arbitrary virtual currency units | Arbitrary credits / wallets | Arbitrary integer credit units |\n| **Expiring monthly buckets drained before permanent top-ups** | Build yourself | Credit grant expiry (invoice drawdown) | Basic grant rules; spend logic on your backend | Configurable wallet priority & expiry | **Built-in** (soonest-expiring first) |\n| **Synchronous pre-request gating (`HTTP 402`) + session spending caps** | Build yourself | Async meter aggregation (invoice-centric) | Build in your backend | Invoice-centric (Real-Time add-on on Cloud) | **Built-in** (`allow_overdraft=False` + `caps.create()`) |\n| **Automatic refund clawbacks + debt recovery** | Build yourself | Manual / Stripe refund handling | Webhook events (`VIRTUAL_CURRENCY_TRANSACTION`) | Invoice credit notes / manual | **Built-in** across Stripe, Apple & Google Play |\n| **Operational footprint** | Your DB + webhook endpoints | Managed | Managed | Postgres + ClickHouse + Redis + Redpanda (if self-hosted) | Managed API + Console (zero webhook handlers to host) |\n\n---\n\n## 1. Roll Your Own (`users.credits` + Ledger Tables)\n\nAlmost every team starts here—and for a weekend MVP with one flat top-up pack and Stripe only, it is often the right starting point.\n\nWhere DIY starts eating real engineering weeks:\n- **Mixed expiry buckets:** A user has 200 monthly credits expiring Friday plus 500 permanent top-up credits. Every charge must drain expiring buckets first, and every *usage refund* (e.g. failed GPU job) must restore credits back to their **original** buckets with their original expiration timestamps.\n- **Concurrency & retries:** Two parallel requests hit your API when balance is 10; without row-level locking and idempotency keys, you double-spend or double-charge on network retries.\n- **Cross-store webhooks:** Stripe Checkout (`checkout.session.completed`, `invoice.paid`, `charge.refunded`), Apple App Store Server Notifications V2 (JWS signed payloads), and Google Play Real-Time Developer Notifications (Pub/Sub + Play Developer API) each have different signatures, retries, and refund semantics.\n- **Post-spend store refunds:** A user buys 500 credits on iOS, spends 300, and gets an Apple refund. Your ledger needs to revoke the 200 unspent credits and record 300 in **debt** so the next grant pays down the negative balance automatically.\n\n**Choose DIY when:**\n- You are building a tiny prototype with a single non-expiring credit pack on Stripe.\n- You have unique marketplace/escrow accounting rules and dedicated backend engineers who want full control over every SQL query.\n\n---\n\n## 2. Stripe Billing Credits (Credit Grants + Meters)\n\nStripe has native **Billing Credits (`billing.credit_grant`)** paired with **Stripe Billing Meters**.\n\n### Where Stripe Billing Credits shine\n- Everything lives inside your existing Stripe dashboard, customer objects, and invoices.\n- Clean fit for B2B SaaS or API products that already invoice customers through Stripe Billing and want prepaid monetary commits (e.g., *\"Customer prepays \\$500 toward metered API usage\"*).\n\n### Real limitations to know before committing\n- **Stripe-only:** No native support for Apple App Store or Google Play IAP purchases, renewals, or store refunds.\n- **Monetary units & metered prices only:** Stripe Credit Grants track **currency amounts** (like \\$10.00 USD) applied against **metered Stripe Prices** on Stripe's newer Billing plans—not arbitrary abstract units like \"500 image credits\" checked synchronously on a single request.\n- **Invoice-oriented, not real-time session gating:** Stripe Billing Meters aggregate usage for invoices rather than acting as a synchronous `allow_overdraft=False` gate with per-session streaming caps (`cap_reached: true`).\n- **Billing volume fees apply:** Applied credits count toward your Stripe Billing volume fees on top of standard payment processing fees.\n\n**Choose Stripe Billing Credits when:**\n- Your product is **100% web-only on Stripe**, you bill in dollars against metered Stripe prices, and you want native Stripe invoicing without adding another vendor.\n\n---\n\n## 3. RevenueCat Virtual Currencies (In-App Currency)\n\nRevenueCat is the gold standard for mobile subscription infrastructure and offers **In-App Currency (Virtual Currencies)** across Apple App Store, Google Play, Stripe, and RevenueCat Billing.\n\n### Where RevenueCat shines\n- Best-in-class mobile SDKs (iOS, Android, React Native, Flutter, Unity, Capacitor), no-code mobile **paywall UIs**, A/B paywall testing, and subscription analytics.\n- If your mobile app already runs on RevenueCat for subscriptions and paywalls, enabling Virtual Currencies gives you unified purchase tracking and `VIRTUAL_CURRENCY_TRANSACTION` webhooks out of the box.\n\n### Real trade-offs to weigh\n- **1% Monthly Tracked Revenue (MTR) fee:** Free up to \\$2,500/mo MTR, then **1% of revenue**. At \\$50K/mo in AI credit sales (where LLM/GPU inference costs already eat 30–60% of margin), a 1% gross revenue cut hurts far more than a flat SaaS fee.\n- **SDK footprint & spend mechanics:** Designed primarily around mobile client SDKs and granting currency on purchase; backend usage accounting—such as expiring-first bucket order, idempotent concurrent charges, per-session streaming caps, and automatic store-refund debt repayment—still has to be engineered carefully in your backend.\n\n**Choose RevenueCat when:**\n- You are mobile-first and want **managed paywall UIs, paywall A/B experiments, and subscription entitlements** in one SDK, and the 1% MTR pricing fits your unit economics.\n\n---\n\n## 4. Full B2B Billing Engines (Lago, Orb, Metronome)\n\nLago (open-source AGPLv3 + Cloud), Orb, and Metronome are powerhouse usage-based billing systems built for complex B2B SaaS pricing.\n\n### Where Lago / Orb / Metronome shine\n- Enterprise invoicing, tiered/volume/package pricing matrices, custom B2B contracts, multi-wallet priority rules, and finance/revenue-recognition workflows.\n- Lago's open-source edition lets compliance-heavy teams keep every billing record inside their own VPC.\n\n### Real trade-offs for lean AI / consumer-pro apps\n- **Heavy stack if self-hosting:** Running open-source Lago in production means operating and scaling **PostgreSQL, ClickHouse, Redis, and Redpanda**—serious DevOps overhead if all you wanted was prepaid credits.\n- **No native Apple App Store / Google Play IAP webhooks:** Built for web/B2B gateways (Stripe, Adyen, GoCardless), not unified web + mobile app store credit wallets.\n- **Enterprise pricing & complexity:** Managed cloud plans are oriented toward B2B SaaS invoice volume rather than indie/seed-stage apps selling \\$9–\\$49 credit packs.\n\n**Choose Lago / Orb / Metronome when:**\n- You are selling **B2B post-paid or hybrid enterprise contracts** with complex multi-metric pricing, custom invoices, and finance-team reporting.\n\n---\n\n## 5. Dedicated Prepaid Credit Ledger API (CreditFerry)\n\nI built [CreditFerry](https://creditferry.dev) specifically for the gap between those four options: **apps selling prepaid credits across web and/or mobile that want real ledger guarantees without paying a percentage of revenue or handing over checkout control.**\n\n### How it works in 3 steps\n1. **Connect your provider (Console):** Paste CreditFerry's webhook URL into Stripe, Apple App Store, or Google Play. CreditFerry verifies signatures, retries, and duplicates automatically—**no payment webhook endpoints on your backend**, and **no Stripe secret API keys** leave your server (signing secret only).\n2. **Map products to credits (Console):** Bind each store SKU (`price_id` / `productId`) to a credit amount and expiry rule (monthly expiring vs. permanent top-up).\n3. **Charge in one SDK call (Your backend):** Pass the user's `wallet_id` at checkout, then deduct usage synchronously with Python, TypeScript, or REST:\n\n```python\nfrom creditferry import CreditFerry\n\nsdk = CreditFerry(base_url=api_url, api_key=api_key)\n\n# Atomic, expiring-first, idempotent charge\ncharge = await sdk.wallets.charge(\n    wallet_id,\n    amount=10,\n    allow_overdraft=False,       # returns HTTP 402 if balance is too low\n    idempotency_key=\"job:42\",    # safe on network retries\n)\n```\n\nFor streaming voice calls, GPU jobs, or multi-step AI agents, you can create a server-side **spending cap** before the session starts and stop cleanly when `charge.cap.cap_reached` is `True`:\n\n```python\ncap = await sdk.caps.create(\n    wallet_id,\n    cap_limit=50,\n    idempotency_key=\"cap:session_99\",\n)\n```\n\n### Where CreditFerry is *not* the right fit\nBeing upfront saves everyone time:\n- If you need **no-code mobile paywall UIs and A/B paywall experiments**, pick **RevenueCat**.\n- If you need **B2B enterprise PDF invoicing, net-30 terms, and complex post-paid contracts**, pick **Lago / Orb / Stripe Billing**.\n- If you just want a quick 1-pack MVP this afternoon and never plan to add expiring allowances, refunds, or mobile IAP, a simple Postgres transaction is totally fine.\n\n### Where CreditFerry fits best\n- **0% revenue share:** Flat monthly tiers (Free up to 500 active wallets/mo, paid from \\$29/mo) — your margin stays yours as AI/GPU spend scales.\n- **Cross-platform by default:** One shared wallet across **Stripe + Apple App Store + Google Play** with zero webhook code to maintain.\n- **Real ledger guarantees out of the box:** Expiring-first credit buckets, atomic idempotent charges, streaming spending caps, usage refunds restored to original bucket expiry, automatic store refund clawbacks with debt repayment, and an append-only audit ledger.\n- **Fast onboarding for humans and coding agents:** Official Python (PyPI) & zero-dependency TypeScript SDKs, runnable [Next.js 16, FastAPI, and Node starters](https://github.com/creditferry/examples), and a machine-readable [`/SKILL.md`](https://creditferry.dev/SKILL.md) for Cursor / Claude Code.\n\n---\n\n## TL;DR Decision Guide\n\n- **Need mobile paywall UIs + subscription analytics?** → **RevenueCat**\n- **100% Stripe web-only + dollar-denominated metered invoices?** → **Stripe Billing Credits**\n- **B2B post-paid contracts + enterprise invoicing?** → **Lago / Orb / Metronome**\n- **Simple 1-pack prototype or custom ERP?** → **DIY Postgres ledger**\n- **Prepaid credit wallets across Stripe, Apple & Google Play with 0% rev share, no Stripe secret keys, and real ledger mechanics?** → **[CreditFerry](https://creditferry.dev)**\n\nIf you've built a credit ledger with any of these stacks, I'd genuinely love to hear what worked and what bit you in production—especially around cross-store refunds or streaming usage!",
+  "author": "allen_ling_dd8e5912474231",
+  "created_at": "2026-12-17T08:28:47Z",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 50000.0,
+  "revenue_evidence": "e (MTR) fee:** Free up to \\$2,500/mo MTR, then **1% of revenue**. At \\$50K/mo in AI credit sales (where LLM/GPU infere",
+  "revenue_confidence": 0.6,
+  "industries": [
+   "ai_agents"
+  ],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 54.29,
+  "llm": null,
+  "first_seen": "2026-12-17T22:11:52+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
+  "uid": "86f749eec2f58645"
+ },
+ {
+  "rank": 12,
   "source": "hackernews/thread",
   "source_id": "50293624",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -305,7 +333,7 @@
   "uid": "43d3bce5510f4b7b"
  },
  {
-  "rank": 12,
+  "rank": 13,
   "source": "devto",
   "source_id": "4875630",
   "title": "The 5% MoR Illusion: Exact US LLC + Stripe Breakeven for Non-US SaaS Founders (2026)",
@@ -333,7 +361,7 @@
   "uid": "e7b8a5339abde94f"
  },
  {
-  "rank": 13,
+  "rank": 14,
   "source": "devto",
   "source_id": "5258012",
   "title": "Why Jack Friks Turned Down a $1 Million Buyout for Post Bridge",
@@ -358,11 +386,11 @@
   "score": 52.78,
   "llm": null,
   "first_seen": "2026-12-14T14:20:26+00:00",
-  "last_seen": "2026-12-17T13:17:52+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
   "uid": "1e3a258df0377bd7"
  },
  {
-  "rank": 14,
+  "rank": 15,
   "source": "devto",
   "source_id": "4904157",
   "title": "How much do AI agent businesses make? Median $13,894/month across 25 verified ones",
@@ -391,7 +419,7 @@
   "uid": "f445303feb73f3ec"
  },
  {
-  "rank": 15,
+  "rank": 16,
   "source": "reddit/r/sweatystartup",
   "source_id": "1x9yse2",
   "title": "28 years old, former Army equipment operator, current business owner. Thinking about starting a small excavation company.",
@@ -416,7 +444,7 @@
   "uid": "da39142383d70f42"
  },
  {
-  "rank": 16,
+  "rank": 17,
   "source": "reddit/r/SaaS",
   "source_id": "1xcne90",
   "title": "The Indie App Builder Canon Events, in Chronological Order:",
@@ -441,7 +469,7 @@
   "uid": "f4c0a9320982cdf4"
  },
  {
-  "rank": 17,
+  "rank": 18,
   "source": "reddit/r/SaaS",
   "source_id": "1wzpmj5",
   "title": "I'm 40, I've been a developer for years, and I still haven't figured out how to make money from my own software. What am I missing?",
@@ -466,7 +494,7 @@
   "uid": "19c0dcde46e43300"
  },
  {
-  "rank": 18,
+  "rank": 19,
   "source": "google_news/idea_0",
   "source_id": "CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM",
   "title": "Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to $150K a Month - BigGo Finance",
@@ -488,11 +516,11 @@
   "score": 47.64,
   "llm": null,
   "first_seen": "2026-12-17T06:00:43+00:00",
-  "last_seen": "2026-12-17T13:17:52+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
   "uid": "ca5b82d15cf9478c"
  },
  {
-  "rank": 19,
+  "rank": 20,
   "source": "reddit/r/SaaS",
   "source_id": "1x2f4zk",
   "title": "We spent €3,000 on UGC creators, got 500,000 views, and acquired ONE paying customer",
@@ -518,7 +546,7 @@
   "uid": "15dc30dadddb9b21"
  },
  {
-  "rank": 20,
+  "rank": 21,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/7957a0def699",
   "title": "I Analyzed 228+ Solo-Founder Apps Making $10K to $500K/mo MRR.",
@@ -541,7 +569,7 @@
   "uid": "4d5b2b054be00439"
  },
  {
-  "rank": 21,
+  "rank": 22,
   "source": "reddit/r/SaaS",
   "source_id": "1xr1l28",
   "title": "My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)",
@@ -564,7 +592,7 @@
   "uid": "ef2d4c72e9aa1bf5"
  },
  {
-  "rank": 22,
+  "rank": 23,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xmwe5n",
   "title": "quitting with 250k of debt and sold for $8 million",
@@ -589,7 +617,7 @@
   "uid": "39055c87a6b4ee8c"
  },
  {
-  "rank": 23,
+  "rank": 24,
   "source": "reddit/r/SaaS",
   "source_id": "1wyfoqp",
   "title": "$1.6M ARR, 370 B2B customers, almost half pay late. Looking for advice on finding a mentor or coach.",
@@ -612,7 +640,7 @@
   "uid": "d1909365a05ef6ef"
  },
  {
-  "rank": 24,
+  "rank": 25,
   "source": "reddit/r/Entrepreneur",
   "source_id": "1wyfq2m",
   "title": "12 years running a B2B company in the Caribbean, ~$1.6M ARR, and I've never had a mentor. How did you find yours?",
@@ -635,7 +663,7 @@
   "uid": "aadadb76ef91cb82"
  },
  {
-  "rank": 25,
+  "rank": 26,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/0fc560f4d1e6",
   "title": "How I Built a $1.2M ARR SaaS Business Without Raising Funding",
@@ -658,7 +686,7 @@
   "uid": "e169657367a4d024"
  },
  {
-  "rank": 26,
+  "rank": 27,
   "source": "hackernews/comment",
   "source_id": "50787215",
   "title": "Comment on: OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -684,7 +712,7 @@
   "uid": "e16ef57f3781fdb6"
  },
  {
-  "rank": 27,
+  "rank": 28,
   "source": "devto",
   "source_id": "5087546",
   "title": "The Brutal Math of Mobile App Monetization: Where Your First $10,000 Actually Goes",
@@ -712,7 +740,7 @@
   "uid": "b5494daa1bb44a05"
  },
  {
-  "rank": 28,
+  "rank": 29,
   "source": "hackernews",
   "source_id": "50293829",
   "title": "My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -738,7 +766,7 @@
   "uid": "7fe8510cee3ca6f7"
  },
  {
-  "rank": 29,
+  "rank": 30,
   "source": "reddit/r/SaaS",
   "source_id": "1wyqlev",
   "title": "Founders: what term do you actually search when you need help getting early distribution?",
@@ -763,7 +791,7 @@
   "uid": "d5f9264797821da5"
  },
  {
-  "rank": 30,
+  "rank": 31,
   "source": "reddit/r/microsaas",
   "source_id": "1x7furi",
   "title": "Looking to feature founders on my youtube channel",
@@ -788,7 +816,7 @@
   "uid": "2fee8a343cd01a42"
  },
  {
-  "rank": 31,
+  "rank": 32,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xomm3l",
   "title": "Audited a client’s ads expecting a targeting problem. Found something much simpler.",
@@ -813,7 +841,7 @@
   "uid": "a5d9d46596ab0eb0"
  },
  {
-  "rank": 32,
+  "rank": 33,
   "source": "reddit/r/SaaS",
   "source_id": "1x97sm5",
   "title": "Rented someone else SaaS and scaled to $3.9k MRR 😅",
@@ -838,7 +866,7 @@
   "uid": "aeb9d96eb36e6cf8"
  },
  {
-  "rank": 33,
+  "rank": 34,
   "source": "hackernews/comment",
   "source_id": "50293830",
   "title": "Comment on: My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -864,7 +892,7 @@
   "uid": "c70753256afc6010"
  },
  {
-  "rank": 34,
+  "rank": 35,
   "source": "reddit/r/SaaS",
   "source_id": "1xb4gj8",
   "title": "Why is payment recovery so hard and what other Saas companies do about failed charges?",
@@ -887,7 +915,7 @@
   "uid": "a5fe7f76dc334988"
  },
  {
-  "rank": 35,
+  "rank": 36,
   "source": "devto",
   "source_id": "5013789",
   "title": "From sketch to launch as a solo builder: 8 notes on journey maps, PWA packaging, free SEO tools and AI product revenue",
@@ -913,7 +941,7 @@
   "uid": "3b51c17ebdb93007"
  },
  {
-  "rank": 36,
+  "rank": 37,
   "source": "devto",
   "source_id": "5023971",
   "title": "The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh and TypingMind",
@@ -939,7 +967,7 @@
   "uid": "91afffecf3126b7f"
  },
  {
-  "rank": 37,
+  "rank": 38,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/09cd81d71336",
   "title": "I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Instead.",
@@ -962,7 +990,7 @@
   "uid": "c65c4bb99f94447f"
  },
  {
-  "rank": 38,
+  "rank": 39,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/a3b4cbeb5994",
   "title": "B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong",
@@ -985,7 +1013,7 @@
   "uid": "da558ee8d11b48e8"
  },
  {
-  "rank": 39,
+  "rank": 40,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xavtx9",
   "title": "I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s how.",
@@ -1008,7 +1036,7 @@
   "uid": "6a372a89830c2d39"
  },
  {
-  "rank": 40,
+  "rank": 41,
   "source": "devto",
   "source_id": "4876037",
   "title": "Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent & IRS Form 5472 Cost for Non-US Founders",
@@ -1038,7 +1066,7 @@
   "uid": "c16ec379ad69fea7"
  },
  {
-  "rank": 41,
+  "rank": 42,
   "source": "reddit/r/microsaas",
   "source_id": "1x1fqnj",
   "title": "I’m pouring my heart and soul into this project… subscriptions are trickling in, but I’ve got ADHD and I’m not going down without a fight, haha.",
@@ -1061,7 +1089,7 @@
   "uid": "2c8edf751e2adcca"
  },
  {
-  "rank": 42,
+  "rank": 43,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3dndd",
   "title": "Four months from launch to exit. This is the new world of business.",
@@ -1084,7 +1112,7 @@
   "uid": "97e07dd067ecda2f"
  },
  {
-  "rank": 43,
+  "rank": 44,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/b7db8aae4627",
   "title": "The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went to Zero.",
@@ -1107,7 +1135,7 @@
   "uid": "1c546cffb94f0dbb"
  },
  {
-  "rank": 44,
+  "rank": 45,
   "source": "reddit/r/SaaS",
   "source_id": "1x4310s",
   "title": "paid $99 for an SEO tool making $20k MRR (I got scammed..)",
@@ -1130,7 +1158,7 @@
   "uid": "6fda2f3d36e8a321"
  },
  {
-  "rank": 45,
+  "rank": 46,
   "source": "reddit/r/SaaS",
   "source_id": "1xgw4ib",
   "title": "Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building in the same space, so I studied how",
@@ -1153,7 +1181,7 @@
   "uid": "32135262536794e0"
  },
  {
-  "rank": 46,
+  "rank": 47,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/8875c5794444",
   "title": "8 Months at $0, Then $50K MRR: How Jon Yongfook’s Image API Bannerbear Found Its Pattern",
@@ -1176,7 +1204,7 @@
   "uid": "f75b4b25f078922a"
  },
  {
-  "rank": 47,
+  "rank": 48,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/9f6f5af033df",
   "title": "She Failed 11 Times and Fired 10 People. Then a Free, Open-Source Tool Hit $45K MRR",
@@ -1199,7 +1227,7 @@
   "uid": "e97a7ad3adaea867"
  },
  {
-  "rank": 48,
+  "rank": 49,
   "source": "reddit/r/SaaS",
   "source_id": "1xm717z",
   "title": "Halving cancellations = doubling signups. Same MRR.",
@@ -1222,7 +1250,7 @@
   "uid": "81c8ac18d021c311"
  },
  {
-  "rank": 49,
+  "rank": 50,
   "source": "reddit/r/SaaS",
   "source_id": "1xaunb0",
   "title": "I checked 46 AI startups with \"verified\" revenue. The top 2 haven't updated their numbers in month",
@@ -1245,7 +1273,7 @@
   "uid": "82ac292c1b9e7ce9"
  },
  {
-  "rank": 50,
+  "rank": 51,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x50la2",
   "title": "I productized my old agency and got backed by Y Combinator. Here's 5 things I learnt along the way:",
@@ -1268,7 +1296,7 @@
   "uid": "8dc77651de734391"
  },
  {
-  "rank": 51,
+  "rank": 52,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xdjnlc",
   "title": "Entrepreneurs, for the love of god, stop contributing to AI slop. Here's what we do instead at a $200K ARR business:",
@@ -1291,7 +1319,7 @@
   "uid": "100f52a299ebe8d0"
  },
  {
-  "rank": 52,
+  "rank": 53,
   "source": "reddit/r/microsaas",
   "source_id": "1xl8gru",
   "title": "i talked about my microsaas on reddit for a year. here's how it got us to $200K ARR",
@@ -1314,7 +1342,7 @@
   "uid": "27cae60be63f5a20"
  },
  {
-  "rank": 53,
+  "rank": 54,
   "source": "reddit/r/SaaS",
   "source_id": "1xajfa0",
   "title": "Why does our infrastructure keep breaking, and should a startup just outsource it?",
@@ -1337,7 +1365,7 @@
   "uid": "e3c0669b9dfe86c7"
  },
  {
-  "rank": 54,
+  "rank": 55,
   "source": "reddit/r/startups",
   "source_id": "1xf5mwo",
   "title": "Advice Starting Business for High Income Earners (I will not promote)",
@@ -1360,7 +1388,7 @@
   "uid": "43dbcb2d185285ac"
  },
  {
-  "rank": 55,
+  "rank": 56,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/7b598e0a4866",
   "title": "He Wrote Zero Lines of Code and Sold It by Hand All Summer. Then It Hit $27K MRR",
@@ -1383,7 +1411,7 @@
   "uid": "129b2ca04186efd1"
  },
  {
-  "rank": 56,
+  "rank": 57,
   "source": "devto",
   "source_id": "5214222",
   "title": "HubSpot Total Cost of Ownership (2026): Onboarding, Contact Tiers & Renewal Audit",
@@ -1411,7 +1439,7 @@
   "uid": "3bfccd0a4a6a691e"
  },
  {
-  "rank": 57,
+  "rank": 58,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/b09df1a413be",
   "title": "Five Products, $0 in 2.5 Years. He Posted the Failures, Got 200K Views, and Hit $23K a Month",
@@ -1434,7 +1462,7 @@
   "uid": "a9c3b131d2e493df"
  },
  {
-  "rank": 58,
+  "rank": 59,
   "source": "reddit/r/SaaS",
   "source_id": "1x1d8by",
   "title": "how many years did it take you before saas actually paid your bills?",
@@ -1457,7 +1485,7 @@
   "uid": "5bcdb27de01ac8d1"
  },
  {
-  "rank": 59,
+  "rank": 60,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xfb8n0",
   "title": "using my own product to scale my product ($120k now btw) is the most meta feedback loop ever",
@@ -1480,7 +1508,7 @@
   "uid": "305ff582cfbf2ddb"
  },
  {
-  "rank": 60,
+  "rank": 61,
   "source": "reddit/r/SaaS",
   "source_id": "1x1kv73",
   "title": "It took us 7 months to reach $1K MRR on Stripe. Here's what actually happened.",
@@ -1505,7 +1533,7 @@
   "uid": "4384632d3989beae"
  },
  {
-  "rank": 61,
+  "rank": 62,
   "source": "reddit/r/microsaas",
   "source_id": "1x3v6h7",
   "title": "We were so focused on growing our SaaS internationally that we almost overlooked the customers in our own country.",
@@ -1530,7 +1558,7 @@
   "uid": "cbe9ecfc0ee23897"
  },
  {
-  "rank": 62,
+  "rank": 63,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x58c6l",
   "title": "We finally figured out how to get customers for our SaaS. Now we have a different problem.",
@@ -1555,7 +1583,7 @@
   "uid": "31469b887e85b4c2"
  },
  {
-  "rank": 63,
+  "rank": 64,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/1b90c84f7dec",
   "title": "Solo Founder. Zero Ads. Zero Employees. $20,400 MRR. Here Is Exactly How.",
@@ -1578,7 +1606,7 @@
   "uid": "9bb5d91d5b3143af"
  },
  {
-  "rank": 64,
+  "rank": 65,
   "source": "devto",
   "source_id": "5159852",
   "title": "2.9% Stripe = 7.21% Global SaaS? Effective Fee Audit Across Payment Gateways & MoRs",
@@ -1608,7 +1636,7 @@
   "uid": "78aa714b859960f6"
  },
  {
-  "rank": 65,
+  "rank": 66,
   "source": "reddit/r/microsaas",
   "source_id": "1xbcsd4",
   "title": "I stopped building AI apps and started doing Reddit marketing by hand. $17k MRR, two YC clients and a $1B enterprise.",
@@ -1631,7 +1659,7 @@
   "uid": "964e4ca93ab0cffc"
  },
  {
-  "rank": 66,
+  "rank": 67,
   "source": "devto",
   "source_id": "5127964",
   "title": "From Agency Burnout and One Year of Savings to $15K MRR: How Daniel Nguyen Built BoltAI",
@@ -1657,7 +1685,7 @@
   "uid": "5065fa908d52015a"
  },
  {
-  "rank": 67,
+  "rank": 68,
   "source": "reddit/r/SaaS",
   "source_id": "1xkz59g",
   "title": "quick game if you run a SaaS",
@@ -1680,7 +1708,7 @@
   "uid": "bf1bd61b95622fb4"
  },
  {
-  "rank": 68,
+  "rank": 69,
   "source": "devto",
   "source_id": "5076274",
   "title": "App Store & RevenueCat Fees: 15% vs 30% Tiers (The True Net Margin Guide)",
@@ -1708,7 +1736,7 @@
   "uid": "0c1fa248ee62294d"
  },
  {
-  "rank": 69,
+  "rank": 70,
   "source": "reddit/r/alphaandbetausers",
   "source_id": "1xhunnt",
   "title": "4 months ago, I posted my instagram post builder app in here with 57 downloads and like 5 subs. Here is what has changed since.",
@@ -1731,7 +1759,7 @@
   "uid": "b8c418ea30e8f80c"
  },
  {
-  "rank": 70,
+  "rank": 71,
   "source": "devto",
   "source_id": "5106954",
   "title": "What Stripe, Polar and Sendclap each take from a $5 tip and a $50 sale",
@@ -1762,7 +1790,7 @@
   "uid": "bd790620af4cad2d"
  },
  {
-  "rank": 71,
+  "rank": 72,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xbtpt8",
   "title": "I thought I had a $799/month SaaS business figured out. Then 3 potential customers told me they wouldn't pay for it.",
@@ -1785,7 +1813,7 @@
   "uid": "92614843dde9ba11"
  },
  {
-  "rank": 72,
+  "rank": 73,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/d78bb1e48665",
   "title": "The Unseen Infrastructure: How Solo Founders Are Quietly Earning $23,000 to $100,000 a Month…",
@@ -1808,7 +1836,7 @@
   "uid": "02eb80a4bb5f17ad"
  },
  {
-  "rank": 73,
+  "rank": 74,
   "source": "devto",
   "source_id": "5196755",
   "title": "What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026)",
@@ -1834,7 +1862,7 @@
   "uid": "09b3ac0de01fdbc9"
  },
  {
-  "rank": 74,
+  "rank": 75,
   "source": "reddit/r/SaaS",
   "source_id": "1xm6xx9",
   "title": "[USA-CO][TECH] Bootstrapped dealership software with paying customers seeking sales & marketing cofounder (buy-in, up to 30%)",
@@ -1857,7 +1885,7 @@
   "uid": "d0ef160ad332f1ab"
  },
  {
-  "rank": 75,
+  "rank": 76,
   "source": "reddit/r/SaaS",
   "source_id": "1wvryxj",
   "title": "$3K5 MRR in 1 month how would you scale this to $100K MRR?",
@@ -1884,7 +1912,7 @@
   "uid": "e96bd6d1e279aa0e"
  },
  {
-  "rank": 76,
+  "rank": 77,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgq2w",
   "title": "Dumber Ideas Get Better Reach",
@@ -1907,7 +1935,7 @@
   "uid": "60f816b083d185bd"
  },
  {
-  "rank": 77,
+  "rank": 78,
   "source": "reddit/r/SaaS",
   "source_id": "1xgywvf",
   "title": "Day 196 of $10k MRR building Journey",
@@ -1930,7 +1958,7 @@
   "uid": "60e43e0f02471b8e"
  },
  {
-  "rank": 78,
+  "rank": 79,
   "source": "reddit/r/SaaS",
   "source_id": "1xstvay",
   "title": "Day 205 of $10k MRR journey",
@@ -1953,7 +1981,7 @@
   "uid": "3869ccc4a07cd9ab"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "source": "reddit/r/SaaS",
   "source_id": "1x2ytlu",
   "title": "Day 60 Building in Public: $2K in Sales, $24K ARR, and Chasing $5K MRR",
@@ -1976,7 +2004,7 @@
   "uid": "87d6c40ee5a0d407"
  },
  {
-  "rank": 80,
+  "rank": 81,
   "source": "reddit/r/SaaS",
   "source_id": "1xbst67",
   "title": "When did you move beyond Stripe for usage based SaaS billing?",
@@ -1999,7 +2027,7 @@
   "uid": "7f4c3587b8f2df37"
  },
  {
-  "rank": 81,
+  "rank": 82,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTFBMMkkwMDFWbXVwZjVRSWZteG5nVEZ6dFJEZnlNYXpRODhEN19wdlRJSzdHUmh0RW9LS1lXbHhMV0ZWNDc5VU9oUnRXQlRPUXBnbFBKWVZXQUtaaFdEd2RR",
   "title": "This app is making $2,000 PER DAY｜Starter Story - finance.biggo.com",
@@ -2022,7 +2050,7 @@
   "uid": "906e0e7c45fe4249"
  },
  {
-  "rank": 82,
+  "rank": 83,
   "source": "rss/medium_bootstrapping",
   "source_id": "https://medium.com/p/4b88c9961a16",
   "title": "FeedbackPanda Hit $55,000 a Month With No Employees. Its Founders Call That a Mistake",
@@ -2045,7 +2073,7 @@
   "uid": "72e209204862d6cf"
  },
  {
-  "rank": 83,
+  "rank": 84,
   "source": "reddit/r/SaaS",
   "source_id": "1xgu4pq",
   "title": "What payment data from 24 small products taught me about pricing: credits, one-time sales, lifetime deals and decay",
@@ -2068,7 +2096,7 @@
   "uid": "6130e52ee253a318"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "source": "reddit/r/SaaS",
   "source_id": "1xn5avl",
   "title": "944 signups. 9 paid users. $89.91 in revenue. I’ve never worked harder for ninety bucks in my life, and I’ve never been prouder.",
@@ -2091,7 +2119,7 @@
   "uid": "1a8560060617023c"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "source": "reddit/r/SaaS",
   "source_id": "1x7bh9i",
   "title": "My side project is making more than my 9-5",
@@ -2114,7 +2142,7 @@
   "uid": "36be12bc82761ba0"
  },
  {
-  "rank": 86,
+  "rank": 87,
   "source": "reddit/r/SideProject",
   "source_id": "1x9h1yz",
   "title": "My side project outgrew my 9-5 salary",
@@ -2137,7 +2165,7 @@
   "uid": "71a93d238e3d6175"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3vko7",
   "title": "My solo iOS app made $7.6k in the last 28 days. I chose to build the hard parts myself.",
@@ -2160,7 +2188,7 @@
   "uid": "846c975f08e8cc96"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xklobj",
   "title": "I just generated $3700 MRR in 17 days with my new SaaS. Here's my strategy",
@@ -2183,7 +2211,7 @@
   "uid": "5bb52c95c8d63f68"
  },
  {
-  "rank": 89,
+  "rank": 90,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTE1KWjMtNVFUc0VsLV9GV1gwbmZJcl91TmJSal9seWR4bllsdXp0Rzlyckp2RzRNWnY5Y0kyTUNic3R0V1FwQXVacV9TbG9wUnJRVjdkSkI5T3I3MW03T3Zz",
   "title": "My First SaaS Project Just Hit $11K/Month｜Starter Story - finance.biggo.com",
@@ -2206,7 +2234,7 @@
   "uid": "236b709e17095ac8"
  },
  {
-  "rank": 90,
+  "rank": 91,
   "source": "reddit/r/SaaS",
   "source_id": "1wz4u1r",
   "title": "how i got my first software to €3k mrr with zero ad spend",
@@ -2229,7 +2257,7 @@
   "uid": "50baa5d844b4b308"
  },
  {
-  "rank": 91,
+  "rank": 92,
   "source": "reddit/r/SaaS",
   "source_id": "1wzakqc",
   "title": "My first AI-built app just got its first organic customer",
@@ -2252,7 +2280,7 @@
   "uid": "2656f7c2e34dcb2d"
  },
  {
-  "rank": 92,
+  "rank": 93,
   "source": "hackernews/comment",
   "source_id": "50572799",
   "title": "Comment on: UK government forced to admit it issued Apple a secret encryption order",
@@ -2278,7 +2306,7 @@
   "uid": "56d39902e3e7ce96"
  },
  {
-  "rank": 93,
+  "rank": 94,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf6g7v",
   "title": "I recently launched my 8th product and scaled to $8000 purely organic. Here's the playbook.",
@@ -2301,7 +2329,7 @@
   "uid": "138ff969b020b3be"
  },
  {
-  "rank": 94,
+  "rank": 95,
   "source": "devto",
   "source_id": "5197144",
   "title": "Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.",
@@ -2327,7 +2355,7 @@
   "uid": "28c83161a856e7d9"
  },
  {
-  "rank": 95,
+  "rank": 96,
   "source": "reddit/r/microsaas",
   "source_id": "1wqr1cy",
   "title": "an ai website builder made my one-person SaaS look like a real company, and churn talk changed",
@@ -2350,7 +2378,7 @@
   "uid": "d7d7b9cb1f6fa4ed"
  },
  {
-  "rank": 96,
+  "rank": 97,
   "source": "hackernews/comment",
   "source_id": "50421607",
   "title": "Comment on: Ask HN: What are you working on? (November 2026)",
@@ -2376,7 +2404,7 @@
   "uid": "40570aef3dc7df37"
  },
  {
-  "rank": 97,
+  "rank": 98,
   "source": "devto",
   "source_id": "5273472",
   "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
@@ -2385,7 +2413,7 @@
   "author": "igorfilippov3",
   "created_at": "2026-12-15T14:42:19Z",
   "engagement": {
-   "comments": 2,
+   "comments": 3,
    "points": 16
   },
   "kind": "idea",
@@ -2395,14 +2423,14 @@
   "industries": [],
   "halal_status": "ok",
   "halal_reasons": [],
-  "score": 19.85,
+  "score": 19.98,
   "llm": null,
   "first_seen": "2026-12-16T08:40:47+00:00",
-  "last_seen": "2026-12-17T13:17:52+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
   "uid": "ac353f9040a0682b"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2425,7 +2453,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2448,7 +2476,7 @@
   "uid": "ea4e86c3ae035657"
  },
  {
-  "rank": 100,
+  "rank": 101,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgrcp",
   "title": "I thought I was making $2K MRR. The actual number was closer to $1.4K",
@@ -2471,7 +2499,7 @@
   "uid": "0bfb36656ddfeb81"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "source": "reddit/r/SaaS",
   "source_id": "1xje03l",
   "title": "How do you deal with aggressive/malicious competition?",
@@ -2494,7 +2522,7 @@
   "uid": "66eb015a75f28bef"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "source": "reddit/r/microsaas",
   "source_id": "1x8z75b",
   "title": "Bootstrapped AI SaaS doing ~$10.7K/month in revenue - exploring an exit",
@@ -2517,7 +2545,7 @@
   "uid": "0529e7594e0e6c94"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf5jvv",
   "title": "Been doing this since I was 19, now trying to figure out how to find the right long-term fit, how’d you approach that?",
@@ -2540,7 +2568,7 @@
   "uid": "4f844cf7c91045cc"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xobrto",
   "title": "Is it possible to sell an online clothing brand that’s doing over $10,000 a month",
@@ -2563,7 +2591,7 @@
   "uid": "72f88d81e036cc8a"
  },
  {
-  "rank": 105,
+  "rank": 106,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/93669876f9ea",
   "title": "How a Solo Founder Reached $10K MRR — And What You Can Learn From His Journey",
@@ -2586,7 +2614,7 @@
   "uid": "3ab4825af67feb1d"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/8cd51d6ba96d",
   "title": "A 30-Second Video Tested Demand. A Broken Launch Hit $10K a Month in 10 Days.",
@@ -2609,7 +2637,7 @@
   "uid": "ca914efc2002d606"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/1803cb9d611b",
   "title": "Zero Employees, AI Agents as the Team. His Payments Tool Hit $9.5K MRR in Two Months",
@@ -2632,7 +2660,7 @@
   "uid": "3f57234771cf8e37"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "source": "reddit/r/SaaS",
   "source_id": "1wwzue4",
   "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do",
@@ -2655,7 +2683,7 @@
   "uid": "702d68052b74f4b4"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "source": "reddit/r/SaaS",
   "source_id": "1x7lvaz",
   "title": "My SaaS just crossed $1.5k mrr and i just cant believe it",
@@ -2678,7 +2706,33 @@
   "uid": "5b533b21e4013bcd"
  },
  {
-  "rank": 110,
+  "rank": 111,
+  "source": "devto",
+  "source_id": "5251658",
+  "title": "At $9 a month, $10,000 of MRR is 1,111 customers",
+  "url": "https://dev.to/piplustheta/at-9-a-month-10000-of-mrr-is-1111-customers-km",
+  "text": "Bannerbear raised its cheapest plan from $9 to $49 and wrote down why. Across nine companies, price sets how many customers $10,000 of MRR needs, from 204 to 1,111, but it does not set how long they take to arrive.",
+  "author": "piplustheta",
+  "created_at": "2026-12-13T03:04:55Z",
+  "engagement": {
+   "comments": 3,
+   "points": 1
+  },
+  "kind": "idea",
+  "mrr_usd": 1111.0,
+  "revenue_evidence": "At $9 a month, $10,000 of MRR is 1,111 customers Bannerbear raised its cheapest",
+  "revenue_confidence": 0.85,
+  "industries": [],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 17.22,
+  "llm": null,
+  "first_seen": "2026-12-13T04:35:19+00:00",
+  "last_seen": "2026-12-17T22:11:52+00:00",
+  "uid": "d5a1ede0b1194758"
+ },
+ {
+  "rank": 112,
   "source": "reddit/r/SideProject",
   "source_id": "1xase0i",
   "title": "I made a pizzeria its own ordering app so regulars stop paying DoorDash 30%. First paying customer is live",
@@ -2701,7 +2755,7 @@
   "uid": "8e8171f07db7e4c7"
  },
  {
-  "rank": 111,
+  "rank": 113,
   "source": "reddit/r/SaaS",
   "source_id": "1wy4wbu",
   "title": "Too good to be true? 13k installs, 4.7 stars, ~€22k revenue. All in I'm still in the minus",
@@ -2724,7 +2778,7 @@
   "uid": "459947a9ecb91e05"
  },
  {
-  "rank": 112,
+  "rank": 114,
   "source": "reddit/r/microsaas",
   "source_id": "1x6bz8w",
   "title": "7 pricing mistakes that quietly cap a micro-SaaS at $2k MRR",
@@ -2747,33 +2801,7 @@
   "uid": "0f2a1714ca916651"
  },
  {
-  "rank": 113,
-  "source": "devto",
-  "source_id": "5251658",
-  "title": "At $9 a month, $10,000 of MRR is 1,111 customers",
-  "url": "https://dev.to/piplustheta/at-9-a-month-10000-of-mrr-is-1111-customers-km",
-  "text": "Bannerbear raised its cheapest plan from $9 to $49 and wrote down why. Across nine companies, price sets how many customers $10,000 of MRR needs, from 204 to 1,111, but it does not set how long they take to arrive.",
-  "author": "piplustheta",
-  "created_at": "2026-12-13T03:04:55Z",
-  "engagement": {
-   "comments": 2,
-   "points": 0
-  },
-  "kind": "idea",
-  "mrr_usd": 1111.0,
-  "revenue_evidence": "At $9 a month, $10,000 of MRR is 1,111 customers Bannerbear raised its cheapest",
-  "revenue_confidence": 0.85,
-  "industries": [],
-  "halal_status": "ok",
-  "halal_reasons": [],
-  "score": 15.98,
-  "llm": null,
-  "first_seen": "2026-12-13T04:35:19+00:00",
-  "last_seen": "2026-12-17T13:17:52+00:00",
-  "uid": "d5a1ede0b1194758"
- },
- {
-  "rank": 114,
+  "rank": 115,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -2796,7 +2824,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -2819,7 +2847,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -2842,7 +2870,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -2865,7 +2893,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -2888,7 +2916,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 119,
+  "rank": 120,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -2911,7 +2939,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -2934,7 +2962,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 121,
+  "rank": 122,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -2960,7 +2988,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -2983,7 +3011,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -3006,7 +3034,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 124,
+  "rank": 125,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -3029,7 +3057,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 125,
+  "rank": 126,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -3052,7 +3080,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 126,
+  "rank": 127,
   "source": "devto",
   "source_id": "5258333",
   "title": "One person, part-time: Healthchecks.io at $14,043 a month",
@@ -3078,7 +3106,7 @@
   "uid": "daf9556cb87c89d4"
  },
  {
-  "rank": 127,
+  "rank": 128,
   "source": "devto",
   "source_id": "5192755",
   "title": "Sustainable Startup Sales for SaaS Ventures: Building Long Term Growth",
@@ -3104,7 +3132,7 @@
   "uid": "ba0709b288d1f71d"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -3127,7 +3155,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 129,
+  "rank": 130,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -3150,7 +3178,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 130,
+  "rank": 131,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -3173,7 +3201,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 131,
+  "rank": 132,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3198,7 +3226,7 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -3224,7 +3252,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 133,
+  "rank": 134,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/f21fa35c599c",
   "title": "He Built Readers for 12 Years. His AI Blog Tool Hit $2K MRR in a Week, Now $29K a Month",
@@ -3247,7 +3275,7 @@
   "uid": "ae9deee636dce17e"
  },
  {
-  "rank": 134,
+  "rank": 135,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -3272,7 +3300,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 135,
+  "rank": 136,
   "source": "hackernews/comment",
   "source_id": "50832822",
   "title": "Comment on: Do pricier colleges pay more? An analysis of the College Scorecard data",
@@ -3300,7 +3328,7 @@
   "uid": "1e951d72553f94b7"
  },
  {
-  "rank": 136,
+  "rank": 137,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3326,7 +3354,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 137,
+  "rank": 138,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -3354,7 +3382,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 138,
+  "rank": 139,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
