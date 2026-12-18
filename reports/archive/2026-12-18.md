@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-18 05:31 UTC · 4389 tracked signals · 139 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 28 new this run_
+_Last updated 2026-12-18 12:55 UTC · 4412 tracked signals · 139 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 23 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,15 +8,15 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 214 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 48 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 227 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 51 |
 | [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 45 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
 | [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 24 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 8 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 19 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 39 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 14 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 9 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 22 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 41 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 15 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 9 |
 | [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 4 |
 
@@ -121,19 +121,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 ## Latest market intelligence
 
 **AI agents & workflow automation**
+- [Modulos named in the 2026 Gartner® Market Overview for AI Governance Platforms - Democrat and Chronicle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUxlOGFaOWw3c251Q09RMl9BVmFIMHZqWmVidGZtWk03eE5CS0w4amNSX1lNRkhEbXRDUFF1SkRQRU1zQUxXTkRkX25LclBEbzZxYWxfbUt5Rm1uLWZhUmtUQlFhSzkzUXVjNzFrUzBFaEx0Uno0RXN0QndkSFVLNHU4MWtGSFdGeXJkNnVzNkFFdEpFOUZIYkFobm5VZC1YNnZKZHQ2d2FxWjIzSnd4RkotYnJTYmVzMW1TV1hmcjlwNm5neG1kZFJFclY2X1JLSVVmTTIzcF9KQQ?oc=5) (2026-12-18)
+- [In-Depth Analysis of the Integration Platform as a Service… - Longbridge](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BbF9RbWZRQlBrRnc3V3JONno3Z1NkTmNCWDZyclhiUHlNSklmQjM1UFBCS09JbF96aU1nVDViU3JYSG9DNWgteFFaV2NmUTI4NWd3?oc=5) (2026-12-18)
 - [Identity Threat Detection and Response Market worth $33.26 billion by 2031 - Report by MarketsandMarkets™ - PR Newswire…](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPblBDWVJtMjFfcm5lYVhiNDZiOFlOczJvR3pfTFRyMDlfMjlsZXlIR3pMX3VKNnpjTUc2eU81c0VEZ1NIc0paWTJ1ZHlLS0lDTks0djNpSHNGbmVOMTZWM2pReG9zVjlyY01XX0pseE13M19YVllrYnBZeEdmdDlkdm1GSE0xSktXRFVRbVRHQ2hfdEZZdWdRWHVadXdfQUJaNDVGbHNfSzhnRWs4bl9yTlJDcXhHQ0t0eFZraXh2S1BiLUlBZFJLVkswcG1jWFBmdl9TQ0VDUkd1Ql9XRzVuNE90ZldMRFFrcExsQjlwcVFrdw?oc=5) (2026-12-17)
-- [AI Inference CPU Market Growth, Architecture and Trends - SNS Insider](https://news.google.com/rss/articles/CBMiakFVX3lxTE5rOTZGcFhLNExZZzFvQWhqNHFzOU1QdnRhZHI1XzdydVkyNkNRRjNiczg0eVVqcDlwS1djQ1pVZkJmVmtTbF84eFZ2eS1WVGRwZm5hV290ZjhJblgxS2tQV3B5bWNlQlJBa1E?oc=5) (2026-12-17)
-- [Europe Artificial Intelligence in Retail Market to Reach - openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPanlydTluLVdUTUlBdWM5QWhLY1dDUUxlV2hQdXZZbTN1T0V5MC1zdzQ4MUdOLU1TUEtHbFVnOVhKUmFiQnA5d09kUGpXV3I2RTZONm96dHIyTVFOTnRCMzVyTWhudHF1TnFFNUJFcjFQVGhCN3NoZXltbF90bnNreHFYeWZ3cTNXRmxuZUxWN29NR19nYWlZ?oc=5) (2026-12-17)
 
 **Healthcare AI & digital health**
+- [AI Platform for Clinical Conversations Market to Reach USD - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTRuZXU1QW5LX2tHS0p0aDBrbzBIdWVCbVM1YlhCMDY5OGlZMFZlcmFubWxIYkN4SnlyZUlHb0I5MXd3S1lIYkNnc1l4MUEwbTBvTmR2bzNsRmxHYUx1dk9vdWFQbW1IaE9FV25YbTNoX2VuZmNPRURBRHcyNUgta2pOeWJrLXdkMHd4QmRReWRqQk5jaXFmY1JB?oc=5) (2026-12-18)
+- [Medical Transcription Services Market to Reach US$ 70.39 - openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlpjV3Y2TE42LXZOeDdqcUtiNTJLUHF3cnBzRGROdnA4VDVXNDhkaHVhRzN5UGVMc0ZwWm5Zczg2cjBCLTBNUnNieC1ESVR6STBlSEJXUXZnelR4cUV1RE1FMnNEdExXdUpKdkFrVlRKby1tdnNSaVMtMTVLX1YtODlrNHFHbjYyR2RwVlZzTGdBb2x3ekE?oc=5) (2026-12-18)
 - [EMS Makers Push Into Smart Healthcare, Four Companies to Showcase Their Strengths - 全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnVvM2RPcWh6SGFwa1U3eTJfWUVTWVN1TC1ONWwtQWg4cEFJU1IydDlvaDZla2hoOHo1LVdiR2hVYnJQVDhLalZnT0tUMFh4c1pCTHkxOVgxdUZZZ3lhSmRPQTlTblJPLUEtWkMtVVNzSWViTEJHbjBsMDhCQWF4MEtXOWJicGZJWndSY05NaVR5ZlEtaXZkVnp5Z0ZKTEc0a1NrMDN4VlJQQVRk?oc=5) (2026-12-18)
-- [DIAGENS Unveils iMed-6.0 Horus, a "World Model of the Human Body," Claiming Global #1 Rankings Across Three Premier Int…](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UUkVqS3ZfZURmd3hqTm9GSzBSaENUdUMtai1lSzJvR1FaM2lFYUJQMHh6RmVNUG9zY2hkNnU3MGpBU1Y3VDJhVVdUa09yZGZBYzluVnRIOGhfZjNuaWhxOW1weWU3YUt0X0tIQTZidld4cDBLc1RpY20wX3JCZw?oc=5) (2026-12-17)
-- [IoT in Healthcare Market to Reach USD 573.13 Billion by 2035 as Case Studies and Policy Shifts Redefine How Connected C…](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2JuTHRhZ2QwTUZacGJyVVV0MERoUV9SVmk2TnRyMUJ6d05jMkVkV3pzRzU5Tll4MzF3Snh5Y2RDSEZMdEIwVGNBWUxaT0xaUERyQkl6OEc1dUtjZlpvNDNyREppMUxRTDJyY1RzYUxvRWMwZVpnZ2dBN3VjLWFIWl9FR0xaUEFieGlZNE5zV1ktX1F4NExJ?oc=5) (2026-12-15)
 
 **AI in education & e-learning**
+- [Promino Nutritional Sciences Inc. (93X0.F) latest stock news and headlines - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CSXJLelIweW5oY05YM05CRUJ3VFR6OVE3Q0doSUhDVjVJYmRFTy1tQkZ5d0theG14REctQ0xsRzZYWWpaOEtEOTBJRDdhNjJEeVBqNUJFVENaTXc?oc=5) (2026-12-17)
 - [OLZ Equity World Op ESG IH CHF (0P0001II63.SW) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMia0FVX3lxTFA4Wklob0VhOVk3eUtPVHZWWFJoTnRvUkZoejZnTElfSWd1bEtLTEQ1WXVHY2JXU1I3SkJIdkdtNGFzSzdUcjR1TGxjNnFHWEdoLWZlUnRSSkU0R0U1aVlkc3VIbEZYS1dhalJr?oc=5) (2026-12-17)
 - [Raymond James Selects LTM to Accelerate Technology Transformation - ANI News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnZRR0JuQmdLRF9SUnduQklkNkc1Ukxia0JUVkxESzVJOGEzYkR3SXpFLUtuUmVDdFBETi1faDNEVTJCU0tuOHZ6ejAyb0RyWHNsRTNTZUdXTV9pdGNRcWV6a2N6ZkRGeER5SS15TnZHcUk4N0J2MFRHN1N3U3I1SkVaZEVjNkY2THFvbFFXUllsWURuWjA4dnBvUVZ0X2Fha2NWZWQ1dXA3VDJTdHJaMzBkS3p0aGd0?oc=5) (2026-12-15)
-- [Banks' net interest income may grow 15% annually through FY29: Report - ANI News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlJ1bTRjeXdhbFRlalpaRzlwTUFnQlpmbHA5c3JiZm12aHVlVHFnS1BsLUhES29CMUVuMVpicEtkQ19JZjFnSDJpV2xaMmpsU0FnaFNPRUN3UGh1V28tMDJvOGVuU0FjeHd3QktFc1pGOVlHczNqRjFEQXhfTmt4R1ROVjlOZ0dVeGlmNUQyaDFqenFtcnhmVGt4cFhUVWJGTFZzalV1a2VpNExwZXZwTndleWV4aTJH?oc=5) (2026-12-15)
 
 **Legal AI & compliance automation**
 - [Spellbook Users Review 40% More Contracts in a Record Year for Global Dealmaking as AI Terms Reach 6 in 10 SaaS Deals -…](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjlYQTBuZWpwMzlPR3JBaXY0enhncWFIN29haTZwRGkwRzNpUUYwRmxCUTdUSEpBN0lGZC1vRXdEcGFzcnNrajhNcXZjdmppdzhUMUd4X2Y2Q1NUOThyZm9iQXc0a1IyQkhiQVFPRVV6OXBlaklNeWNISHZ1WUNGcFJrYWxnQV9XSUM3aXpLUnJaVTd6TnFkdzd3?oc=5) (2026-12-10)
@@ -158,19 +158,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Bayer Aktiengesellschaft (BAYN.DE) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vZGg5eTF0bHo3VG1qWkZSSkZ4YzdEU01DcTIzMWdsdHdfUElqbGxEV3g0SlFYMlM2Tm11MVpOMlFvY0NxcFoxWTFEZTlGOUJhZFFPcXBn?oc=5) (2026-12-09)
 
 **E-commerce & creator tooling**
-- [World Volumizing Deep Conditioner - Market Analysis, Forecast, Size, Trends and Insights - IndexBox](https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDdfTTFlYWUza29IUHkyZ2UzMGoyaXpXQzdVLWtsOEpWQTVIYmVSYUhEaDFjLTFZSHRMV2FnSnNHTFFzbUw4cldYeFl0WWVCXzktbUhob0NpLXhiUDk5ZnZMM21Gd2l0b25WWDJuUUt2SzQ4akdyUzRZRlFXRWtjMEVnYVpsVTFKbjBSVF9uVFFCMW55dmF1Mk42bUVDWl92WGREbkdPeDFLd0tlVm5idEp6Qm5Fa1hsYVBwYU9rZmpnMnpo?oc=5) (2026-12-17)
-- [E-Commerce Market Growth, Fueling the Future of Digital Trends - RS Web Solutions](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSzBTVXVWd1psZDV1UXRGbFJLTnpSakZORUZpbFlCeEJrN3g3ZDBIWm1VTjRBdVdqX3VQTnEtWE9nTlNJM2lJaXIzdU9qOGdrdHFEeTZTdTJiU3g1MFZLOVM0N0pQamY1TGY1MFlEemVzU2RUNEFiRVV6U0JvdDFGN29ucUEyRVd2eWQ0Y3AwM25CQktybU1LQw?oc=5) (2026-12-17)
-- [Global Retail Industry Market Size to Reach USD 41.36 Billion by 2033, Expanding at a 7.69% CAGR as Digital Technologie…](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVnJzdnFJVWhMWHQ2NmtjazV1OHNFRkR6Q1RQdWpnRlVNLUt3RmxZVng3bmdRdDlkN093WV9YZHhZYldCQ1R1OGt2VVhkYW1HaGtseVlrRXV5NnppN1JhcDJrQmZ6ZFY1Z00zN3I0RUhZYmdfeWtOSG5HQURaRzBqUDFIbmZuQy1Jdy1IOEhxRS1xSEtPazBHc1Q3N1RDQlhuNGZ6a3JzanYtYUtZajlYaWo0M2tPRUVNVktKanIzNndQM2Z3bVB0alFadDhwYUNDR2dIcEIyVDV6TnF0NnJ0dDVyV24tdTU0ZFJ1cTllbDBIa19aT2xVUWR1bTZxVEVqMTRZZnhNemNCUWJmcE1tZTJuSW0yYU5SVGV0R0ZiMEJXSFlBQ01XREpfdUFCWlZTaTREd19jZHl2cEl0X3E2eWgwQjhJRUN5Y25vVjhXNGpIdEticnpfZ196ZWVWRlhqMWFpZWJhUlBxNWU5UjhiZFFXazd4eG8?oc=5) (2026-12-17)
+- [Retail E-Commerce Packaging Market Forecast to 2036: USD 122.3 - openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQdEhrQjFLSTUyTXhfVlVWRVMxdEd0NzRxVEJYSGJZQ0hibWFCV21mOTEzSTRPeDRKbTNzZzM2VlltazRubTRkZjZLZGxBMXlNenQ5SWJiLW5Eb3ozbWEwMzRDdDhFOTZRdjJKSHJzNmhYT3VfNWJOMTYxVXkwRGZQZWY2S3VZOTVldW9XVXBXdGx6bGl0UkU5ZUdDVFVnQQ?oc=5) (2026-12-18)
+- [2D Barcode Reader Market to Reach USD 24.49 Billion by 2036 at 9.2% - openPR.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2dqSjhuTzF3QTN4MjJDTzdUa0VBZGhTLVp3Qnd1cVdTcDV1alRTTFJmMmNmWG5YTXNlSUVaR2JObzhkdGFlSFBxRW53QUE2LXByREFlTnlmOXByNG14ZUZPZXc5V05NN1BjVGVaYWVaZnZOczR3cUFNNGxscEJvNTEtc2hCX2d2TlZTTk9oWkpfQXpsY0NPVnczclYxckZVZVlkcA?oc=5) (2026-12-18)
+- [Sleeves Market to Reach US$ 30.2 Billion by 2033 at 6.2% CAGR - openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxORTVxd1Y2b1VwZ0pJLXVudjBweUl0QmhFZnVWRlJIZm5aYnBqdk5ST19kQ0hUZU9aTEpOd2xnM0w0STIyczA1NnJNdmVJckZCMWlVaEdkRkphalY1eE15cHpDYVhqZU9fUU0yR3VwTXBfTmZmUWJNTlVyYkpJdHE2VHN3S0xwYUtpVV9oalJVMlJkOC1nQUFUQzNjdw?oc=5) (2026-12-18)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 37 | ok |
-| rss | 56 | ok |
-| hackernews | 291 | ok |
-| google_news | 107 | ok |
-| devto | 448 | ok |
+| producthunt | 42 | ok |
+| hackernews | 288 | ok |
+| rss | 58 | ok |
+| google_news | 120 | ok |
+| devto | 458 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -179,8 +179,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 14,
-  "not_modified": 32,
+  "ok": 15,
+  "not_modified": 31,
   "retries": 0,
   "errors": {}
  },
@@ -192,11 +192,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 2,
-  "ok": 1,
-  "not_modified": 1,
-  "retries": 0,
-  "errors": {}
+  "requests": 6,
+  "ok": 0,
+  "not_modified": 2,
+  "retries": 4,
+  "errors": {
+   "502": 4
+  }
  },
  "medium.com": {
   "requests": 5,
@@ -206,13 +208,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "news.google.com": {
-  "requests": 17,
+  "requests": 16,
   "ok": 16,
   "not_modified": 0,
-  "retries": 1,
-  "errors": {
-   "429": 1
-  }
+  "retries": 0,
+  "errors": {}
  },
  "www.producthunt.com": {
   "requests": 1,
