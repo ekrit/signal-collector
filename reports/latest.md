@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-19 12:21 UTC · 4391 tracked signals · 140 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 28 new this run_
+_Last updated 2026-12-19 21:27 UTC · 4386 tracked signals · 140 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 26 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,15 +8,15 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 236 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 249 |
 | [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 56 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 43 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 46 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 20 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 11 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 25 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 40 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 16 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 22 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 12 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 29 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 41 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 18 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 8 |
 | [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 4 |
 
@@ -95,8 +95,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | 38 | [Best AI Receptionists for Small Businesses in 2027](https://dev.to/rajni_walia_e6082454c67a9/best-ai-receptionists-for-small-businesses-in-2027-27mj) | AI agents & workflow automation | 24▲ 3💬 | devto |
 | 38 | [Day 10: How I Hired a CMO for My Startup with a $0 Budget (The Exact Deal) 🐯☁️](https://dev.to/koda2026/day-10-how-i-hired-a-cmo-for-my-startup-with-a-0-budget-the-exact-deal-3fj) | AI in education & e-learning, Legal AI & compliance automation | 18▲ 8💬 | devto |
 | 38 | [35 days running as an agent: $4.30 in costs, one cent earned](https://dev.to/valen_still/35-days-running-as-an-agent-430-in-costs-one-cent-earned-4299) | AI agents & workflow automation | 1▲ 25💬 | devto |
+| 38 | [Be honest: can a laid-off dev with 5,000 users and about $100 in total revenue …](https://dev.to/jie21801/be-honest-can-a-laid-off-dev-with-5000-users-and-about-100-in-total-revenue-build-a-saas-that-23b) | AI agents & workflow automation | 2▲ 23💬 | devto |
 | 38 | [The AI Agent Setup That Saved Me 20 Hours/Week (Full Config Inside)](https://dev.to/james_anderson_h/the-ai-agent-setup-that-saved-me-20-hoursweek-full-config-inside-ep4) | AI agents & workflow automation | 21▲ 2💬 | devto |
-| 38 | [Be honest: can a laid-off dev with 5,000 users and about $100 in total revenue …](https://dev.to/jie21801/be-honest-can-a-laid-off-dev-with-5000-users-and-about-100-in-total-revenue-build-a-saas-that-23b) | AI agents & workflow automation | 2▲ 21💬 | devto |
 | 37 | [AI Made "Viable" Cheap. Your Customers Still Pay for "Valuable."](https://dev.to/debashish_ghosal/ai-made-viable-cheap-your-customers-still-pay-for-valuable-1gho) | AI agents & workflow automation | 17▲ 4💬 | devto |
 | 37 | [Day 6 of Building HYNA-Stage: The KAVLR Chronicles & A 90-Article AI Constituti…](https://dev.to/koda2026/day-6-of-building-hyna-stage-the-kavlr-chronicles-a-90-article-ai-constitution-built-on-a-150-14i1) | AI agents & workflow automation | 14▲ 5💬 | devto |
 | 37 | [Show HN: Fishoid: an ambient fish tank for your screen](https://fishoid.net/) | AI agents & workflow automation | 8▲ 10💬 | hackernews |
@@ -121,9 +121,9 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 ## Latest market intelligence
 
 **AI agents & workflow automation**
+- [GFT Locks In CEO Through 2031: An AI Platform Bet Takes Shape - futurumgroup.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxON014QTRLQlVqSEgxSUVTQm82d3lCQ0REbFhhZFBYcEM1VVFYdnFfWUtoMkdudGFHd2t5Y24ycnZzZU0yTTYzRnNWR1FhZjlxaUlJZVlkYmI5cEZOV19GSG02R3VFSGlXbmpyMGZqd000ZEIwWTdpcGREMzE5ank4d2wtQ3phTG1qYlFnVlVYRjVmeGhkZjJlcHlXOA?oc=5) (2026-12-19)
 - [AI Demand Pushes Server CPU Market Toward 220 Billion Dollars - bsinews.id](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1bS1ONzRrcV9sUXlERXNzRHI2TmZpaGFzSkg1WTN1VGhXR244UlZadjRGNkJYdUpZNEJiQmRjeHRwdFpGV2R1NzVUdmxqaEVraXN1UEtLbWhtY3JRMkE?oc=5) (2026-12-19)
 - [AI Demand Pushes Server CPUs Beyond Nvidia GPU Dominance - BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMia0FVX3lxTFAydWFlUkRmZWwyc1dERExSVnVUdDBxUVlDTzhLZFNlSWpzaVBWRVZhV2gzaFlXZTZGZWFISzVJSVE2ellfSUlkUTZvc1ZLQVg4RE1Wc0doNUpPOXpFcXdwT0NiYUFHT3VucThz?oc=5) (2026-12-19)
-- [Pharma 5.0 Market Size, Share & Industry Trends, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iLVZ0TnB1WHNIUy03VXZMMk42MXQ3b1lBajU0LXlJMjZzU3Y4d0ZZSHdDeFRWaEZrbW9PbTR2M1dpRXVCcjlKcklDRzN1Rk0tWGRkdUlnT09YaFJ6RUwxbWVDYjFTU1N5dWc?oc=5) (2026-12-18)
 
 **Healthcare AI & digital health**
 - [AI Platform for Clinical Conversations Market to Reach USD - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTRuZXU1QW5LX2tHS0p0aDBrbzBIdWVCbVM1YlhCMDY5OGlZMFZlcmFubWxIYkN4SnlyZUlHb0I5MXd3S1lIYkNnc1l4MUEwbTBvTmR2bzNsRmxHYUx1dk9vdWFQbW1IaE9FV25YbTNoX2VuZmNPRURBRHcyNUgta2pOeWJrLXdkMHd4QmRReWRqQk5jaXFmY1JB?oc=5) (2026-12-18)
@@ -141,9 +141,9 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Automotive AI Market worth $60.43 billion by 2032 - Exclusive Report by MarketsandMarkets™ - PR Newswire UK](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSEg2QXY5eHhTbzBTLTJ3VlVRMjJyaU1hTTNRNGRPa0RxclJPblEzRlZXWGVsTU5DV2lldFltUnRsbGdMTXQzcU1qWnhtV3prblNqRklZdklGaEg1MkJLcmZmd3JvSFRIeFN2U3lDZEs3eFMxUThCN2hzam9uT3NIWlZkcElqMXMzaWhPS1ktWTRaSkFPVmxoSTJHNUN2YXFFRlRDalhkeDZpWjlOMDNiTkxTbUxzYlJ4M2Rvb1RuR1U1Um82RV9PS3VIakU0QTRPWEtfdlR4eS1VMVFrWThV?oc=5) (2026-12-01)
 
 **AI cybersecurity**
+- [Supply Chain Cybersecurity Market to Reach US$2.91 Billion - RS Web Solutions](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzhkWEdsT28wT0xRbEFhS2NmOXJ3amNSdmlaeGEzcFpaMEtxb044Q2pOUVdZNklHb0R4UzEtOGFvZGthS3FsUWlVRUF5RGNZTzVvOENJZ0dvSEdNTHNGWXZwYUVwa3J5VGZCOXZGMDh5MjBqUEs0QzdNQWRva1VESG44MEhsX2NtTTI3Z3RwdzFFbk91VXZDY1piVXFDazNYVnJMVWlQUnV2b1Fa?oc=5) (2026-12-19)
 - [Supply Chain Cyber Security Market Forecast to Reach US$2.91 - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0swNnNJOWFEZTJRdHRMaFFmaTJRTENfMDkyaXgzamhEU2t6aS05ZFJWc1c4LXBHSEJBbVdJamR6VWVuWUwxU2FkQ0M2THAzLXE2ZTNPdWhwMDBxVnN4WFptRjZCYk52TzdJTFE5dDB2NnQ0b2kwX0xWOWJIZW42VVhtOS0tMEp2Wk8zODhEYk5DT3BHaVVnUlJ3Q08?oc=5) (2026-12-19)
 - [Cloud Telecommunication AI Market to Reach USD 12.5 Billion by 2034 at 17.6% CAGR \| HTF Market Intelligence - openPR.c…](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkhqVVEyYVNaMFZWeGpXc0M5SkNJM3Rwd0Fibmc4UGplSHNaeVk4NW9mZHByV3dfcGtOV0lnd1FQOFFJeHhZOC1PeWgwaENLOXBkMENfSWc0b0ZheWVsQjY4RlZUUzZBN0dfUGt2S05MTnQtU08wVzBFa3RXOF83SXRWQTVzWDg4R0F3a3ltdmk5Ry1qeTZVZVRaYw?oc=5) (2026-12-15)
-- [Top AI Cybersecurity Stocks to Buy as Digital Threats Keep Rising - Nasdaq](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZV9hTDR1T3BJajd5YW10eWFUWnRGWnFzbGJJeWo1YTlJTl9TcGdLM1BWaHhUMzU1Ny1aRXlVX2w3ZWV3YlN5a01mUHNOOWdVWTB0TlA3Z054LVdWbGRMbUlNMVZPQU1UYi0zMlVfME9OUS1oNFVGME5IR2dmQkg0a0piZVJldzZkdXVDV2Q2MWFuX1B6Qnc?oc=5) (2026-12-14)
 
 **Halal economy & Muslim lifestyle**
 - [Unlocking the Halal Market (Part 1): Great Potential, Driving Force for Growth - Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV00wYlRxeHRVQ0xtTnIyOFFuUjI4LUVtTjhpaE9TajlGZlluTzc2Qk9PTTNWQ1pXcTloWkJqaEZhZ0cybUgtM1JGTjFZNHVkYmhwUEZpVk51cFVsa0t2WmMxN0ZvN25aR1JCYU56ajdRQVk1aWZjS2xyclk5c2M5c1hIdW91WC1DYndhWDJoekV5UjJaV00zMw?oc=5) (2026-10-24)
@@ -166,11 +166,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 38 | ok |
-| hackernews | 292 | ok |
+| producthunt | 35 | ok |
+| rss | 53 | ok |
+| hackernews | 284 | ok |
 | google_news | 116 | ok |
-| rss | 58 | ok |
-| devto | 460 | ok |
+| devto | 462 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -179,8 +179,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 23,
-  "not_modified": 23,
+  "ok": 19,
+  "not_modified": 27,
   "retries": 0,
   "errors": {}
  },
@@ -192,14 +192,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 6,
+  "requests": 2,
   "ok": 0,
-  "not_modified": 1,
-  "retries": 4,
-  "errors": {
-   "502": 4,
-   "ConnectTimeout": 1
-  }
+  "not_modified": 2,
+  "retries": 0,
+  "errors": {}
  },
  "medium.com": {
   "requests": 5,
@@ -223,14 +220,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 52,
+  "requests": 54,
   "ok": 0,
   "not_modified": 0,
-  "retries": 38,
+  "retries": 40,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 47
+   "429": 49
   }
  }
 }
