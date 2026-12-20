@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-20 12:29 UTC · 4354 tracked signals · 140 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 24 new this run_
+_Last updated 2026-12-20 21:42 UTC · 4362 tracked signals · 141 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 31 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 252 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 56 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 48 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 269 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 58 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 50 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 5 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 25 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 26 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 12 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 32 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 40 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 17 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 34 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 14 | $4.7k | 43 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 18 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 5 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 4 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 6 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -153,24 +153,24 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Feed Flavor and Sweetener Ingredients Market to Reach US$9.27 - openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFpCYXctbjVnRVU1YnNtemJwRl9NZF9jSWJMMHN1YkgzN1FsNlA4Z2g4MGpaci1vOHBhajZ6SU50OW1FM1c1YkI1Q1MyT19Xbm5CMEZ6eGxvdUxXdmgxbE5DZWFaNVlzV3Q2Zy1abHlmX3FZMlFjMTZtN3pyQVJ2OEhFZmpDbnhiNFN2LTNOSkVldllpS1hPZ1RtMzU0QQ?oc=5) (2026-11-03)
 
 **AI in agriculture & food supply**
+- [Agriculture Drones Market Report 2026-2031 [250 Pages & 200 Tables] - MarketsandMarkets](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWw3Y2pjV0RGam9ZMm9IdENCUnNwT19zSEZub0RLYUEwclBXUllWcXRCUm5fQzNfYm52VWlQWXhPcDc0NXhlMktWdlVNNURDSTI2MHFhM1ZxQnlRTGRZT055enlHaTdzRFo5QXlZZXVCd2VWcE5tRXJIaVZVLW9ZaGJxQmp0UGhkQ01YNC1ybnJvZw?oc=5) (2026-12-18)
 - [Smart Agriculture Market to Reach USD 23.38 Billion by 2029, Growing at 10.2% CAGR, Says MarketsandMarkets™ - Yahoo Fin…](https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3c3WUxZR00wcXY4MVZKZ3YyQ3JsdWl6XzRHbVNEbk1ZX0JsMEc2Ulp1VHUzUzQ0N051QXlzVVVjWXp5UF9wbUh6Yk9oRGh6OXhobW95bnZ2X3ZUTXVyd0duaVBWVkNaVW1Ec3Q3RFNTeGZCQ1ptaktlVnJodmlBZlk1QjItemNYQXJNQWV5NHRVNkEyUFd6c0FpTQ?oc=5) (2026-12-14)
 - [Bayer Aktiengesellschaft (BAYN.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zYWVxWGtkUHpaOUNvbjN0b3U1MU5WV1h5STZ1enVmS2NGWjJLNFNUUDdfSkYwS1hOV3R3bHZKVkpnT0dGRngteERpWmduR3BvT0M5YVJn?oc=5) (2026-12-10)
-- [Bayer Aktiengesellschaft (BAYN.DE) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vZGg5eTF0bHo3VG1qWkZSSkZ4YzdEU01DcTIzMWdsdHdfUElqbGxEV3g0SlFYMlM2Tm11MVpOMlFvY0NxcFoxWTFEZTlGOUJhZFFPcXBn?oc=5) (2026-12-09)
 
 **E-commerce & creator tooling**
-- [World Compact Portable Projector - Market Analysis, Forecast, Size, Trends and Insights - IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3VlN2ZCb1I0RVlpbG1ZcWF2ZExKcE5Pc2xhd1lkZGJsX2J4cFdFTXBSeG9KVjlITWpmTXBFZlJMMWd0cFhIN2xuR2dibjB5SlJQTkIxMWMwUWplQ2prbEVFTUE5TWJyMUhUa3U2ODJYNjAzYlNVbmIwR2RNd2trdEF3TklNT2huZnE1QkVPdEpaZGhOd0Nqd2k2Z1lYNW5PaDFxMHd1b29wemtDMGFuR1lTZmxVeUdBZV9uU0JSTExPZw?oc=5) (2026-12-20)
-- [Hair Growth Serum Kit Market Demand Advances Toward 2035 as E-Commerce and Scalp-Care Needs Expand - IndexBox](https://news.google.com/rss/articles/CBMixwFBVV95cUxPLTZySlNtN1pISDJvaTZYOVBuZXFGSi1GcGQ3LVFJZHNYaHR1dmg0ZkFRb1lnNXVuNWJvd3VxaF9jSG9qS2t4NlltczBJRE9OUUpqNXcxWWpCQXRRREZNelRaU0MxSXhiaGhKUTg4Q3hpSW1vRGhaRUhCMTRBRnZnemNYd2plci1lU0JzRlY0OFk4TzFJYjRZQkItbENoRU1PVjk1N0tPcnI2MWpYWnVtdFJ4VjVLdjUxdWh6U2FoQzVVMmdHSVNV?oc=5) (2026-12-20)
-- [Dental Treats Market Demand Advances Toward 2035 as PET Humanization Makes Oral Care a Daily Routine - IndexBox](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXhpMEJlMndUOEJWLTNqcndRVWFRYVhKNThoS0dkc3hBWHRjY1ZWUldUb0twY0lrU2Q3NnBBZy1yUlZUX0RZNGhuYjlhdXNzemVNWm9FdU42bzR0SFVqU3FWa0daRmhUZDhNejBRZUJaNmpVNVBScng0QkFBSzdTME4yMHdXbmJPci1rbzVjZmZMaGtrUHh0YjR3RHI5WkgzME02dGo4TlhPdWZIdDRpeUlaY0dxSmlETHA4Q2Y5czZDSENMT21kd2x3?oc=5) (2026-12-19)
+- [Contour Palette Set Market Outlook to 2035: Digital Discovery Supports Wider Shopper Adoption - News and Statistics - I…](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUp2VUhJNHY3Z0pLME9NQ0RJdk9EaWpwWGg1cWhNV0pSWHhjZjFaTWVQVkllNkFmalBLQi1Gc1otR1M4Q3B5SXlpVTEweWFZbHRFZWgxQTB3SkJlZkdfTThHZXF4S19ndVZwUTkyZU9wNEdRTXRraWgwN1pBYlkzX1RiMWR0eS1tbE5SREZmQlI0VEJsTnJsektSci1BQjhhLVRzVXY1TXlXR2FIbTZjVERzdkMzWTFpRUtvd3F3S0tIYzg?oc=5) (2026-12-20)
+- [Modern Keyboard Tray Market Demand to Advance by 2035 as Hybrid Work Sustains Home Office Spending - IndexBox](https://news.google.com/rss/articles/CBMixwFBVV95cUxOVGxueFE5QjVmZFN5YjVTMDVwQVJxMjVsMFBQeWsteXMtSUlPQkQ5RlI3LVYzR2VZWlV5SnQtTWlWME1SWE5CTGRGNXZ3N2VLVXhlNTJuckJ5SUJfRERmak9qdzJmVUlmeG1ZVWNSX0pkOGJHS19OVTlNZXY0Z1A4dmFfR0s0RTZOVkNJMjhzWW5BN2ZFN0pFSmt2UG9TTnZLa1hfYzJpNy1XaTBsWF9ldGtGdDRBZERjaWJKVmcwWk5FcWpFaFpn?oc=5) (2026-12-20)
+- [Handheld Vacuum Refill Market Demand Supported by E-Commerce Replacement Purchases to Rise Through 2035 - IndexBox](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEpqcjlZd0hzdG5ZcGEweDlycENiaDhBbV9mZEU2Q3pLVGFPV19MWDBxZTIyRDVNaV92WnBuMy1YY0xueXlTWmJEYlJmZ01oRFdEejI4SnRBZXlVZy13bmpOemZIakt0NXp0WlhKelhzYmFyenBLWW1iYUFTVmE4b1ZaN3MtZW92NkU3Y0h3RnJMd2taUUtoZ2paYndVS3htQVlZR0d1SngzN3laSloyb1JoRFBuUmxCUWN6WmlIQm5JU2EyYkJzT3FQekNNUQ?oc=5) (2026-12-20)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 33 | ok |
-| rss | 55 | ok |
-| hackernews | 289 | ok |
-| google_news | 120 | ok |
-| devto | 449 | ok |
+| producthunt | 34 | ok |
+| rss | 54 | ok |
+| hackernews | 275 | ok |
+| google_news | 126 | ok |
+| devto | 456 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -179,8 +179,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 17,
-  "not_modified": 29,
+  "ok": 21,
+  "not_modified": 25,
   "retries": 0,
   "errors": {}
  },
@@ -192,11 +192,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 2,
+  "requests": 6,
   "ok": 1,
-  "not_modified": 1,
-  "retries": 0,
-  "errors": {}
+  "not_modified": 0,
+  "retries": 4,
+  "errors": {
+   "502": 5
+  }
  },
  "medium.com": {
   "requests": 5,
@@ -206,11 +208,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "news.google.com": {
-  "requests": 16,
+  "requests": 17,
   "ok": 16,
   "not_modified": 0,
-  "retries": 0,
-  "errors": {}
+  "retries": 1,
+  "errors": {
+   "429": 1
+  }
  },
  "www.producthunt.com": {
   "requests": 1,
@@ -220,14 +224,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 55,
+  "requests": 53,
   "ok": 0,
   "not_modified": 0,
-  "retries": 41,
+  "retries": 39,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 50
+   "429": 48
   }
  }
 }
