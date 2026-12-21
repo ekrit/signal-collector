@@ -301,7 +301,7 @@
   "score": 54.29,
   "llm": null,
   "first_seen": "2026-12-17T22:11:52+00:00",
-  "last_seen": "2026-12-20T12:29:16+00:00",
+  "last_seen": "2026-12-21T05:50:11+00:00",
   "uid": "86f749eec2f58645"
  },
  {
@@ -2449,7 +2449,7 @@
   "score": 19.98,
   "llm": null,
   "first_seen": "2026-12-16T08:40:47+00:00",
-  "last_seen": "2026-12-20T21:42:34+00:00",
+  "last_seen": "2026-12-21T05:50:11+00:00",
   "uid": "ac353f9040a0682b"
  },
  {
@@ -2848,6 +2848,32 @@
  },
  {
   "rank": 117,
+  "source": "devto",
+  "source_id": "5320862",
+  "title": "The 10-Step Subscription Audit for Freelancers (2026–2027): Cut $227 a Month with One 2-Page Checklist",
+  "url": "https://dev.to/sinyeongpark/the-10-step-subscription-audit-for-freelancers-2026-2027-cut-227-a-month-with-one-2-page-e60",
+  "text": "Most freelancers don't have a spending problem. They have a **renewal** problem: twenty-two small subscriptions that each felt reasonable the day they were approved, and a January calendar full of annual charges nobody remembers signing up for. The fix is not another budgeting app. It is a two-page checklist you run once a quarter until the fixed costs stop being the thing that decides your month.\n\nThis is the 10-step subscription audit I turned into a free printable checklist — with the numbers from a real 22-item sample: **$1,843.55 a month, $22,122.64 a year, 30.7% of revenue**. Marking ten items to cut brings it to **$1,616.01 a month (26.9%)** and saves **$2,730.52 a year**.\n\n## The five numbers to write down first\n\nBefore touching a single subscription, put these five on one line of the page:\n\n- **Monthly recurring cost** — every subscription and fixed bill converted to a monthly equivalent: annual ÷ 12, quarterly ÷ 3, weekly × 52 ÷ 12. A $96 yearly bill is $8.00 a month, not $0 for eleven months.\n- **Annual run-rate** — monthly recurring cost × 12.\n- **Fixed cost as a share of revenue** — monthly recurring cost ÷ monthly revenue. A common rule of thumb for a one-person business is to keep fixed costs under **25–30% of revenue**; above 40% there is little room left for variable costs, tax and profit.\n- **Break-even revenue** — monthly recurring cost ÷ (1 − variable cost rate). Variable costs are the ones that move with every sale: materials, payment fees, shipping, ads.\n- **Runway** — cash on hand ÷ monthly burn, where monthly burn = fixed + variable costs − revenue. If revenue covers your costs you have a surplus, not a runway problem.\n\nThe 22-item sample that ships as the default in the free calculator: **$1,843.55/mo**, **$22,122.64/yr**, revenue **$6,000/mo** at a **35%** variable cost rate. Fixed costs are **30.7%** of revenue (watch zone). Break-even revenue is **$2,836.24/mo**; at $6,000 you are running a **$2,056.45** monthly surplus.\n\n## The 10-step audit\n\n1. **Pull 3 months of statements.** Export your card and bank statements to CSV and search for recurring charges you forgot about. The annual renewals hide here.\n2. **List every subscription and fixed bill.** One row each: name, amount, billing cycle (M / Q / A / W), next renewal date.\n3. **Convert everything to a monthly equivalent.** Annual ÷ 12, quarterly ÷ 3, weekly × 52 ÷ 12. Now a $299/year tool ($24.92/mo) sits next to a $24.99/mo tool where it belongs.\n4. **Give every line a verdict: Keep, Review or Cut.** Use the rule below and write the letter next to each row.\n5. **Check price increases and “annual only” discounts.** A 20% annual discount on a $20/mo tool saves $48 a year — only if you will still use it in twelve months.\n6. **Add up the Cut list.** Marked Cut × 12 is the yearly saving. In the sample, ten items marked Cut come to **$227.54/mo — $2,730.52/yr**.\n7. **Compare against your target share.** $1,843.55 − 30% × $6,000 = **$43.55/mo** — the sample is only one small annual tool away from its 30% ceiling. After the ten cuts, fixed costs drop to **$1,616.01/mo (26.9%)**.\n8. **Read the renewal calendar for the next 90 days.** In the sample, **$5,760.91** of annual and quarterly charges land in Jan–Mar, with February alone at **$1,986.97**. That is a cash-flow event, not a monthly expense line — cancel, move or downgrade anything landing in a tight month before the charge hits.\n9. **Cancel, downgrade or pause — then log the confirmation.** Date, method, and the amount saved per month. No confirmation, no cancellation.\n10. **Re-run the audit in 90 days.** Renewal dates shift, prices rise, and new tools sneak in. Put it on the calendar now.\n\n## The Keep / Review / Cut rule\n\n| Verdict | Test | What to do |\n| --- | --- | --- |\n| **Keep** | Used in the last 30 days, or the business cannot run without it | Keep it; note the renewal date on the calendar |\n| **Review** | Used sometimes, a free tier covers it, or the price rose in the last 12 months | Try the free tier or a downgrade; ask for a discount before renewal |\n| **Cut** | Unused for 60+ days, a duplicate of another tool, or you cannot explain the annual bill | Cancel before the renewal date; log the confirmation number and the monthly saving |\n\nThree tests that catch most of them:\n\n- **The 30-day test.** When did you last open it? If you cannot remember, it is a Review at best.\n- **The duplicate test.** Two note apps, two schedulers, two cloud drives: pick one and cancel the rest.\n- **The annual-bill test.** If you would not buy it again today at full price, do not let the auto-renewal decide for you.\n\n## The 30-day cut plan\n\n- **Week 1 — list and convert.** Steps 1–3: every recurring charge with its monthly equivalent and renewal date.\n- **Week 2 — verdicts.** Steps 4–7: mark K / R / C, total the Cut list, compare with your target share.\n- **Week 3 — act.** Steps 8–9: cancel the Cut list, downgrade the Review list, log every confirmation and saving.\n- **Week 4 — check.** Step 10: re-run the calculator with the new numbers and put the next audit on the calendar.\n\n## What to do with the savings\n\nThe cut is not the finish line — where the money goes is. For a US freelancer the biggest hidden “subscription” is the quarterly tax payment: after cutting $227.54 a month you also want a set-aside bucket that fills itself. The same calculation applies the other way round: every fixed cost you remove is a fixed cost you no longer have to earn back before tax.\n\n## Get the checklist and run your own numbers\n\n- **Free 2-page checklist (PDF)** — [2026–2027 Freelancer Subscription Audit & Burn-Rate Cut Checklist](https://ariswell.gumroad.com/l/subscription-audit-checklist): the five numbers, the 10-step audit, the Keep / Review / Cut rule, an 11-row cut-list worksheet and the worked example above. Leave the price at 0 and download — no card needed.\n- **Free browser calculator** — [Subscription & Fixed Cost Burn Rate Calculator (2027)](https://ariswell-lab.blogspot.com/p/subscription-fixed-cost-burn-rate.html): enter revenue, cash, variable rate and each bill; get the monthly recurring cost, annual run-rate, fixed cost %, runway, break-even revenue, the 90-day renewal calendar and the savings from cutting marked items. No sign-up; nothing you type leaves your browser.\n- **Free 2-page tax PDF** — [2026 US Quarterly Tax Deadlines & Safe Harbor Cheat Sheet](https://ariswell.gumroad.com/l/quarterly-tax-cheat-sheet).\n- **Keep the list all year in Excel** — [2027 Subscription & Fixed Cost Audit Tracker](https://ariswell.gumroad.com/l/fixed-cost-audit-tracker) ($12): 14 subscriptions and 8 fixed items, monthly equivalent, annual run-rate, renewal calendar, Keep / Review / Cut column and a savings log (7 sheets, 268 formulas, no macros). Pair it with the [Cash Flow & Tax Set-Aside Planner 2027](https://ariswell.gumroad.com/l/cash-flow-tax-planner) ($19) or the [3-workbook bundle](https://ariswell.gumroad.com/l/finance-bundle) ($35).\n- **US freelancer tax side** — [2026–2027 US Freelancer Quarterly Tax & Deduction Planner](https://ariswell.gumroad.com/l/quarterly-tax-planner) ($11.99): income log, expense log, 2026 tax estimate, safe harbor and the four due dates in one workbook.\n- More free calculators: [ariswell-lab.blogspot.com/p/blog-page.html](https://ariswell-lab.blogspot.com/p/blog-page.html) · Ko-fi: [ko-fi.com/ariswelllab/shop](https://ko-fi.com/ariswelllab/shop)\n\n*General information for your own planning — not accounting, tax, legal or financial advice. The fixed-cost share thresholds are rules of thumb, not a standard. Built with AI assistance; figures checked by hand. Published by Ariswell Lab (South Korea).*",
+  "author": "sinyeongpark",
+  "created_at": "2026-12-20T17:31:43Z",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 6000.0,
+  "revenue_evidence": "n the free calculator: **$1,843.55/mo**, **$22,122.64/yr**, revenue **$6,000/mo** at a **35%** variable cost rate. Fixe",
+  "revenue_confidence": 0.6,
+  "industries": [],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 16.0,
+  "llm": null,
+  "first_seen": "2026-12-21T05:50:11+00:00",
+  "last_seen": "2026-12-21T05:50:11+00:00",
+  "uid": "e59362d1354a29e8"
+ },
+ {
+  "rank": 118,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -2870,7 +2896,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -2893,7 +2919,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 119,
+  "rank": 120,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -2916,7 +2942,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -2939,7 +2965,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 121,
+  "rank": 122,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -2962,7 +2988,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -2985,7 +3011,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -3008,7 +3034,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 124,
+  "rank": 125,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -3034,7 +3060,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 125,
+  "rank": 126,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -3057,7 +3083,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 126,
+  "rank": 127,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -3080,7 +3106,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 127,
+  "rank": 128,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -3103,7 +3129,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -3126,7 +3152,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 129,
+  "rank": 130,
   "source": "devto",
   "source_id": "5258333",
   "title": "One person, part-time: Healthchecks.io at $14,043 a month",
@@ -3152,7 +3178,7 @@
   "uid": "daf9556cb87c89d4"
  },
  {
-  "rank": 130,
+  "rank": 131,
   "source": "devto",
   "source_id": "5192755",
   "title": "Sustainable Startup Sales for SaaS Ventures: Building Long Term Growth",
@@ -3178,7 +3204,7 @@
   "uid": "ba0709b288d1f71d"
  },
  {
-  "rank": 131,
+  "rank": 132,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -3201,7 +3227,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -3224,7 +3250,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 133,
+  "rank": 134,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -3247,7 +3273,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 134,
+  "rank": 135,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3272,7 +3298,30 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 135,
+  "rank": 136,
+  "source": "rss/medium_saas",
+  "source_id": "https://medium.com/p/ec81a22fc1a7",
+  "title": "How we got to $1,149 MRR, without spending on ads",
+  "url": "https://medium.com/instagram-growth-lab/how-we-got-to-1-149-mrr-without-spending-on-ads-ec81a22fc1a7?source=rss------saas-5",
+  "text": "The channels that paid, the ones that did not, and the numbers behind both.\nContinue reading on Instagram Growth lab »",
+  "author": "Piuli Biswas",
+  "created_at": "2026-12-21T05:41:01+00:00",
+  "engagement": {},
+  "kind": "idea",
+  "mrr_usd": 1149.0,
+  "revenue_evidence": "How we got to $1,149 MRR, without spending on ads The channels t",
+  "revenue_confidence": 0.75,
+  "industries": [],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 11.93,
+  "llm": null,
+  "first_seen": "2026-12-21T05:50:11+00:00",
+  "last_seen": "2026-12-21T05:50:11+00:00",
+  "uid": "4daa84ce5a872e45"
+ },
+ {
+  "rank": 137,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -3298,7 +3347,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 136,
+  "rank": 138,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/f21fa35c599c",
   "title": "He Built Readers for 12 Years. His AI Blog Tool Hit $2K MRR in a Week, Now $29K a Month",
@@ -3321,7 +3370,7 @@
   "uid": "ae9deee636dce17e"
  },
  {
-  "rank": 137,
+  "rank": 139,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -3346,7 +3395,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 138,
+  "rank": 140,
   "source": "hackernews/comment",
   "source_id": "50832822",
   "title": "Comment on: Do pricier colleges pay more? An analysis of the College Scorecard data",
@@ -3374,7 +3423,7 @@
   "uid": "1e951d72553f94b7"
  },
  {
-  "rank": 139,
+  "rank": 141,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3400,7 +3449,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 140,
+  "rank": 142,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -3428,7 +3477,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 141,
+  "rank": 143,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
