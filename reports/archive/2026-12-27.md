@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-27 05:54 UTC · 4261 tracked signals · 147 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 21 new this run_
+_Last updated 2026-12-27 13:29 UTC · 4257 tracked signals · 147 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 321 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 322 |
 | [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 44 |
 | [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 72 |
-| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 3 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 30 |
+| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 2 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 29 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 15 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 28 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 36 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 35 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 26 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 35 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 36 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 3 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 10 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 11 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -83,8 +83,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 |---|---|---|---|---|
 | 42 | [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) | AI agents & workflow automation | 69▲ 72💬 | devto |
 | 42 | [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) | AI agents & workflow automation, Healthcare AI & digital health | 82▲ 51💬 | hackernews |
-| 41 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 74▲ 21💬 | devto |
-| 41 | [We saved 161 ChatGPT answers. Our page was a source in 16 and a link in 2.](https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l) | AI agents & workflow automation | 3▲ 86💬 | devto |
+| 41 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 75▲ 22💬 | devto |
+| 41 | [We saved 161 ChatGPT answers. Our page was a source in 16 and a link in 2.](https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l) | AI agents & workflow automation | 3▲ 89💬 | devto |
 | 41 | [One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @…](https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h) | AI agents & workflow automation | 54▲ 34💬 | devto |
 | 40 | [How would you invest A$2,000/month to build halal assets and passive income in …](https://www.reddit.com/r/IslamicFinance/comments/1xah2w3/how_would_you_invest_a2000month_to_build_halal/) | Halal economy & Muslim lifestyle, AI in education & e-learning | 0▲ 0💬 | reddit/r/islamicfinance |
 | 40 | [💬 Location: Pakistan (UTC+5) Remote: Yes, freelance or contract Willing to relo…](https://news.ycombinator.com/item?id=50348996) | AI agents & workflow automation, Healthcare AI & digital health | 0▲ 0💬 | hackernews/comment |
@@ -159,19 +159,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Agriculture Drones Market Report 2026-2031 [250 Pages & 200 Tables] - MarketsandMarkets](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWw3Y2pjV0RGam9ZMm9IdENCUnNwT19zSEZub0RLYUEwclBXUllWcXRCUm5fQzNfYm52VWlQWXhPcDc0NXhlMktWdlVNNURDSTI2MHFhM1ZxQnlRTGRZT055enlHaTdzRFo5QXlZZXVCd2VWcE5tRXJIaVZVLW9ZaGJxQmp0UGhkQ01YNC1ybnJvZw?oc=5) (2026-12-18)
 
 **E-commerce & creator tooling**
-- [Cough Pills Market Growth to 2035 Supported by Premium Claims and E-Commerce Expansion - IndexBox](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0o5aHItRks1anItYV9iVWRWS3NEdkhZaHRSWWwwTktiWDdRTXVWNGlWb09WV2VqOHlDcEJIVEdhU3o3LWRPRTRmQ0ptUEVpc0J1eDVWY25MWVBnbVhGdnM5dTBtU3huUkx0ZkItNWhSTFZ1a0NnZzdxWTJVd3hsd2RUeDJFNk5adGhleXJxX0p3aDJLYkNad1JkalFVY0JqWmZNNUx0VXRWQktCX0hPNzUweVpyekk?oc=5) (2026-12-26)
-- [World Can Opener - Market Analysis, Forecast, Size, Trends and Insights - IndexBox](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGg5eXRzamVaeEl4MlF4WGtianNWV1puNWVOXzNoVXA0LXpnMGVsU2ItYXJROTdVTkdDRm8yRUF1bmlZSXZMZmRnb1ZyeWFzLWVLS2hiNlF0T2h4U0NjWnNXYnhFQk15STZORS1rUjN4amtSTEFCSFlwbHlWTi1mbW9ZWUI4U3UtN2xaTnJnVEhYZ3dCbmZBSzNSNU1YaWJiNGVfZVBqUm0zYnYzam15aEF5SVN6TTNOWk1xbDhERjJLcTVBZnZ0ZVpn?oc=5) (2026-12-26)
-- [Bathroom Shelf Set Market Expands as Renovation Projects Spur Storage Upgrades Through 2035 - IndexBox](https://news.google.com/rss/articles/CBMivgFBVV95cUxObk4wd1VadEJpN01YcWxURVV2Y0JDbFNOSFRWWTJBMkNyem14QlBRVkprZmdRSEFyNl9mNzdKSWNpZVVNN3VIc0doQjRwMkd4WWJaQjVQMUJicGVYX2NoTXV1OU13ekFLM0MtSXppVVN2VHVWNHp0LXVQcThVU1NncWJDY0NaRWUzUWNWbDR3dVo1YWJ0MzZ0TGZ0S1N6Q2FCN0M5M1BqdjViSHFkNWk3UmxVQ25PclZMWDhIWm5R?oc=5) (2026-12-26)
+- [Hypoallergenic Pillowcases Market Demand to Advance by 2035 as Wellness Shoppers Expand Beyond Allergy Care - IndexBox](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU3gyU1VPRmppMWt6R0d0M2o2VUhkVnRoY3Naa25tU01NbDUzUkpheWswZF93T2IxVGVSNWpIRnhMSFEzbUF6QVN4TXZZSVFVM2JzNWY4VHVPc2RaT2xBcWlGZHhrS3JjU0p5UzNvSmNqZzk1RjQtcEpNSEZYUnpMTTlYbGlLMGpBWWxUSWprMEM5RGtCczlKcTQ5WU16T082S1NDU1A1OGtWS3B5Q01HUXYySjdEOHRVLUpIUzZTSkJtRnRkRzVrajkyX2RsQTlwN0Jj?oc=5) (2026-12-27)
+- [Microfiber Cleaning Cloths Set Market Growth to 2035 Supported by E-Commerce and Performance-Led Cleaning Needs - News …](https://news.google.com/rss/articles/CBMi5gFBVV95cUxONElmREtKTHhiU0pUb1k2a1JBMDFaeFJ0MHJkdHl6NkxVY3VrQVM3d1k1YWpyYm1PYjF5UEkxdUV2LUtkMFpxeE90SjhiWVpvU3hLMm5aUWltTW5oYUxzc0ZvMkVoalJVaFVGMHRuNEhVdlhudGdveEFFUUJSZTlOV2I0NjhhS0RZbnBYeUJiS25tQVo0a0h6ZFdHVnJtdldEeXFxeTZPdF9vOEgyb25xYXRUbmZTMXF2c2g1RjB4V3pVbVJCZHF2elQ2Xy1fQTRWZ1lGdjBLMm5kUEVLVmVId1c2Zko5UQ?oc=5) (2026-12-27)
+- [Umbrella Stroller Accessories Market Growth to 2035 as Premium, Integrated Solutions Gain Demand - IndexBox](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVJmX2JqOWpPWkhxMEdjQ3VMaWtXMFdVNFFUMG5mNWc4a29HMFMwS24tWnFNSDVvbVJLb2dYY25Nejk4aW1Ga091RzBQMkgwVUJYNWVvU055djg0WkpqMDg3WHdyelJNc3d3dVlrT3g1OTZwU3EtTWhXVDhWcG5WeVVXaS1XeWF4UlZvQXJzclluX3pUbDNLbnU0MTF1S0JTWE1JQnV0SXIybmp2NnRzcWtnV1Y3clA5OWh4amFVeXNvWWs?oc=5) (2026-12-27)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 38 | ok |
-| rss | 62 | ok |
-| hackernews | 282 | ok |
+| producthunt | 40 | ok |
+| hackernews | 277 | ok |
+| rss | 64 | ok |
 | google_news | 69 | ok |
-| devto | 471 | ok |
+| devto | 462 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -180,8 +180,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 21,
-  "not_modified": 25,
+  "ok": 15,
+  "not_modified": 31,
   "retries": 0,
   "errors": {}
  },
@@ -193,11 +193,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 2,
-  "ok": 0,
-  "not_modified": 2,
-  "retries": 0,
-  "errors": {}
+  "requests": 6,
+  "ok": 1,
+  "not_modified": 1,
+  "retries": 4,
+  "errors": {
+   "502": 4
+  }
  },
  "medium.com": {
   "requests": 5,
@@ -221,14 +223,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 53,
+  "requests": 54,
   "ok": 0,
   "not_modified": 0,
-  "retries": 39,
+  "retries": 40,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 48
+   "429": 49
   }
  }
 }
