@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-27 13:29 UTC · 4257 tracked signals · 147 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
+_Last updated 2026-12-27 22:24 UTC · 4279 tracked signals · 149 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 322 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 44 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 311 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 47 |
 | [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 72 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 2 |
 | [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 29 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 15 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 26 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 35 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 36 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 16 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 25 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 34 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 37 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 3 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 11 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 9 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -66,16 +66,16 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | 38 | 38 | [The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh …](https://dev.to/blobxiaoyao/the-42000-api-disaster-that-built-a-130k-mrr-empire-the-story-of-tony-dinh-and-typingmind-23ej) | $130.0k | — | ✅ | devto | 2026-11-12 |
 | 39 | 37 | [I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Inste…](https://medium.com/@dev_16949/i-hit-27-400-mrr-by-ignoring-standard-startup-advice-here-is-what-i-did-instead-09cd81d71336?source=rss------saas-5) | $27.4k | — | ✅ | rss/medium_saas | 2026-10-11 |
 | 40 | 36 | [B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong](https://medium.com/@yaroslavlehenchuk/b2b-marketing-budgets-at-1m-30m-arr-what-the-benchmarks-get-wrong-a3b4cbeb5994?source=rss------saas-5) | $2.5M | — | ✅ | rss/medium_saas | 2026-11-20 |
-| 41 | 36 | [I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s …](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xavtx9/i_turned_my_biggest_frustration_with_squarespace/) | $33.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-25 |
-| 42 | 36 | [Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent…](https://dev.to/600me/firstbase-vs-stripe-atlas-vs-doola-2026-true-3-year-us-llc-registered-agent-irs-form-5472-3fcd) | $11.1k | Legal AI & compliance automation | ⚠️ | devto | 2026-10-19 |
-| 43 | 35 | [I’m pouring my heart and soul into this project… subscriptions are trickling in…](https://www.reddit.com/r/microsaas/comments/1x1fqnj/im_pouring_my_heart_and_soul_into_this_project/) | $90.0k | — | ✅ | reddit/r/microsaas | 2026-10-14 |
-| 44 | 35 | [Four months from launch to exit. This is the new world of business.](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1x3dndd/four_months_from_launch_to_exit_this_is_the_new/) | $83.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-16 |
-| 45 | 35 | [The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went t…](https://zerocodingstartup.medium.com/the-flight-sim-that-hit-1-million-arr-in-17-days-then-the-revenue-line-went-to-zero-b7db8aae4627?source=rss------indie_hackers-5) | $83.3k | — | ✅ | rss/medium_indie_hackers | 2026-11-16 |
-| 46 | 35 | [The $1 Million ARR Business Growth Playbook by Dominik Rapacki](https://medium.com/@natiakurdadze./the-1-million-arr-business-growth-playbook-by-dominik-rapacki-e19adae1324b?source=rss------saas-5) | $83.3k | — | ✅ | rss/medium_saas | 2026-12-24 |
-| 47 | 35 | [paid $99 for an SEO tool making $20k MRR (I got scammed..)](https://www.reddit.com/r/SaaS/comments/1x4310s/paid_99_for_an_seo_tool_making_20k_mrr_i_got/) | $20.0k | — | ✅ | reddit/r/SaaS | 2026-10-13 |
-| 48 | 34 | [Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building …](https://www.reddit.com/r/SaaS/comments/1xgw4ib/senja_took_6_months_to_reach_1k_mrr_and_28_months/) | $50.0k | — | ✅ | reddit/r/SaaS | 2026-10-27 |
-| 49 | 34 | [8 Months at $0, Then $50K MRR: How Jon Yongfook’s Image API Bannerbear Found It…](https://soloaiplaybook.medium.com/8-months-at-0-then-50k-mrr-how-jon-yongfooks-image-api-bannerbear-found-its-pattern-8875c5794444?source=rss------indie_hackers-5) | $50.0k | — | ✅ | rss/medium_indie_hackers | 2026-12-12 |
-| 50 | 34 | [She Failed 11 Times and Fired 10 People. Then a Free, Open-Source Tool Hit $45K…](https://soloaiplaybook.medium.com/she-failed-11-times-and-fired-10-people-then-a-free-open-source-tool-hit-45k-mrr-9f6f5af033df?source=rss------indie_hackers-5) | $45.0k | — | ✅ | rss/medium_indie_hackers | 2026-12-17 |
+| 41 | 36 | [I Started This Business In College. It's About To Hit $5M ARR｜Starter Story - f…](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMkwwX0JsSXZNVkFOcWJaS0JEaTNyYkluYWZOczR0NGlieHFtUkFwa2ZzZWh1ZE1sTWVTQkVuREZPWWNST1N6bnpORXBNU3pwZzBPS2FQZWpTakxIVVVn?oc=5) | $416.7k | — | ✅ | google_news/idea_1 | 2026-12-27 |
+| 42 | 36 | [I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s …](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xavtx9/i_turned_my_biggest_frustration_with_squarespace/) | $33.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-25 |
+| 43 | 36 | [Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent…](https://dev.to/600me/firstbase-vs-stripe-atlas-vs-doola-2026-true-3-year-us-llc-registered-agent-irs-form-5472-3fcd) | $11.1k | Legal AI & compliance automation | ⚠️ | devto | 2026-10-19 |
+| 44 | 35 | [I’m pouring my heart and soul into this project… subscriptions are trickling in…](https://www.reddit.com/r/microsaas/comments/1x1fqnj/im_pouring_my_heart_and_soul_into_this_project/) | $90.0k | — | ✅ | reddit/r/microsaas | 2026-10-14 |
+| 45 | 35 | [Four months from launch to exit. This is the new world of business.](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1x3dndd/four_months_from_launch_to_exit_this_is_the_new/) | $83.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-16 |
+| 46 | 35 | [The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went t…](https://zerocodingstartup.medium.com/the-flight-sim-that-hit-1-million-arr-in-17-days-then-the-revenue-line-went-to-zero-b7db8aae4627?source=rss------indie_hackers-5) | $83.3k | — | ✅ | rss/medium_indie_hackers | 2026-11-16 |
+| 47 | 35 | [The $1 Million ARR Business Growth Playbook by Dominik Rapacki](https://medium.com/@natiakurdadze./the-1-million-arr-business-growth-playbook-by-dominik-rapacki-e19adae1324b?source=rss------saas-5) | $83.3k | — | ✅ | rss/medium_saas | 2026-12-24 |
+| 48 | 35 | [paid $99 for an SEO tool making $20k MRR (I got scammed..)](https://www.reddit.com/r/SaaS/comments/1x4310s/paid_99_for_an_seo_tool_making_20k_mrr_i_got/) | $20.0k | — | ✅ | reddit/r/SaaS | 2026-10-13 |
+| 49 | 34 | [Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building …](https://www.reddit.com/r/SaaS/comments/1xgw4ib/senja_took_6_months_to_reach_1k_mrr_and_28_months/) | $50.0k | — | ✅ | reddit/r/SaaS | 2026-10-27 |
+| 50 | 34 | [8 Months at $0, Then $50K MRR: How Jon Yongfook’s Image API Bannerbear Found It…](https://soloaiplaybook.medium.com/8-months-at-0-then-50k-mrr-how-jon-yongfooks-image-api-bannerbear-found-its-pattern-8875c5794444?source=rss------indie_hackers-5) | $50.0k | — | ✅ | rss/medium_indie_hackers | 2026-12-12 |
 
 ## Emerging in hypergrowth industries (no revenue proof yet)
 
@@ -83,8 +83,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 |---|---|---|---|---|
 | 42 | [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) | AI agents & workflow automation | 69▲ 72💬 | devto |
 | 42 | [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) | AI agents & workflow automation, Healthcare AI & digital health | 82▲ 51💬 | hackernews |
-| 41 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 75▲ 22💬 | devto |
-| 41 | [We saved 161 ChatGPT answers. Our page was a source in 16 and a link in 2.](https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l) | AI agents & workflow automation | 3▲ 89💬 | devto |
+| 41 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 77▲ 33💬 | devto |
+| 41 | [We saved 161 ChatGPT answers. Our page was a source in 16 and a link in 2.](https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l) | AI agents & workflow automation | 4▲ 94💬 | devto |
 | 41 | [One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @…](https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h) | AI agents & workflow automation | 54▲ 34💬 | devto |
 | 40 | [How would you invest A$2,000/month to build halal assets and passive income in …](https://www.reddit.com/r/IslamicFinance/comments/1xah2w3/how_would_you_invest_a2000month_to_build_halal/) | Halal economy & Muslim lifestyle, AI in education & e-learning | 0▲ 0💬 | reddit/r/islamicfinance |
 | 40 | [💬 Location: Pakistan (UTC+5) Remote: Yes, freelance or contract Willing to relo…](https://news.ycombinator.com/item?id=50348996) | AI agents & workflow automation, Healthcare AI & digital health | 0▲ 0💬 | hackernews/comment |
@@ -105,7 +105,7 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | 37 | [Show HN: Fishoid: an ambient fish tank for your screen](https://fishoid.net/) | AI agents & workflow automation | 8▲ 10💬 | hackernews |
 | 37 | [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868) | AI in education & e-learning | 9▲ 9💬 | hackernews |
 | 37 | [I Replaced My Product Hunt Launch Video Budget With an AI Agent](https://dev.to/hoe_shilee_b3aa96e0da49e/i-replaced-my-product-hunt-launch-video-budget-with-an-ai-agent-l2k) | AI agents & workflow automation | 15▲ 2💬 | devto |
-| 37 | [3 months building an open-source AI agent security tool: 1,200+ downloads and w…](https://dev.to/tinniaru3005/3-months-building-an-open-source-ai-agent-security-tool-1200-downloads-and-what-i-learned-4odg) | AI agents & workflow automation | 4▲ 12💬 | devto |
+| 37 | [I let an LLM write 147 blog posts for my free tool. Google stopped crawling it.](https://dev.to/okutan/i-let-an-llm-write-147-blog-posts-for-my-free-tool-google-stopped-crawling-it-4p3i) | AI agents & workflow automation | 3▲ 14💬 | devto |
 
 ## Needs Islamic-values review
 
@@ -143,8 +143,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 **AI cybersecurity**
 - [Custom Software Development Services Market to Reach USD 300.00 - openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX25NTmNuc2s0Tzd6ZDNOUE5DWXVKQ1VMMGJGNzZXVWFvelRmS1ZyMzJrMDZldTVYV3hQN0N6Tl9ORW1jQnpLRXBzeWNkSTlKSVNsbzBVU0Y3STdsVG9keVBaM2xhdHNpcFdCZWJmb1BsTEFvRXM4NjM4bEYyY00zLWJ0YlVZUDZOZUw4VmFqcFVLNVJZWWhidDJoRnkwdmli?oc=5) (2026-12-24)
+- [Atomberg Technologies Shares Rally From ₹127 IPO Price to a 46% Gain Within Just Two Trading Sessions - Kotak Neo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYmwzR0toeHdVUEFuSmJlWlBxWUF1QWhWdHVSUkxsX0tSSzNLNzR6QllWUDZXb0Z1dUhqeTVndDNyT1VvQ1pUMnh5Z3BFWDZ1TjNObjY0ZU1BR3JWX3JzQzVJR2RrcjhaT2c0OEJRd1R6MTNocmV6QTl5cHBlT2dvNHVENDZHVHNsUlJVM1YwLV9sZ2lXV0V1RXJza3ZoZUFYTkp6aWtSNElpdmJUak4tR2lFMUE4UnVjS3c3OHowYk9DT2RTVGl5QmcycUFEMXpZUm1CQ1VPbnhxV3NUTmVj?oc=5) (2026-12-21)
 - [Supply Chain Cybersecurity Market to Reach US$2.91 Billion - RS Web Solutions](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzhkWEdsT28wT0xRbEFhS2NmOXJ3amNSdmlaeGEzcFpaMEtxb044Q2pOUVdZNklHb0R4UzEtOGFvZGthS3FsUWlVRUF5RGNZTzVvOENJZ0dvSEdNTHNGWXZwYUVwa3J5VGZCOXZGMDh5MjBqUEs0QzdNQWRva1VESG44MEhsX2NtTTI3Z3RwdzFFbk91VXZDY1piVXFDazNYVnJMVWlQUnV2b1Fa?oc=5) (2026-12-19)
-- [Supply Chain Cyber Security Market Forecast to Reach US$2.91 - openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0swNnNJOWFEZTJRdHRMaFFmaTJRTENfMDkyaXgzamhEU2t6aS05ZFJWc1c4LXBHSEJBbVdJamR6VWVuWUwxU2FkQ0M2THAzLXE2ZTNPdWhwMDBxVnN4WFptRjZCYk52TzdJTFE5dDB2NnQ0b2kwX0xWOWJIZW42VVhtOS0tMEp2Wk8zODhEYk5DT3BHaVVnUlJ3Q08?oc=5) (2026-12-19)
 
 **Halal economy & Muslim lifestyle**
 - [Unlocking the Halal Market (Part 1): Great Potential, Driving Force for Growth - Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV00wYlRxeHRVQ0xtTnIyOFFuUjI4LUVtTjhpaE9TajlGZlluTzc2Qk9PTTNWQ1pXcTloWkJqaEZhZ0cybUgtM1JGTjFZNHVkYmhwUEZpVk51cFVsa0t2WmMxN0ZvN25aR1JCYU56ajdRQVk1aWZjS2xyclk5c2M5c1hIdW91WC1DYndhWDJoekV5UjJaV00zMw?oc=5) (2026-10-24)
@@ -168,10 +168,10 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | Source | Signals | Status |
 |---|---|---|
 | producthunt | 40 | ok |
-| hackernews | 277 | ok |
-| rss | 64 | ok |
-| google_news | 69 | ok |
-| devto | 462 | ok |
+| hackernews | 178 | ok |
+| rss | 63 | ok |
+| google_news | 71 | ok |
+| devto | 467 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -180,8 +180,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 15,
-  "not_modified": 31,
+  "ok": 20,
+  "not_modified": 26,
   "retries": 0,
   "errors": {}
  },
@@ -194,11 +194,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
  },
  "hnrss.org": {
   "requests": 6,
-  "ok": 1,
+  "ok": 0,
   "not_modified": 1,
   "retries": 4,
   "errors": {
-   "502": 4
+   "502": 5
   }
  },
  "medium.com": {
@@ -223,14 +223,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 54,
+  "requests": 56,
   "ok": 0,
   "not_modified": 0,
-  "retries": 40,
+  "retries": 42,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 49
+   "429": 51
   }
  }
 }
