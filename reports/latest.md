@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-28 22:35 UTC · 4245 tracked signals · 150 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 28 new this run_
+_Last updated 2026-12-29 07:17 UTC · 4198 tracked signals · 150 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 26 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 299 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 46 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 74 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 302 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 42 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 77 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 2 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 24 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 26 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 17 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 23 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 35 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 21 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 36 |
 | [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 39 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 4 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 7 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 6 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -83,7 +83,7 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 |---|---|---|---|---|
 | 42 | [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) | AI agents & workflow automation | 69▲ 72💬 | devto |
 | 42 | [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) | AI agents & workflow automation, Healthcare AI & digital health | 82▲ 51💬 | hackernews |
-| 42 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 84▲ 37💬 | devto |
+| 42 | [A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts](https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2) | AI agents & workflow automation | 84▲ 41💬 | devto |
 | 41 | [We saved 161 ChatGPT answers. Our page was a source in 16 and a link in 2.](https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l) | AI agents & workflow automation | 4▲ 94💬 | devto |
 | 41 | [One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @…](https://dev.to/earlgreyhot1701d/one-month-after-the-hackathon-why-my-4-service-app-stopped-working-and-what-mansio-caught-in-the-3i8h) | AI agents & workflow automation | 54▲ 34💬 | devto |
 | 40 | [How would you invest A$2,000/month to build halal assets and passive income in …](https://www.reddit.com/r/IslamicFinance/comments/1xah2w3/how_would_you_invest_a2000month_to_build_halal/) | Halal economy & Muslim lifestyle, AI in education & e-learning | 0▲ 0💬 | reddit/r/islamicfinance |
@@ -159,19 +159,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Agriculture Drones Market Report 2026-2031 [250 Pages & 200 Tables] - MarketsandMarkets](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWw3Y2pjV0RGam9ZMm9IdENCUnNwT19zSEZub0RLYUEwclBXUllWcXRCUm5fQzNfYm52VWlQWXhPcDc0NXhlMktWdlVNNURDSTI2MHFhM1ZxQnlRTGRZT055enlHaTdzRFo5QXlZZXVCd2VWcE5tRXJIaVZVLW9ZaGJxQmp0UGhkQ01YNC1ybnJvZw?oc=5) (2026-12-18)
 
 **E-commerce & creator tooling**
-- [India Retail Market to Reach USD 1,340.20 Billion by 2033 at 7.16% CAGR, Says 6Wresearch - openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEZKR3g5REZTMzJ0UWZFVmZ4VlFCZ3IxY2oxbUdVZ3dzcFBkSGdvZGhnR0dDZUxlRVVhbXZ4VmhUSElzYlpSQm5XdlJRUmhPa0J4amxoVzhmYl9JY2xRN1lzb1pselFRdmxlRlZGV2p1WFNtYW0tY192REJsbThJc3ZRd0dZWmtPdGpXeWltaHliSVhwWmhqbFVlRkZMdVFnSmVR?oc=5) (2026-12-28)
-- [Digestive Market Growth to Accelerate by 2035 as Gut Health Awareness and Premium Claims Reshape Demand - IndexBox](https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2xkZVJ5MmpEaU1ac0RVRUJJT2NhQW9nVGdwUGYyZ2lVS3J2VU5RZ0FtdUlUeTY1RTV5MUlNYVlULUgyVDhBSEtQdEoyYjhINGxBbEFFbWNiTDUtWENNOXJWU0lHZ1NGNEZRZHVjWFRvR1BKV3hxRjYzTUZENFFuMDZzb2o5N2YxZXY1R0M3Sk1GODNYQXRZaDNHZXBGSUZyVklidFRIdVZwa05WLV9ldFNSdGU3MVJDcWZYb2d2Z3gzZ3FwYlB2aVJNdHk0Zw?oc=5) (2026-12-28)
-- [Sensitive Skin Baby Sleep Sack Market Demand to Advance by 2035 as Parents Prioritize Eczema-Friendly Materials - Index…](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdjTGtBclJWWG9rdzczU2lpeEV6aXRWMHBmeV8yTHdKR0tjMFR3NlYtZWk4Ul9GeEVDTW0wUWFUM3VHUlZYb3AwU0RPdkM5ekkzS3ZwcHpIcGpuUzdKeEg0ODRIVC12akVUUEJJZkllMGpRSUdCa1NhX1dEN2llUVp5bXBxYi1ONkpKbEVPb3VaVDliLWhwNTJNNmVxcGhLU2FicVp2UkNlOEhjZ3lxUlN1bEtvZ1RFN25qVzh0MURfa0xmY19DQVlMaWJNM01GVjZIQjY1NFA?oc=5) (2026-12-28)
+- [Clear Storage Bins Market Online Assortment Depth Supports Modular Storage Demand Through 2035 - IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzJyOGpYNTJJMGtmZEZIcG5WLVhBWDNiTnNpSW1mM0F1dy1TMDdIYTljWDdPQlgxc2FXS1Q1U1l6RDFHWkhzR2xJc05xU0FVUHlsRHpVSnlmWW0xeV9PUERQTlZ2anVBNWg1a2o0VUl5QUUzVWtaMllVWWdqUFhHdnNHSVN1aldMNzZNS0VsR3VfYl9fNm9QUmFUZU82Sm5BRWt3VVNrTUNQdVgyQ1NNMWFOczJOeFkwWTF0cmxyUmpNZw?oc=5) (2026-12-29)
+- [SD Card Set Market Demand Advances Toward 2035 as E-Commerce Expands Assortment and Price Discovery - IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONzVuZDVGSncweWRBQXlXNFJ6S18ybjJDdThKS1FOVjd5dUl6dTBIR3VVRUt6ckp0YTJqOVNPOWxuOGN1bzNTRlZUQTQ0R1NoSE1ObjhBRndWdThBXzNrX3k3QjJNMkpjWTR1SEdqb0ZMV3RnRVhJTDJrbGdIUkNTZlYxUndlcFZ0Y0w4aU1zVERnQU1MX3ZfUHg5dUdqMnBiLUhHN0lvWTFmUmxtSERNSGR2ZHI5TnQ0cTBza20xLWVPVmdRVzFSQg?oc=5) (2026-12-29)
+- [Slim Storage Baskets Market Forecast Points Higher Toward 2035 on Urbanization and Small-Space Living - News and Statis…](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT1h0dGRSaERIc20xay1LS1IyWEtxZlBnTzBmUlMxbXBGYklROGg1dlpVLS1hc0hxUWFHZElZQS0tUm4yNmdkT1loVFhSNGN0eVREbHd6aXFWYnkzOU0za3B2V293dk5JM0UydWJkd0pNa05xeUxoZUV5YzlDMDFlUVBXcFRxNVFvd2F4YmZ3TDdFcG5iRE0wRmtjTkZmUXg1am1yUG96ZEk5bzA2dlRQRDNhekFRQ2VVeWJnRVZTVHY4YzhyVElhTGpMOWpteUI5QVFLa3VCZlV4MDIxNU15bXpn?oc=5) (2026-12-29)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
 | producthunt | 33 | ok |
-| hackernews | 283 | ok |
-| rss | 64 | ok |
-| google_news | 63 | ok |
-| devto | 467 | ok |
+| rss | 62 | ok |
+| hackernews | 171 | ok |
+| google_news | 58 | ok |
+| devto | 456 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -180,8 +180,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 32,
-  "not_modified": 14,
+  "ok": 18,
+  "not_modified": 28,
   "retries": 0,
   "errors": {}
  },
@@ -193,13 +193,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 6,
-  "ok": 0,
-  "not_modified": 2,
-  "retries": 4,
-  "errors": {
-   "502": 4
-  }
+  "requests": 2,
+  "ok": 1,
+  "not_modified": 1,
+  "retries": 0,
+  "errors": {}
  },
  "medium.com": {
   "requests": 5,
@@ -209,11 +207,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "news.google.com": {
-  "requests": 16,
+  "requests": 17,
   "ok": 16,
   "not_modified": 0,
-  "retries": 0,
-  "errors": {}
+  "retries": 1,
+  "errors": {
+   "429": 1
+  }
  },
  "www.producthunt.com": {
   "requests": 1,
