@@ -614,7 +614,7 @@
   "score": 45.0,
   "llm": null,
   "first_seen": "2026-12-28T06:49:24+00:00",
-  "last_seen": "2026-12-31T06:36:05+00:00",
+  "last_seen": "2026-12-31T19:57:09+00:00",
   "uid": "c9f231fc7d57663c"
  },
  {
@@ -841,7 +841,7 @@
   "score": 40.38,
   "llm": null,
   "first_seen": "2026-12-26T21:58:30+00:00",
-  "last_seen": "2026-12-31T06:36:05+00:00",
+  "last_seen": "2026-12-31T19:57:09+00:00",
   "uid": "f961b7719f049a55"
  },
  {
@@ -1086,7 +1086,7 @@
   "score": 36.0,
   "llm": null,
   "first_seen": "2026-12-27T22:24:04+00:00",
-  "last_seen": "2026-12-31T06:36:05+00:00",
+  "last_seen": "2026-12-31T19:57:09+00:00",
   "uid": "ab4c11c124d91f9c"
  },
  {
@@ -2458,6 +2458,29 @@
  },
  {
   "rank": 100,
+  "source": "rss/medium_indie_hackers",
+  "source_id": "https://medium.com/p/a7da104babb1",
+  "title": "Why Borrowing a Friend’s Stripe Account Breaks at $3k MRR (And the Clean US LLC Alternative)",
+  "url": "https://medium.com/@vates_53531/why-borrowing-a-friends-stripe-account-breaks-at-3k-mrr-and-the-clean-us-llc-alternative-a7da104babb1?source=rss------indie_hackers-5",
+  "text": "If you live in a country where Stripe is not natively supported, it is tempting to launch fast using a shortcut: ask a cousin, former…\nContinue reading on Medium »",
+  "author": "Aleksey Ivanov",
+  "created_at": "2026-12-31T15:01:02+00:00",
+  "engagement": {},
+  "kind": "idea",
+  "mrr_usd": 3000.0,
+  "revenue_evidence": "Why Borrowing a Friend’s Stripe Account Breaks at $3k MRR (And the Clean US LLC Alternative) If y",
+  "revenue_confidence": 1.0,
+  "industries": [],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 22.16,
+  "llm": null,
+  "first_seen": "2026-12-31T19:57:09+00:00",
+  "last_seen": "2026-12-31T19:57:09+00:00",
+  "uid": "b86f99cfb85f3d24"
+ },
+ {
+  "rank": 101,
   "source": "hackernews/comment",
   "source_id": "50572799",
   "title": "Comment on: UK government forced to admit it issued Apple a secret encryption order",
@@ -2483,7 +2506,7 @@
   "uid": "56d39902e3e7ce96"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf6g7v",
   "title": "I recently launched my 8th product and scaled to $8000 purely organic. Here's the playbook.",
@@ -2506,7 +2529,7 @@
   "uid": "138ff969b020b3be"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "source": "devto",
   "source_id": "5197144",
   "title": "Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.",
@@ -2532,7 +2555,7 @@
   "uid": "28c83161a856e7d9"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "source": "reddit/r/microsaas",
   "source_id": "1wqr1cy",
   "title": "an ai website builder made my one-person SaaS look like a real company, and churn talk changed",
@@ -2555,7 +2578,7 @@
   "uid": "d7d7b9cb1f6fa4ed"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "source": "hackernews/comment",
   "source_id": "50421607",
   "title": "Comment on: Ask HN: What are you working on? (November 2026)",
@@ -2581,7 +2604,7 @@
   "uid": "40570aef3dc7df37"
  },
  {
-  "rank": 105,
+  "rank": 106,
   "source": "devto",
   "source_id": "5273472",
   "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
@@ -2607,7 +2630,7 @@
   "uid": "ac353f9040a0682b"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2630,7 +2653,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2653,7 +2676,7 @@
   "uid": "ea4e86c3ae035657"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgrcp",
   "title": "I thought I was making $2K MRR. The actual number was closer to $1.4K",
@@ -2676,7 +2699,7 @@
   "uid": "0bfb36656ddfeb81"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "source": "reddit/r/SaaS",
   "source_id": "1xje03l",
   "title": "How do you deal with aggressive/malicious competition?",
@@ -2699,7 +2722,7 @@
   "uid": "66eb015a75f28bef"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/6cb2300b7541",
   "title": "Stripe’s Quiet 0.7% Billing Fee: How It Changes the US LLC vs. Paddle Math at $3k MRR",
@@ -2722,7 +2745,7 @@
   "uid": "f5e6663dca28fe0e"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "source": "reddit/r/microsaas",
   "source_id": "1x8z75b",
   "title": "Bootstrapped AI SaaS doing ~$10.7K/month in revenue - exploring an exit",
@@ -2745,7 +2768,7 @@
   "uid": "0529e7594e0e6c94"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf5jvv",
   "title": "Been doing this since I was 19, now trying to figure out how to find the right long-term fit, how’d you approach that?",
@@ -2768,7 +2791,7 @@
   "uid": "4f844cf7c91045cc"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xobrto",
   "title": "Is it possible to sell an online clothing brand that’s doing over $10,000 a month",
@@ -2791,7 +2814,7 @@
   "uid": "72f88d81e036cc8a"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/93669876f9ea",
   "title": "How a Solo Founder Reached $10K MRR — And What You Can Learn From His Journey",
@@ -2814,7 +2837,7 @@
   "uid": "3ab4825af67feb1d"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/8cd51d6ba96d",
   "title": "A 30-Second Video Tested Demand. A Broken Launch Hit $10K a Month in 10 Days.",
@@ -2837,7 +2860,7 @@
   "uid": "ca914efc2002d606"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/372afb0afbdc",
   "title": "One Google Sheets Wrapper Made $10,000 a Month. Another Made $23 Total.",
@@ -2860,7 +2883,7 @@
   "uid": "5dd5f5862c8144fd"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/1803cb9d611b",
   "title": "Zero Employees, AI Agents as the Team. His Payments Tool Hit $9.5K MRR in Two Months",
@@ -2883,7 +2906,7 @@
   "uid": "3f57234771cf8e37"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "source": "reddit/r/SaaS",
   "source_id": "1wwzue4",
   "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do",
@@ -2906,7 +2929,7 @@
   "uid": "702d68052b74f4b4"
  },
  {
-  "rank": 119,
+  "rank": 120,
   "source": "reddit/r/SaaS",
   "source_id": "1x7lvaz",
   "title": "My SaaS just crossed $1.5k mrr and i just cant believe it",
@@ -2929,7 +2952,7 @@
   "uid": "5b533b21e4013bcd"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "source": "devto",
   "source_id": "5251658",
   "title": "At $9 a month, $10,000 of MRR is 1,111 customers",
@@ -2955,7 +2978,7 @@
   "uid": "d5a1ede0b1194758"
  },
  {
-  "rank": 121,
+  "rank": 122,
   "source": "reddit/r/SideProject",
   "source_id": "1xase0i",
   "title": "I made a pizzeria its own ordering app so regulars stop paying DoorDash 30%. First paying customer is live",
@@ -2978,7 +3001,7 @@
   "uid": "8e8171f07db7e4c7"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "source": "reddit/r/SaaS",
   "source_id": "1wy4wbu",
   "title": "Too good to be true? 13k installs, 4.7 stars, ~€22k revenue. All in I'm still in the minus",
@@ -3001,7 +3024,7 @@
   "uid": "459947a9ecb91e05"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "reddit/r/microsaas",
   "source_id": "1x6bz8w",
   "title": "7 pricing mistakes that quietly cap a micro-SaaS at $2k MRR",
@@ -3024,7 +3047,7 @@
   "uid": "0f2a1714ca916651"
  },
  {
-  "rank": 124,
+  "rank": 125,
   "source": "devto",
   "source_id": "5320862",
   "title": "The 10-Step Subscription Audit for Freelancers (2026–2027): Cut $227 a Month with One 2-Page Checklist",
@@ -3050,7 +3073,7 @@
   "uid": "e59362d1354a29e8"
  },
  {
-  "rank": 125,
+  "rank": 126,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -3073,7 +3096,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 126,
+  "rank": 127,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -3096,7 +3119,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 127,
+  "rank": 128,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -3119,7 +3142,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -3142,7 +3165,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 129,
+  "rank": 130,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -3165,7 +3188,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 130,
+  "rank": 131,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -3188,7 +3211,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 131,
+  "rank": 132,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -3211,7 +3234,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -3237,7 +3260,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 133,
+  "rank": 134,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -3260,7 +3283,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 134,
+  "rank": 135,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -3283,7 +3306,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 135,
+  "rank": 136,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -3306,7 +3329,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 136,
+  "rank": 137,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -3329,7 +3352,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 137,
+  "rank": 138,
   "source": "devto",
   "source_id": "5258333",
   "title": "One person, part-time: Healthchecks.io at $14,043 a month",
@@ -3355,7 +3378,7 @@
   "uid": "daf9556cb87c89d4"
  },
  {
-  "rank": 138,
+  "rank": 139,
   "source": "devto",
   "source_id": "5192755",
   "title": "Sustainable Startup Sales for SaaS Ventures: Building Long Term Growth",
@@ -3381,7 +3404,7 @@
   "uid": "ba0709b288d1f71d"
  },
  {
-  "rank": 139,
+  "rank": 140,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -3404,7 +3427,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 140,
+  "rank": 141,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -3427,7 +3450,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 141,
+  "rank": 142,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -3450,7 +3473,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 142,
+  "rank": 143,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3475,7 +3498,7 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 143,
+  "rank": 144,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/ec81a22fc1a7",
   "title": "How we got to $1,149 MRR, without spending on ads",
@@ -3498,7 +3521,7 @@
   "uid": "4daa84ce5a872e45"
  },
  {
-  "rank": 144,
+  "rank": 145,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -3524,7 +3547,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 145,
+  "rank": 146,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/f21fa35c599c",
   "title": "He Built Readers for 12 Years. His AI Blog Tool Hit $2K MRR in a Week, Now $29K a Month",
@@ -3547,7 +3570,7 @@
   "uid": "ae9deee636dce17e"
  },
  {
-  "rank": 146,
+  "rank": 147,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -3572,7 +3595,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 147,
+  "rank": 148,
   "source": "hackernews/comment",
   "source_id": "50832822",
   "title": "Comment on: Do pricier colleges pay more? An analysis of the College Scorecard data",
@@ -3600,7 +3623,7 @@
   "uid": "1e951d72553f94b7"
  },
  {
-  "rank": 148,
+  "rank": 149,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3626,7 +3649,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 149,
+  "rank": 150,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -3654,7 +3677,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 150,
+  "rank": 151,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
