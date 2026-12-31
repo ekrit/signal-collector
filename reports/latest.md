@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2026-12-30 19:40 UTC · 4215 tracked signals · 150 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 52 new this run_
+_Last updated 2026-12-31 06:36 UTC · 4167 tracked signals · 150 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 16 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,15 +8,15 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 303 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 37 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 74 |
-| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 4 |
-| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 35 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 263 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 35 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 65 |
+| [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 3 |
+| [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 36 |
 | [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 15 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 25 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 37 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 27 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 24 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 36 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 29 |
 | [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 4 |
 | [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 6 |
 
@@ -122,9 +122,9 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 ## Latest market intelligence
 
 **AI agents & workflow automation**
+- [US Connected Health and Wellness Solutions Market Size, Share - Spherical Insights](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVNfall6dGt1bE9iRWwxdk1NUnpFX3BuRmkzSF9BbVlWbzI4dWdJbHp6NGJxT0p4cVZMYmZPVVlwaU9lRzJmNHRQQnVFZ0p5eDZNUUN0NDVoazZVdmQtMkE5dU1MZXF0Q3dyZzdZTVhydmtLM1o3RGZFUWVQVW1VNlp1emJFT3R6emZhdVdaUVQtRzl6SUNEM1l5UU5zYjZKUjJPSjZrWDFLR0thdXI3NlVBZXFUWVdSN3NzcmVLN0VtTE15S01WV0VuSU8?oc=5) (2026-12-31)
+- [[Brokerage Focus] CIC Consulting: Global Agentic Sales Market Could Reach $732.4 Billion by 2030 - Moomoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdExRN0xFelFjVFo5MjZMUUp2aExmTzFUUktXc0k0N1BMdzYyNVI5bndnLTBvVHl1RXV3S2JaWFFJX3M1MXN4cHNUQlhQOXVvdm1YSnNsMFVHcElKUlRzbzFCOHdEYTkxZUd3NDJXMzBkTDRVZW9rRjF3Ynh4Mm5pQVJEYTdGclJsOWU0aXR3MThaeTdjTUdUOUtVSHdIOEZidWVONU5ZcWppcWNMbDZaSmhqOVg?oc=5) (2026-12-30)
 - [Bug Tracking Software Market Shifts Toward AI-Assisted Debugging and Integrated Development Workflows - openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlV2RU1TSzM2eDRJZUJxeUdJc3hvNHZzanI1aGJQdXF1Ql9jTlJXLWtWQ0FUOXpwei1mdWRXOGxsTGI2LVFjODhxS0c0QTF1dnpKLWRja2F2MkVtR2Y1WFJtYVBITVE4cHlVZzA4NXFQYzZUTVpBaDBTdktHRTM3aTNBV3NPaTZuVXhWd2I5cEdzMExD?oc=5) (2026-12-30)
-- [Dental Software Market Forecast Shows Strong Growth - Dentistry Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVVuSWZhM1o5X0xKdGRNT0ZQVTQyOWtJQXJJSDlkZ0I1MEp3SnROX1dhLUlyQnBMOHlWcGEtOWhfTWZrNk5MMlFnY0Q2OG9JdDBGZUZYU3o3QjNhS040QzhjSjVDODloeUlXRE5maFJvX2hVd00xTkpLODZ4YkIyOFFfX016c29acDhr?oc=5) (2026-12-30)
-- [NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSm94am92bEVLUG4yN245SGhGVkRhdEcxd3FyZUozY290STB6Q0VPYmJNWjEweDR1NVdERWFabk05TVF0Tmw3OFd5VGpoaDdVSEMyanljbFNHNGwtbzdhQ0JZZ2FsaG5hWHpvTS01UlN3VW0xdWgwNXk4djR6QXJKZVhhLXNjck5NaUE?oc=5) (2026-12-30)
 
 **Healthcare AI & digital health**
 - [Intelligent Semantic Data Service Market Poised for Rapid Expansion at 16.1% CAGR Through 2032 - openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYldGSzRkQmhvWjc5S1FzaVZNandZakhWd1pLT1Q5RFVoSEM1T0ltVWFnMWdmYktVaFJXTV9ZRUVXSVJCS0NjcGwtS3puOHZvM3ZRMkFtQ1hLLTBBcHFMQk9OQUFKYTc5T1RUZ2dwWkQ5VWIwZmQyQXNack5RTWdIVUhwbHVvQ3h2bWJndFAwUWwzMi1vQ3k2YQ?oc=5) (2026-12-30)
@@ -156,19 +156,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Agriculture Drone Market to Reach US$ 12.55 Billion by 2034 at 19.26% CAGR as Precision Farming and Smart Crop Manageme…](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0JMeFcwMlp5dkVCcmYzTmVkREpRYVBiR01Xc1JNRzVRS0RSY0lxRjR0QVlKcTlOMTlEdHAwVWUzMVdISHNucHFSVFgybVRxaE96cF9ucV9yeGswbTRaYWNhWlNrVkZjY3plSzlMNTFMQVlXX1JwNjBGZFlpU3dYektsbm5xS29tNzhsVEJNYXktLWRXeml1X0h5NUdfNHFILTNkeld3?oc=5) (2026-12-18)
 
 **E-commerce & creator tooling**
+- [Residential Real Estate - Jamaica \| Market Forecast - Statista](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGpadW90WUFCdmZmVVNLeWlPb1E3R3hyM08tZlY4ZkFOajk2Qjg2Y1NLS1EwRkp5LXVINkNiSTRnRm1GaHdBT3NPVlcyMEJ1em5DYVVLMEl2T2oxUkttU0FOZ19RVDc2VEJwLTNBQUc4S3RieDJOU3VjNFN2aUpXMUVJQUVMWUxZ?oc=5) (2026-12-31)
 - [Automatic Identification and Data Capture Market Size Worth USD 212.28 Billion by 2034 \| CAGR of 11.8% - openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmVCajdkZHFkNkNKZDExQjh0MjFNV0hVUTQ5WHVJNkloQ0JPR1lCYlFuZGFZUW10WTI2dW4xd05FUlNqcEJ4dnlHbHlRNEI4UlV3WlpCTUl6bGR6NmFvamtEMjNnaVBFUUQ5RTlOaTZ5eHdiMEszSEpzc1VCOUFjeGowQW5YaE5SSFVqZEJ4cGhHalVqQVFybjA1N1RVTm1x?oc=5) (2026-12-30)
 - [Package Delivery UAV Market Size Worth USD 11.46 Billion by 2034 \| CAGR of 21.6% - openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWExJSnBTNmtJYzB0MjAxc3lNRTFhUndMSXdXN0dRSGxQV2dLWGdIbVNyOE1SeGZRUmY5OU1CUnY2b2l2eEdhSDNKYjlDYzI1WHltaW9HVjVNbHY1b0FsTGNMMW9rb0FIelRCTnF4V0F3UmNLWVl1bUFSX1MySjlUQXVIVW5LT1NFNDZlU3BkazhnMzdOazhldW1QZE1HTHdBMGc?oc=5) (2026-12-30)
-- [Warehouse Management Software Market Size Worth USD 21.93 Billion by 2034 \| CAGR of 21.8% - openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUJzUkxEeGR4YnpsSVJQcVNTS1NVSDd4Qkk2dTBXUHNfYXZpMk1lN254MDZQc0FKbl9fNmphdEJvb0lPNk9lU050emsxd2lWOHdyc0NpYjFJRWJVM3BmamhyQlBSUEpQRTZORVlBMURxNlV3UVJGcmJ2YnU2cHVMVzBwMXRFZTJXVmE1Z1RELWNwSWIwUEg4LQ?oc=5) (2026-12-30)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 40 | ok |
-| hackernews | 280 | ok |
-| rss | 63 | ok |
-| google_news | 52 | ok |
-| devto | 448 | ok |
+| producthunt | 39 | ok |
+| rss | 62 | ok |
+| hackernews | 270 | ok |
+| google_news | 51 | ok |
+| devto | 450 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -177,8 +177,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 23,
-  "not_modified": 23,
+  "ok": 22,
+  "not_modified": 24,
   "retries": 0,
   "errors": {}
  },
@@ -190,13 +190,11 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 5,
+  "requests": 2,
   "ok": 1,
   "not_modified": 1,
-  "retries": 3,
-  "errors": {
-   "502": 3
-  }
+  "retries": 0,
+  "errors": {}
  },
  "medium.com": {
   "requests": 5,
