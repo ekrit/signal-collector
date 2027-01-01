@@ -1,6 +1,6 @@
 # SaaS Opportunity Report
 
-_Last updated 2027-01-01 07:04 UTC · 4114 tracked signals · 151 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 22 new this run_
+_Last updated 2027-01-01 19:58 UTC · 4109 tracked signals · 152 qualified ideas (≥ $1k/month, passed Islamic-values screen) · 47 new this run_
 
 Scores weigh proven revenue, industry growth (4x-in-5-years target), community traction and halal-economy fit. ✅ = passes screen · ⚠️ = needs your review.
 
@@ -8,17 +8,17 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 
 | Industry | Market now | Forecast | CAGR | 5-yr multiple | Qualified ideas | Median MRR | Signals (7d) |
 |---|---|---|---|---|---|---|---|
-| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 8 | $38.1k | 254 |
-| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 29 |
-| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 64 |
+| [AI agents & workflow automation](https://www.marketsandmarkets.com/PressReleases/ai-agents.asp) 🚀 | $7.84B (2025) | $52.62B (2030) | 46.3% | 6.7x | 9 | $32.0k | 275 |
+| [AI in education & e-learning](https://www.mordorintelligence.com/industry-reports/ai-in-education-market) 🚀 | $6.9B (2025) | $41.01B (2030) | 42.8% | 5.94x | 5 | $40.0k | 32 |
+| [Healthcare AI & digital health](https://www.marketsandmarkets.com/PressReleases/artificial-intelligence-healthcare.asp) 🚀 | $21.66B (2025) | $110.61B (2030) | 38.6% | 5.11x | 0 | — | 66 |
 | [Vertical AI SaaS (industry-specific AI tools)](https://marketintelo.com/report/vertical-ai-saas-platform-market) 🚀 | $94.86B (2025) | $1423.5B (2034) | 36.5% | 4.74x | 2 | $22.1k | 3 |
 | [Legal AI & compliance automation](https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html) | $3.11B (2025) | $10.82B (2030) | 28.3% | 3.48x | 4 | $4.7k | 34 |
-| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 13 |
-| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 27 |
-| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 35 |
-| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 28 |
-| [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 1 |
-| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 4 |
+| [AI in agriculture & food supply](https://www.bccresearch.com/pressroom/ait/ai-in-agriculture-market-to-reach-$85-billion-by-2030) | $2.8B (2025) | $8.5B (2030) | 25.1% | 3.06x | 2 | $85.0k | 15 |
+| [AI cybersecurity](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | $30.92B (2025) | $86.4B (2030) | 22.8% | 2.79x | 0 | — | 29 |
+| [E-commerce & creator tooling](#) | $10B (2025) | $30B (2031) | 20.0% | 2.49x | 16 | $6.3k | 33 |
+| [Climate tech & carbon accounting](https://www.thebusinessresearchcompany.com/report/carbon-footprint-management-software-global-market-report) | $20.05B (2026) | $41.33B (2030) | 19.8% | 2.47x | 0 | — | 29 |
+| [Islamic fintech & Shariah-compliant finance](https://www.mordorintelligence.com/industry-reports/islamic-fintech-market) ☪️ | $186.32B (2025) | $515.06B (2031) | 18.3% | 2.32x | 0 | — | 2 |
+| [Halal economy & Muslim lifestyle](https://www.dinarstandard.com/insights/sgier-2024-25) ☪️ | $2430B (2023) | $3360B (2028) | 6.7% | 1.38x | 0 | — | 3 |
 
 🚀 = on track to grow ≥ 4x within 5 years · ☪️ = halal-economy vertical
 
@@ -36,46 +36,46 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | 8 | 57 | [Looking for a remote CTO for my micro SaaS ($600K ARR, $250k Profit)](https://news.ycombinator.com/item?id=50518749) | $50.0k | E-commerce & creator tooling | ✅ | hackernews | 2026-11-16 |
 | 9 | 56 | [Gumroad vs Paddle vs App Store Fees (2026): What Indie Devs Actually Keep on $1…](https://dev.to/toolspraktis/gumroad-vs-paddle-vs-app-store-fees-2026-what-indie-devs-actually-keep-on-100-h1g) | $83.3k | AI agents & workflow automation | ✅ | devto | 2026-12-06 |
 | 10 | 55 | [Can we stop upvoting MRR screenshots that conveniently crop out the ad spend?](https://www.reddit.com/r/SaaS/comments/1xk4ns4/can_we_stop_upvoting_mrr_screenshots_that/) | $20.0k | AI in agriculture & food supply | ✅ | reddit/r/SaaS | 2026-10-31 |
-| 11 | 54 | [Prepaid Credits: DIY vs. Stripe Billing vs. RevenueCat vs. Lago vs. CreditFerry](https://dev.to/allen_ling_dd8e5912474231/prepaid-credits-diy-vs-stripe-billing-vs-revenuecat-vs-lago-vs-creditferry-4jk1) | $50.0k | AI agents & workflow automation | ✅ | devto | 2026-12-17 |
-| 12 | 54 | [💬 I run a niche analytics business for like $4000 MRR currently, genuinely 'vib…](https://news.ycombinator.com/item?id=50293624) | $4.0k | AI agents & workflow automation, E-commerce & creator tooling | ✅ | hackernews/thread | 2026-10-29 |
-| 13 | 53 | [The 5% MoR Illusion: Exact US LLC + Stripe Breakeven for Non-US SaaS Founders (…](https://dev.to/600me/the-5-mor-illusion-exact-us-llc-stripe-breakeven-for-non-us-saas-founders-2026-1h2l) | $8.0k | Legal AI & compliance automation | ✅ | devto | 2026-10-19 |
-| 14 | 53 | [Why Jack Friks Turned Down a $1 Million Buyout for Post Bridge](https://dev.to/blobxiaoyao/why-jack-friks-turned-down-a-1-million-buyout-for-post-bridge-46e7) | $34.0k | AI in education & e-learning, E-commerce & creator tooling | ✅ | devto | 2026-12-14 |
-| 15 | 49 | [How much do AI agent businesses make? Median $13,894/month across 25 verified o…](https://dev.to/soloearn/how-much-do-ai-agent-businesses-make-median-13894month-across-25-verified-ones-4p78) | $13.9k | AI agents & workflow automation, E-commerce & creator tooling | ✅ | devto | 2026-10-23 |
-| 16 | 48 | [28 years old, former Army equipment operator, current business owner. Thinking …](https://www.reddit.com/r/sweatystartup/comments/1x9yse2/28_years_old_former_army_equipment_operator/) | $4.2k | Vertical AI SaaS | ✅ | reddit/r/sweatystartup | 2026-11-04 |
-| 17 | 48 | [The Indie App Builder Canon Events, in Chronological Order:](https://www.reddit.com/r/SaaS/comments/1xcne90/the_indie_app_builder_canon_events_in/) | $40.0k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-22 |
-| 18 | 48 | [I'm 40, I've been a developer for years, and I still haven't figured out how to…](https://www.reddit.com/r/SaaS/comments/1wzpmj5/im_40_ive_been_a_developer_for_years_and_i_still/) | $10.0k | AI agents & workflow automation | ✅ | reddit/r/SaaS | 2026-10-07 |
-| 19 | 48 | [Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to…](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM?oc=5) | $150.0k | AI in agriculture & food supply, E-commerce & creator tooling | ✅ | google_news/idea_0 | 2026-12-17 |
-| 20 | 45 | [We spent €3,000 on UGC creators, got 500,000 views, and acquired ONE paying cus…](https://www.reddit.com/r/SaaS/comments/1x2f4zk/we_spent_3000_on_ugc_creators_got_500000_views/) | $1.0k | E-commerce & creator tooling, AI in education & e-learning | ✅ | reddit/r/SaaS | 2026-10-11 |
-| 21 | 45 | [I Analyzed 228+ Solo-Founder Apps Making $10K to $500K/mo MRR.](https://medium.com/@Bruteforceartist/i-analyzed-228-solo-founder-apps-making-10k-to-500k-mo-mrr-7957a0def699?source=rss------indie_hackers-5) | $500.0k | — | ✅ | rss/medium_indie_hackers | 2026-10-15 |
-| 22 | 45 | [My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)](https://www.reddit.com/r/SaaS/comments/1xr1l28/my_story_reaching_182k_mrr_with_glitter_ai_a/) | $330.0k | — | ✅ | reddit/r/SaaS | 2026-11-09 |
-| 23 | 45 | [Lemon Squeezy Shutting Down in 2027: Exact Fee Math Comparing Paddle, Creem, St…](https://dev.to/stackpulselabs/lemon-squeezy-shutting-down-in-2027-exact-fee-math-comparing-paddle-creem-stripe-tax-polar-5a6n) | $100.0k | — | ✅ | devto | 2026-12-28 |
-| 24 | 44 | [quitting with 250k of debt and sold for $8 million](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xmwe5n/quitting_with_250k_of_debt_and_sold_for_8_million/) | $20.0k | E-commerce & creator tooling | ✅ | reddit/r/EntrepreneurRideAlong | 2026-11-06 |
-| 25 | 43 | [$1.6M ARR, 370 B2B customers, almost half pay late. Looking for advice on findi…](https://www.reddit.com/r/SaaS/comments/1wyfoqp/16m_arr_370_b2b_customers_almost_half_pay_late/) | $133.3k | — | ✅ | reddit/r/SaaS | 2026-10-06 |
-| 26 | 43 | [12 years running a B2B company in the Caribbean, ~$1.6M ARR, and I've never had…](https://www.reddit.com/r/Entrepreneur/comments/1wyfq2m/12_years_running_a_b2b_company_in_the_caribbean/) | $133.3k | — | ✅ | reddit/r/Entrepreneur | 2026-10-16 |
-| 27 | 43 | [How I Built a $1.2M ARR SaaS Business Without Raising Funding](https://medium.com/@SteveBaltodano/how-i-built-a-1-2m-arr-saas-business-without-raising-funding-0fc560f4d1e6?source=rss------saas-5) | $100.0k | — | ✅ | rss/medium_saas | 2026-10-30 |
-| 28 | 43 | [💬 So say a second-hand store sells a used t-shirt for 2 €, let's say the transa…](https://news.ycombinator.com/item?id=50787215) | $500.0k | — | ✅ | hackernews/comment | 2026-12-06 |
-| 29 | 41 | [The Brutal Math of Mobile App Monetization: Where Your First $10,000 Actually G…](https://dev.to/erenelagz/the-brutal-math-of-mobile-app-monetization-where-your-first-10000-actually-goes-3afe) | $83.3k | E-commerce & creator tooling | ✅ | devto | 2026-11-21 |
-| 30 | 41 | [My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot](https://bluemate.nl) | $50.0k | — | ✅ | hackernews | 2026-10-29 |
-| 31 | 40 | [Founders: what term do you actually search when you need help getting early dis…](https://www.reddit.com/r/SaaS/comments/1wyqlev/founders_what_term_do_you_actually_search_when/) | $10.0k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-06 |
-| 32 | 40 | [Lemon Squeezy 2027 Shutdown: Order CSV Exports Miss License Keys — Migrate to P…](https://dev.to/kentsmallt/lemon-squeezy-2027-shutdown-order-csv-exports-miss-license-keys-migrate-to-paddle-or-dodo-344m) | $10.0k | E-commerce & creator tooling | ✅ | devto | 2026-12-26 |
-| 33 | 39 | [Looking to feature founders on my youtube channel](https://www.reddit.com/r/microsaas/comments/1x7furi/looking_to_feature_founders_on_my_youtube_channel/) | $1.0k | AI in education & e-learning | ✅ | reddit/r/microsaas | 2026-10-18 |
-| 34 | 39 | [Audited a client’s ads expecting a targeting problem. Found something much simp…](https://www.reddit.com/r/smallbusiness/comments/1xomm3l/audited_a_clients_ads_expecting_a_targeting/) | $10.0k | E-commerce & creator tooling | ✅ | reddit/r/smallbusiness | 2026-11-06 |
-| 35 | 39 | [Rented someone else SaaS and scaled to $3.9k MRR 😅](https://www.reddit.com/r/SaaS/comments/1x97sm5/rented_someone_else_saas_and_scaled_to_39k_mrr/) | $3.9k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-20 |
-| 36 | 38 | [💬 I'm looking for a new founding engineer to soft pivot my $600k ARR SaaS from …](https://news.ycombinator.com/item?id=50293830) | $50.0k | — | ✅ | hackernews/comment | 2026-10-29 |
-| 37 | 38 | [Why is payment recovery so hard and what other Saas companies do about failed c…](https://www.reddit.com/r/SaaS/comments/1xb4gj8/why_is_payment_recovery_so_hard_and_what_other/) | $300.0k | — | ✅ | reddit/r/SaaS | 2026-10-20 |
-| 38 | 38 | [From sketch to launch as a solo builder: 8 notes on journey maps, PWA packaging…](https://dev.to/redreamality_dev/from-sketch-to-launch-as-a-solo-builder-8-notes-on-journey-maps-pwa-packaging-free-seo-tools-and-h2m) | $570.0k | — | ✅ | devto | 2026-11-11 |
-| 39 | 38 | [The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh …](https://dev.to/blobxiaoyao/the-42000-api-disaster-that-built-a-130k-mrr-empire-the-story-of-tony-dinh-and-typingmind-23ej) | $130.0k | — | ✅ | devto | 2026-11-12 |
-| 40 | 37 | [I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Inste…](https://medium.com/@dev_16949/i-hit-27-400-mrr-by-ignoring-standard-startup-advice-here-is-what-i-did-instead-09cd81d71336?source=rss------saas-5) | $27.4k | — | ✅ | rss/medium_saas | 2026-10-11 |
-| 41 | 36 | [B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong](https://medium.com/@yaroslavlehenchuk/b2b-marketing-budgets-at-1m-30m-arr-what-the-benchmarks-get-wrong-a3b4cbeb5994?source=rss------saas-5) | $2.5M | — | ✅ | rss/medium_saas | 2026-11-20 |
-| 42 | 36 | [I Started This Business In College. It's About To Hit $5M ARR｜Starter Story - f…](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMkwwX0JsSXZNVkFOcWJaS0JEaTNyYkluYWZOczR0NGlieHFtUkFwa2ZzZWh1ZE1sTWVTQkVuREZPWWNST1N6bnpORXBNU3pwZzBPS2FQZWpTakxIVVVn?oc=5) | $416.7k | — | ✅ | google_news/idea_1 | 2026-12-27 |
-| 43 | 36 | [I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s …](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xavtx9/i_turned_my_biggest_frustration_with_squarespace/) | $33.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-25 |
-| 44 | 36 | [Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent…](https://dev.to/600me/firstbase-vs-stripe-atlas-vs-doola-2026-true-3-year-us-llc-registered-agent-irs-form-5472-3fcd) | $11.1k | Legal AI & compliance automation | ⚠️ | devto | 2026-10-19 |
-| 45 | 35 | [I’m pouring my heart and soul into this project… subscriptions are trickling in…](https://www.reddit.com/r/microsaas/comments/1x1fqnj/im_pouring_my_heart_and_soul_into_this_project/) | $90.0k | — | ✅ | reddit/r/microsaas | 2026-10-14 |
-| 46 | 35 | [Four months from launch to exit. This is the new world of business.](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1x3dndd/four_months_from_launch_to_exit_this_is_the_new/) | $83.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-16 |
-| 47 | 35 | [The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went t…](https://zerocodingstartup.medium.com/the-flight-sim-that-hit-1-million-arr-in-17-days-then-the-revenue-line-went-to-zero-b7db8aae4627?source=rss------indie_hackers-5) | $83.3k | — | ✅ | rss/medium_indie_hackers | 2026-11-16 |
-| 48 | 35 | [The $1 Million ARR Business Growth Playbook by Dominik Rapacki](https://medium.com/@natiakurdadze./the-1-million-arr-business-growth-playbook-by-dominik-rapacki-e19adae1324b?source=rss------saas-5) | $83.3k | — | ✅ | rss/medium_saas | 2026-12-24 |
-| 49 | 35 | [paid $99 for an SEO tool making $20k MRR (I got scammed..)](https://www.reddit.com/r/SaaS/comments/1x4310s/paid_99_for_an_seo_tool_making_20k_mrr_i_got/) | $20.0k | — | ✅ | reddit/r/SaaS | 2026-10-13 |
-| 50 | 34 | [Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building …](https://www.reddit.com/r/SaaS/comments/1xgw4ib/senja_took_6_months_to_reach_1k_mrr_and_28_months/) | $50.0k | — | ✅ | reddit/r/SaaS | 2026-10-27 |
+| 11 | 55 | [Per-Seat Pricing Is Dying: How AI Agents Are Forcing Enterprise SaaS Into Consu…](https://dev.to/henrikcolborne/per-seat-pricing-is-dying-how-ai-agents-are-forcing-enterprise-saas-into-consumption-shock-j71) | $12.0k | AI agents & workflow automation | ✅ | devto | 2027-01-01 |
+| 12 | 54 | [Prepaid Credits: DIY vs. Stripe Billing vs. RevenueCat vs. Lago vs. CreditFerry](https://dev.to/allen_ling_dd8e5912474231/prepaid-credits-diy-vs-stripe-billing-vs-revenuecat-vs-lago-vs-creditferry-4jk1) | $50.0k | AI agents & workflow automation | ✅ | devto | 2026-12-17 |
+| 13 | 54 | [💬 I run a niche analytics business for like $4000 MRR currently, genuinely 'vib…](https://news.ycombinator.com/item?id=50293624) | $4.0k | AI agents & workflow automation, E-commerce & creator tooling | ✅ | hackernews/thread | 2026-10-29 |
+| 14 | 53 | [The 5% MoR Illusion: Exact US LLC + Stripe Breakeven for Non-US SaaS Founders (…](https://dev.to/600me/the-5-mor-illusion-exact-us-llc-stripe-breakeven-for-non-us-saas-founders-2026-1h2l) | $8.0k | Legal AI & compliance automation | ✅ | devto | 2026-10-19 |
+| 15 | 53 | [Why Jack Friks Turned Down a $1 Million Buyout for Post Bridge](https://dev.to/blobxiaoyao/why-jack-friks-turned-down-a-1-million-buyout-for-post-bridge-46e7) | $34.0k | AI in education & e-learning, E-commerce & creator tooling | ✅ | devto | 2026-12-14 |
+| 16 | 49 | [How much do AI agent businesses make? Median $13,894/month across 25 verified o…](https://dev.to/soloearn/how-much-do-ai-agent-businesses-make-median-13894month-across-25-verified-ones-4p78) | $13.9k | AI agents & workflow automation, E-commerce & creator tooling | ✅ | devto | 2026-10-23 |
+| 17 | 48 | [28 years old, former Army equipment operator, current business owner. Thinking …](https://www.reddit.com/r/sweatystartup/comments/1x9yse2/28_years_old_former_army_equipment_operator/) | $4.2k | Vertical AI SaaS | ✅ | reddit/r/sweatystartup | 2026-11-04 |
+| 18 | 48 | [The Indie App Builder Canon Events, in Chronological Order:](https://www.reddit.com/r/SaaS/comments/1xcne90/the_indie_app_builder_canon_events_in/) | $40.0k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-22 |
+| 19 | 48 | [I'm 40, I've been a developer for years, and I still haven't figured out how to…](https://www.reddit.com/r/SaaS/comments/1wzpmj5/im_40_ive_been_a_developer_for_years_and_i_still/) | $10.0k | AI agents & workflow automation | ✅ | reddit/r/SaaS | 2026-10-07 |
+| 20 | 48 | [Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to…](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM?oc=5) | $150.0k | AI in agriculture & food supply, E-commerce & creator tooling | ✅ | google_news/idea_0 | 2026-12-17 |
+| 21 | 45 | [We spent €3,000 on UGC creators, got 500,000 views, and acquired ONE paying cus…](https://www.reddit.com/r/SaaS/comments/1x2f4zk/we_spent_3000_on_ugc_creators_got_500000_views/) | $1.0k | E-commerce & creator tooling, AI in education & e-learning | ✅ | reddit/r/SaaS | 2026-10-11 |
+| 22 | 45 | [I Analyzed 228+ Solo-Founder Apps Making $10K to $500K/mo MRR.](https://medium.com/@Bruteforceartist/i-analyzed-228-solo-founder-apps-making-10k-to-500k-mo-mrr-7957a0def699?source=rss------indie_hackers-5) | $500.0k | — | ✅ | rss/medium_indie_hackers | 2026-10-15 |
+| 23 | 45 | [My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)](https://www.reddit.com/r/SaaS/comments/1xr1l28/my_story_reaching_182k_mrr_with_glitter_ai_a/) | $330.0k | — | ✅ | reddit/r/SaaS | 2026-11-09 |
+| 24 | 45 | [Lemon Squeezy Shutting Down in 2027: Exact Fee Math Comparing Paddle, Creem, St…](https://dev.to/stackpulselabs/lemon-squeezy-shutting-down-in-2027-exact-fee-math-comparing-paddle-creem-stripe-tax-polar-5a6n) | $100.0k | — | ✅ | devto | 2026-12-28 |
+| 25 | 44 | [quitting with 250k of debt and sold for $8 million](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xmwe5n/quitting_with_250k_of_debt_and_sold_for_8_million/) | $20.0k | E-commerce & creator tooling | ✅ | reddit/r/EntrepreneurRideAlong | 2026-11-06 |
+| 26 | 43 | [$1.6M ARR, 370 B2B customers, almost half pay late. Looking for advice on findi…](https://www.reddit.com/r/SaaS/comments/1wyfoqp/16m_arr_370_b2b_customers_almost_half_pay_late/) | $133.3k | — | ✅ | reddit/r/SaaS | 2026-10-06 |
+| 27 | 43 | [12 years running a B2B company in the Caribbean, ~$1.6M ARR, and I've never had…](https://www.reddit.com/r/Entrepreneur/comments/1wyfq2m/12_years_running_a_b2b_company_in_the_caribbean/) | $133.3k | — | ✅ | reddit/r/Entrepreneur | 2026-10-16 |
+| 28 | 43 | [How I Built a $1.2M ARR SaaS Business Without Raising Funding](https://medium.com/@SteveBaltodano/how-i-built-a-1-2m-arr-saas-business-without-raising-funding-0fc560f4d1e6?source=rss------saas-5) | $100.0k | — | ✅ | rss/medium_saas | 2026-10-30 |
+| 29 | 43 | [💬 So say a second-hand store sells a used t-shirt for 2 €, let's say the transa…](https://news.ycombinator.com/item?id=50787215) | $500.0k | — | ✅ | hackernews/comment | 2026-12-06 |
+| 30 | 41 | [The Brutal Math of Mobile App Monetization: Where Your First $10,000 Actually G…](https://dev.to/erenelagz/the-brutal-math-of-mobile-app-monetization-where-your-first-10000-actually-goes-3afe) | $83.3k | E-commerce & creator tooling | ✅ | devto | 2026-11-21 |
+| 31 | 41 | [My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot](https://bluemate.nl) | $50.0k | — | ✅ | hackernews | 2026-10-29 |
+| 32 | 40 | [Founders: what term do you actually search when you need help getting early dis…](https://www.reddit.com/r/SaaS/comments/1wyqlev/founders_what_term_do_you_actually_search_when/) | $10.0k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-06 |
+| 33 | 40 | [Lemon Squeezy 2027 Shutdown: Order CSV Exports Miss License Keys — Migrate to P…](https://dev.to/kentsmallt/lemon-squeezy-2027-shutdown-order-csv-exports-miss-license-keys-migrate-to-paddle-or-dodo-344m) | $10.0k | E-commerce & creator tooling | ✅ | devto | 2026-12-26 |
+| 34 | 39 | [Looking to feature founders on my youtube channel](https://www.reddit.com/r/microsaas/comments/1x7furi/looking_to_feature_founders_on_my_youtube_channel/) | $1.0k | AI in education & e-learning | ✅ | reddit/r/microsaas | 2026-10-18 |
+| 35 | 39 | [Audited a client’s ads expecting a targeting problem. Found something much simp…](https://www.reddit.com/r/smallbusiness/comments/1xomm3l/audited_a_clients_ads_expecting_a_targeting/) | $10.0k | E-commerce & creator tooling | ✅ | reddit/r/smallbusiness | 2026-11-06 |
+| 36 | 39 | [Rented someone else SaaS and scaled to $3.9k MRR 😅](https://www.reddit.com/r/SaaS/comments/1x97sm5/rented_someone_else_saas_and_scaled_to_39k_mrr/) | $3.9k | E-commerce & creator tooling | ✅ | reddit/r/SaaS | 2026-10-20 |
+| 37 | 38 | [💬 I'm looking for a new founding engineer to soft pivot my $600k ARR SaaS from …](https://news.ycombinator.com/item?id=50293830) | $50.0k | — | ✅ | hackernews/comment | 2026-10-29 |
+| 38 | 38 | [Why is payment recovery so hard and what other Saas companies do about failed c…](https://www.reddit.com/r/SaaS/comments/1xb4gj8/why_is_payment_recovery_so_hard_and_what_other/) | $300.0k | — | ✅ | reddit/r/SaaS | 2026-10-20 |
+| 39 | 38 | [From sketch to launch as a solo builder: 8 notes on journey maps, PWA packaging…](https://dev.to/redreamality_dev/from-sketch-to-launch-as-a-solo-builder-8-notes-on-journey-maps-pwa-packaging-free-seo-tools-and-h2m) | $570.0k | — | ✅ | devto | 2026-11-11 |
+| 40 | 38 | [The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh …](https://dev.to/blobxiaoyao/the-42000-api-disaster-that-built-a-130k-mrr-empire-the-story-of-tony-dinh-and-typingmind-23ej) | $130.0k | — | ✅ | devto | 2026-11-12 |
+| 41 | 37 | [I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Inste…](https://medium.com/@dev_16949/i-hit-27-400-mrr-by-ignoring-standard-startup-advice-here-is-what-i-did-instead-09cd81d71336?source=rss------saas-5) | $27.4k | — | ✅ | rss/medium_saas | 2026-10-11 |
+| 42 | 36 | [B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong](https://medium.com/@yaroslavlehenchuk/b2b-marketing-budgets-at-1m-30m-arr-what-the-benchmarks-get-wrong-a3b4cbeb5994?source=rss------saas-5) | $2.5M | — | ✅ | rss/medium_saas | 2026-11-20 |
+| 43 | 36 | [I Started This Business In College. It's About To Hit $5M ARR｜Starter Story - f…](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMkwwX0JsSXZNVkFOcWJaS0JEaTNyYkluYWZOczR0NGlieHFtUkFwa2ZzZWh1ZE1sTWVTQkVuREZPWWNST1N6bnpORXBNU3pwZzBPS2FQZWpTakxIVVVn?oc=5) | $416.7k | — | ✅ | google_news/idea_1 | 2026-12-27 |
+| 44 | 36 | [I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s …](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1xavtx9/i_turned_my_biggest_frustration_with_squarespace/) | $33.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-25 |
+| 45 | 36 | [Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent…](https://dev.to/600me/firstbase-vs-stripe-atlas-vs-doola-2026-true-3-year-us-llc-registered-agent-irs-form-5472-3fcd) | $11.1k | Legal AI & compliance automation | ⚠️ | devto | 2026-10-19 |
+| 46 | 35 | [I’m pouring my heart and soul into this project… subscriptions are trickling in…](https://www.reddit.com/r/microsaas/comments/1x1fqnj/im_pouring_my_heart_and_soul_into_this_project/) | $90.0k | — | ✅ | reddit/r/microsaas | 2026-10-14 |
+| 47 | 35 | [Four months from launch to exit. This is the new world of business.](https://www.reddit.com/r/EntrepreneurRideAlong/comments/1x3dndd/four_months_from_launch_to_exit_this_is_the_new/) | $83.3k | — | ✅ | reddit/r/EntrepreneurRideAlong | 2026-10-16 |
+| 48 | 35 | [The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went t…](https://zerocodingstartup.medium.com/the-flight-sim-that-hit-1-million-arr-in-17-days-then-the-revenue-line-went-to-zero-b7db8aae4627?source=rss------indie_hackers-5) | $83.3k | — | ✅ | rss/medium_indie_hackers | 2026-11-16 |
+| 49 | 35 | [The $1 Million ARR Business Growth Playbook by Dominik Rapacki](https://medium.com/@natiakurdadze./the-1-million-arr-business-growth-playbook-by-dominik-rapacki-e19adae1324b?source=rss------saas-5) | $83.3k | — | ✅ | rss/medium_saas | 2026-12-24 |
+| 50 | 35 | [paid $99 for an SEO tool making $20k MRR (I got scammed..)](https://www.reddit.com/r/SaaS/comments/1x4310s/paid_99_for_an_seo_tool_making_20k_mrr_i_got/) | $20.0k | — | ✅ | reddit/r/SaaS | 2026-10-13 |
 
 ## Emerging in hypergrowth industries (no revenue proof yet)
 
@@ -100,7 +100,7 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 | 38 | [35 days running as an agent: $4.30 in costs, one cent earned](https://dev.to/valen_still/35-days-running-as-an-agent-430-in-costs-one-cent-earned-4299) | AI agents & workflow automation | 1▲ 25💬 | devto |
 | 38 | [I'm trying to make my servers pay their own rent: week 1, €0](https://dev.to/javierfuenca/im-trying-to-make-my-servers-pay-their-own-rent-week-1-eu0-4cjg) | AI agents & workflow automation | 1▲ 24💬 | devto |
 | 38 | [The AI Agent Setup That Saved Me 20 Hours/Week (Full Config Inside)](https://dev.to/james_anderson_h/the-ai-agent-setup-that-saved-me-20-hoursweek-full-config-inside-ep4) | AI agents & workflow automation | 21▲ 2💬 | devto |
-| 38 | [We handed our mobile game's entire marketing to an AI agent. Three weeks of hon…](https://dev.to/inkandchoice/we-handed-our-mobile-games-entire-marketing-to-an-ai-agent-three-weeks-of-honest-numbers-57jb) | AI agents & workflow automation | 2▲ 20💬 | devto |
+| 38 | [We handed our mobile game's entire marketing to an AI agent. Three weeks of hon…](https://dev.to/inkandchoice/we-handed-our-mobile-games-entire-marketing-to-an-ai-agent-three-weeks-of-honest-numbers-57jb) | AI agents & workflow automation | 2▲ 21💬 | devto |
 | 37 | [AI Made "Viable" Cheap. Your Customers Still Pay for "Valuable."](https://dev.to/debashish_ghosal/ai-made-viable-cheap-your-customers-still-pay-for-valuable-1gho) | AI agents & workflow automation | 17▲ 4💬 | devto |
 | 37 | [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868) | AI in education & e-learning | 9▲ 9💬 | hackernews |
 | 37 | [I Replaced My Product Hunt Launch Video Budget With an AI Agent](https://dev.to/hoe_shilee_b3aa96e0da49e/i-replaced-my-product-hunt-launch-video-budget-with-an-ai-agent-l2k) | AI agents & workflow automation | 15▲ 2💬 | devto |
@@ -156,19 +156,19 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 - [Agriculture Drone Market to Reach US$ 12.55 Billion by 2034 at 19.26% CAGR as Precision Farming and Smart Crop Manageme…](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0JMeFcwMlp5dkVCcmYzTmVkREpRYVBiR01Xc1JNRzVRS0RSY0lxRjR0QVlKcTlOMTlEdHAwVWUzMVdISHNucHFSVFgybVRxaE96cF9ucV9yeGswbTRaYWNhWlNrVkZjY3plSzlMNTFMQVlXX1JwNjBGZFlpU3dYektsbm5xS29tNzhsVEJNYXktLWRXeml1X0h5NUdfNHFILTNkeld3?oc=5) (2026-12-18)
 
 **E-commerce & creator tooling**
+- [Intralogistics Market Size, Share & Forecast 2036 - FactMR](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNUmMtLTZxY1hCV3dVanRxUFVkYVREeDF2RzdHd2k5VHpnS1g2a2ZzS3BKcmlDbGxXeDNtYm9CVWYwRW8tdzE1UWJqT0F3dU51NEliWU85T2RGbl8wcWd4VQ?oc=5) (2027-01-01)
 - [Content Moderation Solution Market Size, Share & Forecast 2036 - FactMR](https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQ2tQdUFWQ0M1R003emtBWElGbTRIZkVqcG1FRkRYVVEwUlJpN1cwdERhODdUVVdhdUdkeHpObjFrc3lNdVloQmVTTjZCLV9ETHg4bzRjb09yVExZb2RSbkZFbTh3OTJ0NFZ3Z2VtVmp6OGM?oc=5) (2027-01-01)
-- [Rechargeable USB Microphone Market Growth to 2035 Supported by Creator Commerce and Premium Audio Demand - IndexBox](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFNURWRXcG1Ka0pnYXNKWWJaVmJtR2pYTVFaeVFaQ0hrNGlkS2tNd1J2RmFydEx1Tk5jeGxTQnIxNklrUFREY2V5MkoxTzd6ellYelpGaGlTYklSaTlqOWM5UG95akhZTjJFdkRvOURJQmR6ZDU3TkNyYlVnNHZZMTVudTdMdXlvMVJWQzZicEhkTERRZjJNZktFeFcteWM2bVVUZnMyOWt6SXgyN0JjNUJIdjNqQTVPWUpBS1pIa1BLWUowYUtFUnpWTl9nbHM?oc=5) (2026-12-31)
-- [Washable Caulk Gun Market Demand to Advance by 2035 as Home Improvement Projects Support Growth - IndexBox](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcU1CSzViQW1RbDE3aVlPMHBZZzhjWmkzdElzQTlDQy1kNkVWaXVtTTlncWsteTBXSEVuNnVSenE5LUg0UjhNbVc3ZktJVlp2TWsydXVrRjdMbzJOXzZPNU1Nd05HSC1qMWdKWVE3MUFudUNWcjNqQVA3WGFQS1dwZ3ZHQ2doTk5XZ0hlOHdpU1c4QlU4M1VleXEtMmxjZHktVmVVOXhmRXB2RnlMT2hZX3h4Wk1lSHlvX1pIWGM1T0ZVSE0?oc=5) (2026-12-31)
+- [Cornmeal Market Growth to 2035 Supported by Premiumization and Expanding Use in Emerging Markets - IndexBox](https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmpTbklYbnFUeVJVLWJ5MWpSLV9MNnZ6bnhBMHZfTTlycjBnT3AzMGlFVVBfM3c4SlZiM0dySVZJVkFqczhqSmVBUGt2RXNIeldyeEllRTZVTDhrQ3ZkaWcxeW1xM2gzaWZnSG5wUGtfWk0zek9qN1RaazZUanlSei1ZZS12WEEtVzZTeUlLaktzSzRFVEVJRFVJZVVxWkRsSnIxRnhYUTlILWNvbmZJU2FGUUtnN1ZmZWNNUV9BSlZzSkhX?oc=5) (2027-01-01)
 
 ## Source health (last run)
 
 | Source | Signals | Status |
 |---|---|---|
-| producthunt | 41 | ok |
-| rss | 59 | ok |
-| hackernews | 281 | ok |
-| google_news | 53 | ok |
-| devto | 452 | ok |
+| producthunt | 46 | ok |
+| rss | 58 | ok |
+| hackernews | 277 | ok |
+| google_news | 55 | ok |
+| devto | 454 | ok |
 | reddit | 0 | ok |
 
 <details><summary>HTTP stats</summary>
@@ -177,8 +177,8 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
 {
  "dev.to": {
   "requests": 46,
-  "ok": 27,
-  "not_modified": 19,
+  "ok": 26,
+  "not_modified": 20,
   "retries": 0,
   "errors": {}
  },
@@ -190,11 +190,13 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "hnrss.org": {
-  "requests": 2,
-  "ok": 0,
-  "not_modified": 2,
-  "retries": 0,
-  "errors": {}
+  "requests": 4,
+  "ok": 1,
+  "not_modified": 1,
+  "retries": 2,
+  "errors": {
+   "502": 2
+  }
  },
  "medium.com": {
   "requests": 5,
@@ -218,14 +220,14 @@ Scores weigh proven revenue, industry growth (4x-in-5-years target), community t
   "errors": {}
  },
  "www.reddit.com": {
-  "requests": 52,
+  "requests": 56,
   "ok": 0,
   "not_modified": 0,
-  "retries": 38,
+  "retries": 42,
   "errors": {
    "403": 2,
    "404": 3,
-   "429": 47
+   "429": 51
   }
  }
 }

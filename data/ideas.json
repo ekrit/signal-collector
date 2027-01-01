@@ -279,6 +279,34 @@
  {
   "rank": 11,
   "source": "devto",
+  "source_id": "5430720",
+  "title": "Per-Seat Pricing Is Dying: How AI Agents Are Forcing Enterprise SaaS Into Consumption Shock",
+  "url": "https://dev.to/henrikcolborne/per-seat-pricing-is-dying-how-ai-agents-are-forcing-enterprise-saas-into-consumption-shock-j71",
+  "text": "*From Salesforce Flex Credits to Intercom's $0.99 resolution fee, software vendors are rewriting the unit economics of recurring revenue before seat compression hits their multiples.*\n\n---\n\nFor twenty years, the valuation premium attached to enterprise software rested on a simple demographic tailwind: when a customer's business grew, it hired more employees, and every new employee required a seat license.\n\nThat link between human headcount and software revenue produced the cleanest compounding machine in public markets. Marginal serving costs approached zero, gross margins sat comfortably between 78% and 85%, and Net Dollar Retention (NRR) routinely cleared 115% to 130% without a single price increase—driven automatically by customer hiring.\n\nAutonomous AI agents sever that link. When software moves from being a **tool a human logs into** to a **worker that executes the workflow end to end**, per-seat pricing becomes self-defeating. The better the AI product performs, the fewer human licenses the customer needs to renew.\n\nAcross 2025 and 2026, the largest incumbents in customer service, CRM, and IT workflows stopped treating this as a theoretical risk and began rebuilding their pricing architectures in public. The transition is revealing a harder financial truth: **moving from seats to consumption solves seat compression, but introduces variable compute COGS, revenue volatility, and CIO budget resistance that legacy SaaS multiples were never built to price.**\n\n---\n\n## 1. Four Incumbents, Four Competing Post-Seat Pricing Models\n\nThe customer-service and IT workflow categories sit at the front edge of the transition because ticket volume is directly measurable and AI deflection rates are immediately visible to CFOs. Comparing four flagship vendors—Salesforce, Intercom, Zendesk, and ServiceNow—shows that the industry has not converged on one post-seat unit of measure. It has fractured into four distinct monetization models.\n\n| Vendor | Primary AI Unit | Published Pricing Structure (2025–2026) | Base Seat Requirement | Primary Economic Risk |\n| :--- | :--- | :--- | :--- | :--- |\n| **Salesforce (Agentforce)** | Conversations → **Flex Credits** | Launched at $2/conversation; added Flex Credits ($500 per 100k credits; **$0.10/action** at 20 credits, **$0.15/voice action** at 30 credits) plus $125+/user unmetered employee add-ons | Core CRM / Edition bundles (with annual credit pools) | Complex metering; enterprises delay scaling until action burn rates stabilize |\n| **Intercom (Fin)** | **Outcome / Resolution** | **$0.99 per chat/email outcome**; **$1.99 per voice outcome** (explicit confirmation, assumed exit, or completed procedure) | Optional (deployable standalone on top of Zendesk or Salesforce) | Dispute friction over what qualifies as a \"resolved\" ticket; zero revenue on failed runs |\n| **Zendesk (AI Agent)** | **Hybrid Seat + Resolution** | **$1.50/automated resolution** (committed) or **$2.00 PAYG**, on top of base Suite + ~$50/human-agent/mo Advanced AI add-on | Mandatory Zendesk Suite + per-agent AI add-on | Double-dipping pushback from CIOs paying both seat surcharges and resolution overages |\n| **ServiceNow (Now Assist)** | **Tiered Platform + Assists** | Quote-only premium upgrades (Pro Plus / Enterprise Plus) bundling annual pools of execution **\"assists\"** / credits | Mandatory high-tier platform license | Multi-step agent reasoning loops burn credit pools unpredictably, creating renewal friction |\n\nLook closely at Salesforce's mid-2025 pivot. Agentforce initially launched with a headline-friendly **$2 per conversation** price tag. Within months, enterprise buyers pushed back: paying $2 for a simple password reset or internal CRM field update made no sense, while complex multi-step workflows varied wildly in compute cost.\n\nIn May 2025, Salesforce introduced **Flex Credits**—sold in $500 blocks of 100,000 credits, pricing standard agent actions at 20 credits ($0.10) and voice actions at 30 credits ($0.15)—while simultaneously offering per-user bundles with embedded credit pools. That multi-track packaging helped Agentforce and Salesforce's broader AI suite surpass **$1.5 billion in ARR** (growing more than 240% year-over-year), but it also illustrates the core lesson of post-seat SaaS: **pure pay-as-you-go rarely survives enterprise procurement intact.**\n\n---\n\n## 2. The Account-Level Math: Seat Compression Meets Inference COGS\n\nTo see why public software investors reacted so sharply to early signs of enterprise seat contraction—including high-profile disclosures of flattening seat counts across workflow suites—consider the unit economics of a single mid-market customer support account over a 24-month transition.\n\nAssume a software vendor serves a customer running a **100-agent support team** on a traditional **$120/seat/month** enterprise suite ($144,000 ARR) handling **40,000 tickets per month**. At an 82% software gross margin, the vendor earns **$118,080 in annual gross profit** from the account.\n\nNow assume the customer deploys autonomous AI agents that successfully deflect **60% of ticket volume** (24,000 resolutions/month) and reduces human support headcount over two renewal cycles from **100 seats to 45 seats**:\n\n| Scenario (100-Seat Legacy Account → 45 Human Seats + 24,000 AI Resolutions/mo) | Annual Seat Revenue | Annual AI Usage Revenue | Total Account ARR | Est. Gross Margin | Annual Gross Profit | Account NRR |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| **1. Baseline (Pre-AI, 100 seats @ $120/mo)** | $144,000 | $0 | **$144,000** | 82% | **$118,080** | 100% |\n| **2. Pure Seat Vendor (No Usage Capture, 45 seats)** | $64,800 | $0 | **$64,800** | 82% | **$53,136** | **45%** |\n| **3. Seat + Copilot Add-on (45 seats @ $120 + $50 AI)** | $91,800 | $0 | **$91,800** | 72% | **$66,096** | **64%** |\n| **4. Hybrid Outcome Model (45 seats @ $120 + $0.99/res.)** | $64,800 | $285,120 | **$349,920** | 68% | **$237,946** | **243%** |\n| **5. Enterprise Negotiated Hybrid (45 seats + $0.45/res. volume)** | $64,800 | $129,600 | **$194,400** | 65% | **$126,360** | **135%** |\n\nThis table explains the entire bifurcation of enterprise software valuations in five rows:\n\n1. **Pure seat vendors get cut in half (Row 2):** Even if the customer never churns and remains deeply loyal to the platform, headcount efficiency crushes Account NRR to **45%**.\n2. **Flat per-seat \"Copilot\" add-ons do not save the P&L (Row 3):** Charging an extra $50/month per remaining human seat recovers only a fraction of lost licenses—Account ARR still drops 36% while inference COGS pulls gross margins down 10 percentage points.\n3. **List-price outcome pricing looks miraculous on paper—and triggers immediate CIO repricing (Row 4):** At $0.99 per automated resolution across 288,000 annual tickets, the vendor's bill explodes from $144,000 to **$349,920** (+143%). No enterprise CFO approves a 2.4x software spend spike without renegotiating—even if the customer simultaneously saved $2.5M+ in human labor costs.\n4. **Where deals actually clear (Row 5):** Large buyers force committed volume tiers (e.g., $0.35–$0.55 per resolution or prepaid credit pools). The vendor ends up with **+35% higher ARR ($194,400)**—an attractive NRR headline—but because LLM inference, orchestration retries, and human-in-the-loop fallback carry real variable compute cost, gross margin falls from **82% to ~65%**, leaving annual gross profit only **+7% above the legacy baseline** ($126,360 vs. $118,080).\n\nNotice the trap for equity analysts screening purely on top-line ARR: **a 135% NRR consumption transition can mask nearly flat gross profit dollars if inference COGS and volume discounting compress gross margin by 15+ percentage points.**\n\n---\n\n## 3. Why CIOs Hate Pure Consumption—And Why \"Committed Hybrid\" Wins\n\nIf outcome pricing aligns vendor and customer incentives so cleanly in theory, why are Salesforce, ServiceNow, and Zendesk all converging on **hybrid bundles** (minimum platform commitments plus prepaid credit pools) rather than pure metered billing?\n\nThree operational frictions show up in every enterprise renewal negotiation:\n\n- **The \"Runaway Loop\" Budget Fear:** Enterprise IT departments run on fixed annual OpEx budgets approved by the board nine months in advance. An autonomous agent that gets stuck in a multi-step reasoning loop—or experiences a seasonal spike in customer inquiries—can burn through a quarterly Flex Credit or Assist pool in three weeks. CFOs would rather pay a predictable 15% premium for a capped annual tier than explain an unbudgeted $400,000 Q4 software overage.\n- **Attribution Disputes on \"Outcomes\":** In Intercom's model, an outcome can trigger if a user exits the chat without asking another question. Enterprise buyers routinely audit those logs and challenge whether a silent exit meant the customer was satisfied or simply gave up and phoned a different department. Every percentage point of \"false positive\" resolution billing erodes renewal trust.\n- **Sales Compensation & Wall Street RPO Mechanics:** Software sales reps are paid on booked Annual Contract Value (ACV), and public markets value software companies on Remaining Performance Obligations (RPO) and current RPO (cRPO). Pure pay-as-you-go revenue cannot be booked into RPO upfront. By selling **prepaid annual credit commitments** (modeled on Snowflake and Datadog's cloud consumption playbooks), vendors preserve RPO visibility and sales quota mechanics while tying expansion to automated workload volume instead of human headcount.\n\n---\n\n## 4. The New Valuation Split: Gross Profit Durability Over Legacy NRR\n\nAs enterprise software moves through 2026–2027 renewal cycles, the clean separation between \"infrastructure\" and \"application\" multiples is dissolving. Application vendors adopting consumption credits now behave financially like infrastructure clouds—carrying variable compute COGS and usage seasonality—without always owning the underlying data gravity that protects Snowflake or Datadog from churn.\n\nThree disclosures in upcoming earnings transcripts and 10-Q filings will separate durable winners from companies merely disguising seat decay:\n\n1. **Software Gross Margin vs. AI Revenue Mix:** Track whether consolidated gross margin stabilizes above 75% as AI credits scale past 10% of revenue. As inference token costs continue to fall year-over-year, vendors with disciplined prompt routing and smaller fine-tuned models should recover 500–800 bps of gross margin; vendors passing raw frontier-model API calls into flat bundles will see permanent margin dilution.\n2. **Prepaid Credit Utilization (\"Burn Rate\" vs. \"Bookings\"):** A wave of bundled AI credits included inside enterprise renewals can temporarily inflate reported AI ARR even when customers never turn the agents on. Watch for the gap between *contracted AI bookings* and *actual credit consumption*—if customers leave 60% of their Flex Credits or Assists unused at Year 1, Year 2 renewals will reprice sharply downward.\n3. **System-of-Record Defensibility Against Standalone Agents:** Intercom's strategic decision to deploy Fin **standalone on top of Zendesk and Salesforce** exposes the sharpest competitive threat in SaaS. If an independent agent layer can resolve 60% of tickets while writing back to a legacy CRM via API, the incumbent risks being demoted to a low-margin headless database while the agent captures the consumption revenue.\n\nPer-seat pricing is not disappearing overnight—human operators still need governance dashboards, audit trails, and escalation consoles. What is dying is the assumption that **human headcount growth will automatically compound software revenue**. The vendors that survive the next five years will be the ones that transition their customers onto committed workload pricing before their CFOs notice how many empty seats are left on the invoice.\n\n---\n\n*Research Note: Pricing figures reflect published 2025–2026 vendor schedules and corporate disclosures from Salesforce (Agentforce & Flex Credits), Intercom (Fin), Zendesk (AI Agents), and ServiceNow (Now Assist). The 100-seat account transition table is an illustrative analytical model constructed to isolate seat compression and gross-margin sensitivity. Published for independent research purposes only; does not constitute investment advice.*",
+  "author": "henrikcolborne",
+  "created_at": "2027-01-01T09:03:34Z",
+  "engagement": {
+   "points": 0,
+   "comments": 0
+  },
+  "kind": "idea",
+  "mrr_usd": 12000.0,
+  "revenue_evidence": "support team** on a traditional **$120/seat/month** enterprise suite ($144,000 ARR) handling **40,000 tickets per month**.",
+  "revenue_confidence": 0.8,
+  "industries": [
+   "ai_agents"
+  ],
+  "halal_status": "ok",
+  "halal_reasons": [],
+  "score": 54.95,
+  "llm": null,
+  "first_seen": "2027-01-01T19:58:08+00:00",
+  "last_seen": "2027-01-01T19:58:08+00:00",
+  "uid": "e20d113c1421e9cb"
+ },
+ {
+  "rank": 12,
+  "source": "devto",
   "source_id": "5291376",
   "title": "Prepaid Credits: DIY vs. Stripe Billing vs. RevenueCat vs. Lago vs. CreditFerry",
   "url": "https://dev.to/allen_ling_dd8e5912474231/prepaid-credits-diy-vs-stripe-billing-vs-revenuecat-vs-lago-vs-creditferry-4jk1",
@@ -305,7 +333,7 @@
   "uid": "86f749eec2f58645"
  },
  {
-  "rank": 12,
+  "rank": 13,
   "source": "hackernews/thread",
   "source_id": "50293624",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -333,7 +361,7 @@
   "uid": "43d3bce5510f4b7b"
  },
  {
-  "rank": 13,
+  "rank": 14,
   "source": "devto",
   "source_id": "4875630",
   "title": "The 5% MoR Illusion: Exact US LLC + Stripe Breakeven for Non-US SaaS Founders (2026)",
@@ -361,7 +389,7 @@
   "uid": "e7b8a5339abde94f"
  },
  {
-  "rank": 14,
+  "rank": 15,
   "source": "devto",
   "source_id": "5258012",
   "title": "Why Jack Friks Turned Down a $1 Million Buyout for Post Bridge",
@@ -390,7 +418,7 @@
   "uid": "1e3a258df0377bd7"
  },
  {
-  "rank": 15,
+  "rank": 16,
   "source": "devto",
   "source_id": "4904157",
   "title": "How much do AI agent businesses make? Median $13,894/month across 25 verified ones",
@@ -419,7 +447,7 @@
   "uid": "f445303feb73f3ec"
  },
  {
-  "rank": 16,
+  "rank": 17,
   "source": "reddit/r/sweatystartup",
   "source_id": "1x9yse2",
   "title": "28 years old, former Army equipment operator, current business owner. Thinking about starting a small excavation company.",
@@ -444,7 +472,7 @@
   "uid": "da39142383d70f42"
  },
  {
-  "rank": 17,
+  "rank": 18,
   "source": "reddit/r/SaaS",
   "source_id": "1xcne90",
   "title": "The Indie App Builder Canon Events, in Chronological Order:",
@@ -469,7 +497,7 @@
   "uid": "f4c0a9320982cdf4"
  },
  {
-  "rank": 18,
+  "rank": 19,
   "source": "reddit/r/SaaS",
   "source_id": "1wzpmj5",
   "title": "I'm 40, I've been a developer for years, and I still haven't figured out how to make money from my own software. What am I missing?",
@@ -494,7 +522,7 @@
   "uid": "19c0dcde46e43300"
  },
  {
-  "rank": 19,
+  "rank": 20,
   "source": "google_news/idea_0",
   "source_id": "CBMiW0FVX3lxTE1tdEdJOEZjQV9vaFZjbHlKTGpfWEhfYkpoQVFsWlpaeWMtdThSRzFFT3V6QXJvYkxOLXk4STJoZkI5ZnhwRGZnMk0ySnc4V2RIekpUaUdyTHd0UGM",
   "title": "Drop Magic's Loic Berthelot: A TikTok UGC Farm Took Software Sales From $40K to $150K a Month - BigGo Finance",
@@ -520,7 +548,7 @@
   "uid": "ca5b82d15cf9478c"
  },
  {
-  "rank": 20,
+  "rank": 21,
   "source": "reddit/r/SaaS",
   "source_id": "1x2f4zk",
   "title": "We spent €3,000 on UGC creators, got 500,000 views, and acquired ONE paying customer",
@@ -546,7 +574,7 @@
   "uid": "15dc30dadddb9b21"
  },
  {
-  "rank": 21,
+  "rank": 22,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/7957a0def699",
   "title": "I Analyzed 228+ Solo-Founder Apps Making $10K to $500K/mo MRR.",
@@ -569,7 +597,7 @@
   "uid": "4d5b2b054be00439"
  },
  {
-  "rank": 22,
+  "rank": 23,
   "source": "reddit/r/SaaS",
   "source_id": "1xr1l28",
   "title": "My story reaching $18.2K MRR with Glitter AI (a Scribe alternative)",
@@ -592,7 +620,7 @@
   "uid": "ef2d4c72e9aa1bf5"
  },
  {
-  "rank": 23,
+  "rank": 24,
   "source": "devto",
   "source_id": "5389613",
   "title": "Lemon Squeezy Shutting Down in 2027: Exact Fee Math Comparing Paddle, Creem, Stripe Tax & Polar ($500–$100k MRR)",
@@ -614,11 +642,11 @@
   "score": 45.0,
   "llm": null,
   "first_seen": "2026-12-28T06:49:24+00:00",
-  "last_seen": "2027-01-01T07:04:42+00:00",
+  "last_seen": "2027-01-01T19:58:08+00:00",
   "uid": "c9f231fc7d57663c"
  },
  {
-  "rank": 24,
+  "rank": 25,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xmwe5n",
   "title": "quitting with 250k of debt and sold for $8 million",
@@ -643,7 +671,7 @@
   "uid": "39055c87a6b4ee8c"
  },
  {
-  "rank": 25,
+  "rank": 26,
   "source": "reddit/r/SaaS",
   "source_id": "1wyfoqp",
   "title": "$1.6M ARR, 370 B2B customers, almost half pay late. Looking for advice on finding a mentor or coach.",
@@ -666,7 +694,7 @@
   "uid": "d1909365a05ef6ef"
  },
  {
-  "rank": 26,
+  "rank": 27,
   "source": "reddit/r/Entrepreneur",
   "source_id": "1wyfq2m",
   "title": "12 years running a B2B company in the Caribbean, ~$1.6M ARR, and I've never had a mentor. How did you find yours?",
@@ -689,7 +717,7 @@
   "uid": "aadadb76ef91cb82"
  },
  {
-  "rank": 27,
+  "rank": 28,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/0fc560f4d1e6",
   "title": "How I Built a $1.2M ARR SaaS Business Without Raising Funding",
@@ -712,7 +740,7 @@
   "uid": "e169657367a4d024"
  },
  {
-  "rank": 28,
+  "rank": 29,
   "source": "hackernews/comment",
   "source_id": "50787215",
   "title": "Comment on: OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -738,7 +766,7 @@
   "uid": "e16ef57f3781fdb6"
  },
  {
-  "rank": 29,
+  "rank": 30,
   "source": "devto",
   "source_id": "5087546",
   "title": "The Brutal Math of Mobile App Monetization: Where Your First $10,000 Actually Goes",
@@ -766,7 +794,7 @@
   "uid": "b5494daa1bb44a05"
  },
  {
-  "rank": 30,
+  "rank": 31,
   "source": "hackernews",
   "source_id": "50293829",
   "title": "My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -792,7 +820,7 @@
   "uid": "7fe8510cee3ca6f7"
  },
  {
-  "rank": 31,
+  "rank": 32,
   "source": "reddit/r/SaaS",
   "source_id": "1wyqlev",
   "title": "Founders: what term do you actually search when you need help getting early distribution?",
@@ -817,7 +845,7 @@
   "uid": "d5f9264797821da5"
  },
  {
-  "rank": 32,
+  "rank": 33,
   "source": "devto",
   "source_id": "5377872",
   "title": "Lemon Squeezy 2027 Shutdown: Order CSV Exports Miss License Keys — Migrate to Paddle or Dodo Without Breaking Customers",
@@ -841,11 +869,11 @@
   "score": 40.38,
   "llm": null,
   "first_seen": "2026-12-26T21:58:30+00:00",
-  "last_seen": "2027-01-01T07:04:42+00:00",
+  "last_seen": "2027-01-01T19:58:08+00:00",
   "uid": "f961b7719f049a55"
  },
  {
-  "rank": 33,
+  "rank": 34,
   "source": "reddit/r/microsaas",
   "source_id": "1x7furi",
   "title": "Looking to feature founders on my youtube channel",
@@ -870,7 +898,7 @@
   "uid": "2fee8a343cd01a42"
  },
  {
-  "rank": 34,
+  "rank": 35,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xomm3l",
   "title": "Audited a client’s ads expecting a targeting problem. Found something much simpler.",
@@ -895,7 +923,7 @@
   "uid": "a5d9d46596ab0eb0"
  },
  {
-  "rank": 35,
+  "rank": 36,
   "source": "reddit/r/SaaS",
   "source_id": "1x97sm5",
   "title": "Rented someone else SaaS and scaled to $3.9k MRR 😅",
@@ -920,7 +948,7 @@
   "uid": "aeb9d96eb36e6cf8"
  },
  {
-  "rank": 36,
+  "rank": 37,
   "source": "hackernews/comment",
   "source_id": "50293830",
   "title": "Comment on: My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot",
@@ -946,7 +974,7 @@
   "uid": "c70753256afc6010"
  },
  {
-  "rank": 37,
+  "rank": 38,
   "source": "reddit/r/SaaS",
   "source_id": "1xb4gj8",
   "title": "Why is payment recovery so hard and what other Saas companies do about failed charges?",
@@ -969,7 +997,7 @@
   "uid": "a5fe7f76dc334988"
  },
  {
-  "rank": 38,
+  "rank": 39,
   "source": "devto",
   "source_id": "5013789",
   "title": "From sketch to launch as a solo builder: 8 notes on journey maps, PWA packaging, free SEO tools and AI product revenue",
@@ -995,7 +1023,7 @@
   "uid": "3b51c17ebdb93007"
  },
  {
-  "rank": 39,
+  "rank": 40,
   "source": "devto",
   "source_id": "5023971",
   "title": "The $42,000 API Disaster That Built a $130K MRR Empire: The Story of Tony Dinh and TypingMind",
@@ -1021,7 +1049,7 @@
   "uid": "91afffecf3126b7f"
  },
  {
-  "rank": 40,
+  "rank": 41,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/09cd81d71336",
   "title": "I Hit $27,400 MRR by Ignoring Standard Startup Advice. Here Is What I Did Instead.",
@@ -1044,7 +1072,7 @@
   "uid": "c65c4bb99f94447f"
  },
  {
-  "rank": 41,
+  "rank": 42,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/a3b4cbeb5994",
   "title": "B2B Marketing Budgets at $1M–$30M ARR: What the Benchmarks Get Wrong",
@@ -1067,7 +1095,7 @@
   "uid": "da558ee8d11b48e8"
  },
  {
-  "rank": 42,
+  "rank": 43,
   "source": "google_news/idea_1",
   "source_id": "CBMiX0FVX3lxTE5RMkwwX0JsSXZNVkFOcWJaS0JEaTNyYkluYWZOczR0NGlieHFtUkFwa2ZzZWh1ZE1sTWVTQkVuREZPWWNST1N6bnpORXBNU3pwZzBPS2FQZWpTakxIVVVn",
   "title": "I Started This Business In College. It's About To Hit $5M ARR｜Starter Story - finance.biggo.com",
@@ -1086,11 +1114,11 @@
   "score": 36.0,
   "llm": null,
   "first_seen": "2026-12-27T22:24:04+00:00",
-  "last_seen": "2027-01-01T07:04:42+00:00",
+  "last_seen": "2027-01-01T19:58:08+00:00",
   "uid": "ab4c11c124d91f9c"
  },
  {
-  "rank": 43,
+  "rank": 44,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xavtx9",
   "title": "I turned my biggest frustration with Squarespace into a $400K ARR SaaS. Here’s how.",
@@ -1113,7 +1141,7 @@
   "uid": "6a372a89830c2d39"
  },
  {
-  "rank": 44,
+  "rank": 45,
   "source": "devto",
   "source_id": "4876037",
   "title": "Firstbase vs Stripe Atlas vs Doola (2026): True 3-Year US LLC, Registered Agent & IRS Form 5472 Cost for Non-US Founders",
@@ -1143,7 +1171,7 @@
   "uid": "c16ec379ad69fea7"
  },
  {
-  "rank": 45,
+  "rank": 46,
   "source": "reddit/r/microsaas",
   "source_id": "1x1fqnj",
   "title": "I’m pouring my heart and soul into this project… subscriptions are trickling in, but I’ve got ADHD and I’m not going down without a fight, haha.",
@@ -1166,7 +1194,7 @@
   "uid": "2c8edf751e2adcca"
  },
  {
-  "rank": 46,
+  "rank": 47,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3dndd",
   "title": "Four months from launch to exit. This is the new world of business.",
@@ -1189,7 +1217,7 @@
   "uid": "97e07dd067ecda2f"
  },
  {
-  "rank": 47,
+  "rank": 48,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/b7db8aae4627",
   "title": "The Flight Sim That Hit $1 Million ARR in 17 Days. Then the Revenue Line Went to Zero.",
@@ -1212,7 +1240,7 @@
   "uid": "1c546cffb94f0dbb"
  },
  {
-  "rank": 48,
+  "rank": 49,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/e19adae1324b",
   "title": "The $1 Million ARR Business Growth Playbook by Dominik Rapacki",
@@ -1235,7 +1263,7 @@
   "uid": "de96c8e44c74f2de"
  },
  {
-  "rank": 49,
+  "rank": 50,
   "source": "reddit/r/SaaS",
   "source_id": "1x4310s",
   "title": "paid $99 for an SEO tool making $20k MRR (I got scammed..)",
@@ -1258,7 +1286,7 @@
   "uid": "6fda2f3d36e8a321"
  },
  {
-  "rank": 50,
+  "rank": 51,
   "source": "reddit/r/SaaS",
   "source_id": "1xgw4ib",
   "title": "Senja took 6 months to reach $1k MRR and 28 months to reach $50k. I'm building in the same space, so I studied how",
@@ -1281,7 +1309,7 @@
   "uid": "32135262536794e0"
  },
  {
-  "rank": 51,
+  "rank": 52,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/8875c5794444",
   "title": "8 Months at $0, Then $50K MRR: How Jon Yongfook’s Image API Bannerbear Found Its Pattern",
@@ -1304,7 +1332,7 @@
   "uid": "f75b4b25f078922a"
  },
  {
-  "rank": 52,
+  "rank": 53,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/9f6f5af033df",
   "title": "She Failed 11 Times and Fired 10 People. Then a Free, Open-Source Tool Hit $45K MRR",
@@ -1327,7 +1355,7 @@
   "uid": "e97a7ad3adaea867"
  },
  {
-  "rank": 53,
+  "rank": 54,
   "source": "devto",
   "source_id": "5356004",
   "title": "I built 14 free financial & AI API cost calculators with just 6.3 kB of JS",
@@ -1358,7 +1386,7 @@
   "uid": "647a9e77cedd8387"
  },
  {
-  "rank": 54,
+  "rank": 55,
   "source": "reddit/r/SaaS",
   "source_id": "1xm717z",
   "title": "Halving cancellations = doubling signups. Same MRR.",
@@ -1381,7 +1409,7 @@
   "uid": "81c8ac18d021c311"
  },
  {
-  "rank": 55,
+  "rank": 56,
   "source": "reddit/r/SaaS",
   "source_id": "1xaunb0",
   "title": "I checked 46 AI startups with \"verified\" revenue. The top 2 haven't updated their numbers in month",
@@ -1404,7 +1432,7 @@
   "uid": "82ac292c1b9e7ce9"
  },
  {
-  "rank": 56,
+  "rank": 57,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x50la2",
   "title": "I productized my old agency and got backed by Y Combinator. Here's 5 things I learnt along the way:",
@@ -1427,7 +1455,7 @@
   "uid": "8dc77651de734391"
  },
  {
-  "rank": 57,
+  "rank": 58,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xdjnlc",
   "title": "Entrepreneurs, for the love of god, stop contributing to AI slop. Here's what we do instead at a $200K ARR business:",
@@ -1450,7 +1478,7 @@
   "uid": "100f52a299ebe8d0"
  },
  {
-  "rank": 58,
+  "rank": 59,
   "source": "reddit/r/microsaas",
   "source_id": "1xl8gru",
   "title": "i talked about my microsaas on reddit for a year. here's how it got us to $200K ARR",
@@ -1473,7 +1501,7 @@
   "uid": "27cae60be63f5a20"
  },
  {
-  "rank": 59,
+  "rank": 60,
   "source": "reddit/r/SaaS",
   "source_id": "1xajfa0",
   "title": "Why does our infrastructure keep breaking, and should a startup just outsource it?",
@@ -1496,7 +1524,7 @@
   "uid": "e3c0669b9dfe86c7"
  },
  {
-  "rank": 60,
+  "rank": 61,
   "source": "reddit/r/startups",
   "source_id": "1xf5mwo",
   "title": "Advice Starting Business for High Income Earners (I will not promote)",
@@ -1519,7 +1547,7 @@
   "uid": "43dbcb2d185285ac"
  },
  {
-  "rank": 61,
+  "rank": 62,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/7b598e0a4866",
   "title": "He Wrote Zero Lines of Code and Sold It by Hand All Summer. Then It Hit $27K MRR",
@@ -1542,7 +1570,7 @@
   "uid": "129b2ca04186efd1"
  },
  {
-  "rank": 62,
+  "rank": 63,
   "source": "devto",
   "source_id": "5214222",
   "title": "HubSpot Total Cost of Ownership (2026): Onboarding, Contact Tiers & Renewal Audit",
@@ -1570,7 +1598,7 @@
   "uid": "3bfccd0a4a6a691e"
  },
  {
-  "rank": 63,
+  "rank": 64,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/b09df1a413be",
   "title": "Five Products, $0 in 2.5 Years. He Posted the Failures, Got 200K Views, and Hit $23K a Month",
@@ -1593,7 +1621,7 @@
   "uid": "a9c3b131d2e493df"
  },
  {
-  "rank": 64,
+  "rank": 65,
   "source": "reddit/r/SaaS",
   "source_id": "1x1d8by",
   "title": "how many years did it take you before saas actually paid your bills?",
@@ -1616,7 +1644,7 @@
   "uid": "5bcdb27de01ac8d1"
  },
  {
-  "rank": 65,
+  "rank": 66,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xfb8n0",
   "title": "using my own product to scale my product ($120k now btw) is the most meta feedback loop ever",
@@ -1639,7 +1667,7 @@
   "uid": "305ff582cfbf2ddb"
  },
  {
-  "rank": 66,
+  "rank": 67,
   "source": "reddit/r/SaaS",
   "source_id": "1x1kv73",
   "title": "It took us 7 months to reach $1K MRR on Stripe. Here's what actually happened.",
@@ -1664,7 +1692,7 @@
   "uid": "4384632d3989beae"
  },
  {
-  "rank": 67,
+  "rank": 68,
   "source": "reddit/r/microsaas",
   "source_id": "1x3v6h7",
   "title": "We were so focused on growing our SaaS internationally that we almost overlooked the customers in our own country.",
@@ -1689,7 +1717,7 @@
   "uid": "cbe9ecfc0ee23897"
  },
  {
-  "rank": 68,
+  "rank": 69,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x58c6l",
   "title": "We finally figured out how to get customers for our SaaS. Now we have a different problem.",
@@ -1714,7 +1742,7 @@
   "uid": "31469b887e85b4c2"
  },
  {
-  "rank": 69,
+  "rank": 70,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/1b90c84f7dec",
   "title": "Solo Founder. Zero Ads. Zero Employees. $20,400 MRR. Here Is Exactly How.",
@@ -1737,7 +1765,7 @@
   "uid": "9bb5d91d5b3143af"
  },
  {
-  "rank": 70,
+  "rank": 71,
   "source": "devto",
   "source_id": "5159852",
   "title": "2.9% Stripe = 7.21% Global SaaS? Effective Fee Audit Across Payment Gateways & MoRs",
@@ -1767,7 +1795,7 @@
   "uid": "78aa714b859960f6"
  },
  {
-  "rank": 71,
+  "rank": 72,
   "source": "reddit/r/microsaas",
   "source_id": "1xbcsd4",
   "title": "I stopped building AI apps and started doing Reddit marketing by hand. $17k MRR, two YC clients and a $1B enterprise.",
@@ -1790,7 +1818,7 @@
   "uid": "964e4ca93ab0cffc"
  },
  {
-  "rank": 72,
+  "rank": 73,
   "source": "devto",
   "source_id": "5127964",
   "title": "From Agency Burnout and One Year of Savings to $15K MRR: How Daniel Nguyen Built BoltAI",
@@ -1816,7 +1844,7 @@
   "uid": "5065fa908d52015a"
  },
  {
-  "rank": 73,
+  "rank": 74,
   "source": "reddit/r/SaaS",
   "source_id": "1xkz59g",
   "title": "quick game if you run a SaaS",
@@ -1839,7 +1867,7 @@
   "uid": "bf1bd61b95622fb4"
  },
  {
-  "rank": 74,
+  "rank": 75,
   "source": "devto",
   "source_id": "5076274",
   "title": "App Store & RevenueCat Fees: 15% vs 30% Tiers (The True Net Margin Guide)",
@@ -1867,7 +1895,7 @@
   "uid": "0c1fa248ee62294d"
  },
  {
-  "rank": 75,
+  "rank": 76,
   "source": "reddit/r/alphaandbetausers",
   "source_id": "1xhunnt",
   "title": "4 months ago, I posted my instagram post builder app in here with 57 downloads and like 5 subs. Here is what has changed since.",
@@ -1890,7 +1918,7 @@
   "uid": "b8c418ea30e8f80c"
  },
  {
-  "rank": 76,
+  "rank": 77,
   "source": "devto",
   "source_id": "5106954",
   "title": "What Stripe, Polar and Sendclap each take from a $5 tip and a $50 sale",
@@ -1921,7 +1949,7 @@
   "uid": "bd790620af4cad2d"
  },
  {
-  "rank": 77,
+  "rank": 78,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xbtpt8",
   "title": "I thought I had a $799/month SaaS business figured out. Then 3 potential customers told me they wouldn't pay for it.",
@@ -1944,7 +1972,7 @@
   "uid": "92614843dde9ba11"
  },
  {
-  "rank": 78,
+  "rank": 79,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/d78bb1e48665",
   "title": "The Unseen Infrastructure: How Solo Founders Are Quietly Earning $23,000 to $100,000 a Month…",
@@ -1967,7 +1995,7 @@
   "uid": "02eb80a4bb5f17ad"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "source": "devto",
   "source_id": "5196755",
   "title": "What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026)",
@@ -1993,7 +2021,7 @@
   "uid": "09b3ac0de01fdbc9"
  },
  {
-  "rank": 80,
+  "rank": 81,
   "source": "reddit/r/SaaS",
   "source_id": "1xm6xx9",
   "title": "[USA-CO][TECH] Bootstrapped dealership software with paying customers seeking sales & marketing cofounder (buy-in, up to 30%)",
@@ -2016,7 +2044,7 @@
   "uid": "d0ef160ad332f1ab"
  },
  {
-  "rank": 81,
+  "rank": 82,
   "source": "reddit/r/SaaS",
   "source_id": "1wvryxj",
   "title": "$3K5 MRR in 1 month how would you scale this to $100K MRR?",
@@ -2043,7 +2071,7 @@
   "uid": "e96bd6d1e279aa0e"
  },
  {
-  "rank": 82,
+  "rank": 83,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgq2w",
   "title": "Dumber Ideas Get Better Reach",
@@ -2066,7 +2094,7 @@
   "uid": "60f816b083d185bd"
  },
  {
-  "rank": 83,
+  "rank": 84,
   "source": "reddit/r/SaaS",
   "source_id": "1xgywvf",
   "title": "Day 196 of $10k MRR building Journey",
@@ -2089,7 +2117,7 @@
   "uid": "60e43e0f02471b8e"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "source": "reddit/r/SaaS",
   "source_id": "1xstvay",
   "title": "Day 205 of $10k MRR journey",
@@ -2112,7 +2140,7 @@
   "uid": "3869ccc4a07cd9ab"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/ede8acdd7d68",
   "title": "Two Jobless Founders Built It in 3 Days.",
@@ -2135,7 +2163,7 @@
   "uid": "4e5137e9492029b6"
  },
  {
-  "rank": 86,
+  "rank": 87,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/bbbc54fdb583",
   "title": "At $10,000 MRR, Staying on a Merchant of Record Quietly Costs You $2,300+ a Year",
@@ -2158,7 +2186,7 @@
   "uid": "d48343c71e4507e1"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "source": "reddit/r/SaaS",
   "source_id": "1x2ytlu",
   "title": "Day 60 Building in Public: $2K in Sales, $24K ARR, and Chasing $5K MRR",
@@ -2181,7 +2209,7 @@
   "uid": "87d6c40ee5a0d407"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "source": "reddit/r/SaaS",
   "source_id": "1xbst67",
   "title": "When did you move beyond Stripe for usage based SaaS billing?",
@@ -2204,7 +2232,7 @@
   "uid": "7f4c3587b8f2df37"
  },
  {
-  "rank": 89,
+  "rank": 90,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTFBMMkkwMDFWbXVwZjVRSWZteG5nVEZ6dFJEZnlNYXpRODhEN19wdlRJSzdHUmh0RW9LS1lXbHhMV0ZWNDc5VU9oUnRXQlRPUXBnbFBKWVZXQUtaaFdEd2RR",
   "title": "This app is making $2,000 PER DAY｜Starter Story - finance.biggo.com",
@@ -2227,7 +2255,7 @@
   "uid": "906e0e7c45fe4249"
  },
  {
-  "rank": 90,
+  "rank": 91,
   "source": "rss/medium_bootstrapping",
   "source_id": "https://medium.com/p/4b88c9961a16",
   "title": "FeedbackPanda Hit $55,000 a Month With No Employees. Its Founders Call That a Mistake",
@@ -2250,7 +2278,7 @@
   "uid": "72e209204862d6cf"
  },
  {
-  "rank": 91,
+  "rank": 92,
   "source": "reddit/r/SaaS",
   "source_id": "1xgu4pq",
   "title": "What payment data from 24 small products taught me about pricing: credits, one-time sales, lifetime deals and decay",
@@ -2273,7 +2301,7 @@
   "uid": "6130e52ee253a318"
  },
  {
-  "rank": 92,
+  "rank": 93,
   "source": "reddit/r/SaaS",
   "source_id": "1xn5avl",
   "title": "944 signups. 9 paid users. $89.91 in revenue. I’ve never worked harder for ninety bucks in my life, and I’ve never been prouder.",
@@ -2296,7 +2324,7 @@
   "uid": "1a8560060617023c"
  },
  {
-  "rank": 93,
+  "rank": 94,
   "source": "reddit/r/SaaS",
   "source_id": "1x7bh9i",
   "title": "My side project is making more than my 9-5",
@@ -2319,7 +2347,7 @@
   "uid": "36be12bc82761ba0"
  },
  {
-  "rank": 94,
+  "rank": 95,
   "source": "reddit/r/SideProject",
   "source_id": "1x9h1yz",
   "title": "My side project outgrew my 9-5 salary",
@@ -2342,7 +2370,7 @@
   "uid": "71a93d238e3d6175"
  },
  {
-  "rank": 95,
+  "rank": 96,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1x3vko7",
   "title": "My solo iOS app made $7.6k in the last 28 days. I chose to build the hard parts myself.",
@@ -2365,7 +2393,7 @@
   "uid": "846c975f08e8cc96"
  },
  {
-  "rank": 96,
+  "rank": 97,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xklobj",
   "title": "I just generated $3700 MRR in 17 days with my new SaaS. Here's my strategy",
@@ -2388,7 +2416,7 @@
   "uid": "5bb52c95c8d63f68"
  },
  {
-  "rank": 97,
+  "rank": 98,
   "source": "google_news/idea_2",
   "source_id": "CBMiX0FVX3lxTE1KWjMtNVFUc0VsLV9GV1gwbmZJcl91TmJSal9seWR4bllsdXp0Rzlyckp2RzRNWnY5Y0kyTUNic3R0V1FwQXVacV9TbG9wUnJRVjdkSkI5T3I3MW03T3Zz",
   "title": "My First SaaS Project Just Hit $11K/Month｜Starter Story - finance.biggo.com",
@@ -2411,7 +2439,7 @@
   "uid": "236b709e17095ac8"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "source": "reddit/r/SaaS",
   "source_id": "1wz4u1r",
   "title": "how i got my first software to €3k mrr with zero ad spend",
@@ -2434,7 +2462,7 @@
   "uid": "50baa5d844b4b308"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "source": "reddit/r/SaaS",
   "source_id": "1wzakqc",
   "title": "My first AI-built app just got its first organic customer",
@@ -2457,7 +2485,7 @@
   "uid": "2656f7c2e34dcb2d"
  },
  {
-  "rank": 100,
+  "rank": 101,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/a7da104babb1",
   "title": "Why Borrowing a Friend’s Stripe Account Breaks at $3k MRR (And the Clean US LLC Alternative)",
@@ -2480,7 +2508,7 @@
   "uid": "b86f99cfb85f3d24"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "source": "hackernews/comment",
   "source_id": "50572799",
   "title": "Comment on: UK government forced to admit it issued Apple a secret encryption order",
@@ -2506,7 +2534,7 @@
   "uid": "56d39902e3e7ce96"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf6g7v",
   "title": "I recently launched my 8th product and scaled to $8000 purely organic. Here's the playbook.",
@@ -2529,7 +2557,7 @@
   "uid": "138ff969b020b3be"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "source": "devto",
   "source_id": "5197144",
   "title": "Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.",
@@ -2555,7 +2583,7 @@
   "uid": "28c83161a856e7d9"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "source": "reddit/r/microsaas",
   "source_id": "1wqr1cy",
   "title": "an ai website builder made my one-person SaaS look like a real company, and churn talk changed",
@@ -2578,7 +2606,7 @@
   "uid": "d7d7b9cb1f6fa4ed"
  },
  {
-  "rank": 105,
+  "rank": 106,
   "source": "hackernews/comment",
   "source_id": "50421607",
   "title": "Comment on: Ask HN: What are you working on? (November 2026)",
@@ -2604,7 +2632,7 @@
   "uid": "40570aef3dc7df37"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "source": "devto",
   "source_id": "5273472",
   "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
@@ -2630,7 +2658,7 @@
   "uid": "ac353f9040a0682b"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "source": "reddit/r/SaaS",
   "source_id": "1x1l0e7",
   "title": "I worked hard for this, so I'm posting it here T_T (Motivation, zero Promotion)",
@@ -2653,7 +2681,7 @@
   "uid": "f8adb30ec01dc6a4"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "source": "reddit/r/SaaS",
   "source_id": "1x66iwp",
   "title": "A failed launch took me from €0 to €16,000 total (No Promotion)",
@@ -2676,7 +2704,7 @@
   "uid": "ea4e86c3ae035657"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "source": "reddit/r/SaaS",
   "source_id": "1xfgrcp",
   "title": "I thought I was making $2K MRR. The actual number was closer to $1.4K",
@@ -2699,7 +2727,7 @@
   "uid": "0bfb36656ddfeb81"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "source": "reddit/r/SaaS",
   "source_id": "1xje03l",
   "title": "How do you deal with aggressive/malicious competition?",
@@ -2722,7 +2750,7 @@
   "uid": "66eb015a75f28bef"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/6cb2300b7541",
   "title": "Stripe’s Quiet 0.7% Billing Fee: How It Changes the US LLC vs. Paddle Math at $3k MRR",
@@ -2745,7 +2773,7 @@
   "uid": "f5e6663dca28fe0e"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "source": "reddit/r/microsaas",
   "source_id": "1x8z75b",
   "title": "Bootstrapped AI SaaS doing ~$10.7K/month in revenue - exploring an exit",
@@ -2768,7 +2796,7 @@
   "uid": "0529e7594e0e6c94"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xf5jvv",
   "title": "Been doing this since I was 19, now trying to figure out how to find the right long-term fit, how’d you approach that?",
@@ -2791,7 +2819,7 @@
   "uid": "4f844cf7c91045cc"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "source": "reddit/r/smallbusiness",
   "source_id": "1xobrto",
   "title": "Is it possible to sell an online clothing brand that’s doing over $10,000 a month",
@@ -2814,7 +2842,7 @@
   "uid": "72f88d81e036cc8a"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/93669876f9ea",
   "title": "How a Solo Founder Reached $10K MRR — And What You Can Learn From His Journey",
@@ -2837,7 +2865,7 @@
   "uid": "3ab4825af67feb1d"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/8cd51d6ba96d",
   "title": "A 30-Second Video Tested Demand. A Broken Launch Hit $10K a Month in 10 Days.",
@@ -2860,7 +2888,7 @@
   "uid": "ca914efc2002d606"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/372afb0afbdc",
   "title": "One Google Sheets Wrapper Made $10,000 a Month. Another Made $23 Total.",
@@ -2883,7 +2911,7 @@
   "uid": "5dd5f5862c8144fd"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/1803cb9d611b",
   "title": "Zero Employees, AI Agents as the Team. His Payments Tool Hit $9.5K MRR in Two Months",
@@ -2906,7 +2934,7 @@
   "uid": "3f57234771cf8e37"
  },
  {
-  "rank": 119,
+  "rank": 120,
   "source": "reddit/r/SaaS",
   "source_id": "1wwzue4",
   "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do",
@@ -2929,7 +2957,7 @@
   "uid": "702d68052b74f4b4"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "source": "reddit/r/SaaS",
   "source_id": "1x7lvaz",
   "title": "My SaaS just crossed $1.5k mrr and i just cant believe it",
@@ -2952,7 +2980,7 @@
   "uid": "5b533b21e4013bcd"
  },
  {
-  "rank": 121,
+  "rank": 122,
   "source": "devto",
   "source_id": "5251658",
   "title": "At $9 a month, $10,000 of MRR is 1,111 customers",
@@ -2978,7 +3006,7 @@
   "uid": "d5a1ede0b1194758"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "source": "reddit/r/SideProject",
   "source_id": "1xase0i",
   "title": "I made a pizzeria its own ordering app so regulars stop paying DoorDash 30%. First paying customer is live",
@@ -3001,7 +3029,7 @@
   "uid": "8e8171f07db7e4c7"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "source": "reddit/r/SaaS",
   "source_id": "1wy4wbu",
   "title": "Too good to be true? 13k installs, 4.7 stars, ~€22k revenue. All in I'm still in the minus",
@@ -3024,7 +3052,7 @@
   "uid": "459947a9ecb91e05"
  },
  {
-  "rank": 124,
+  "rank": 125,
   "source": "reddit/r/microsaas",
   "source_id": "1x6bz8w",
   "title": "7 pricing mistakes that quietly cap a micro-SaaS at $2k MRR",
@@ -3047,7 +3075,7 @@
   "uid": "0f2a1714ca916651"
  },
  {
-  "rank": 125,
+  "rank": 126,
   "source": "devto",
   "source_id": "5320862",
   "title": "The 10-Step Subscription Audit for Freelancers (2026–2027): Cut $227 a Month with One 2-Page Checklist",
@@ -3073,7 +3101,7 @@
   "uid": "e59362d1354a29e8"
  },
  {
-  "rank": 126,
+  "rank": 127,
   "source": "reddit/r/indiehackers",
   "source_id": "1xaw9cq",
   "title": "How I grew from 0 to 13k followers on X in 200 days (almost all replies)",
@@ -3096,7 +3124,7 @@
   "uid": "664be230cba47e75"
  },
  {
-  "rank": 127,
+  "rank": 128,
   "source": "reddit/r/EntrepreneurRideAlong",
   "source_id": "1xja70v",
   "title": "My offline transcription app made 6.8k USD in the last 28 days. It just passed 300 active subscriptions.",
@@ -3119,7 +3147,7 @@
   "uid": "06ca78eb33c6d0b8"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "source": "reddit/r/indiehackers",
   "source_id": "1vxwc77",
   "title": "My study mobile app got to $1k , this is what took us there",
@@ -3142,7 +3170,7 @@
   "uid": "243ec22d4d1aba39"
  },
  {
-  "rank": 129,
+  "rank": 130,
   "source": "reddit/r/SaaS",
   "source_id": "1x7irze",
   "title": "I vibe-coded my ass and now doing 1K MRR",
@@ -3165,7 +3193,7 @@
   "uid": "a566898e7af52dc7"
  },
  {
-  "rank": 130,
+  "rank": 131,
   "source": "reddit/r/microsaas",
   "source_id": "1xlapan",
   "title": "Made $68 from my SaaS projects in October. Small win, but it feels good!",
@@ -3188,7 +3216,7 @@
   "uid": "70571853da859715"
  },
  {
-  "rank": 131,
+  "rank": 132,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/df7b40d14445",
   "title": "I Analyzed 200 SaaS Businesses With Atleast $1k MRR. SaaS Seems to Be Dying",
@@ -3211,7 +3239,7 @@
   "uid": "4166ab1bb8c9f9be"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "source": "rss/medium_micro_saas",
   "source_id": "https://medium.com/p/e9fab960fd27",
   "title": "The “Boring Directory” Model: How a Simple Micro-Asset Generates $4,500/Month",
@@ -3234,7 +3262,7 @@
   "uid": "97f9014c603fadbb"
  },
  {
-  "rank": 133,
+  "rank": 134,
   "source": "hackernews/comment",
   "source_id": "50169017",
   "title": "Comment on: Facebook now charging to post more than 2 links a month",
@@ -3260,7 +3288,7 @@
   "uid": "d5ae04bec44b4200"
  },
  {
-  "rank": 134,
+  "rank": 135,
   "source": "reddit/r/SaaS",
   "source_id": "1wxo6uh",
   "title": "Failing badly at marketing, looking for advice",
@@ -3283,7 +3311,7 @@
   "uid": "9ef8bd22597ff240"
  },
  {
-  "rank": 135,
+  "rank": 136,
   "source": "reddit/r/SaaS",
   "source_id": "1xenqz6",
   "title": "Why is every \"$10k MRR in 30 days\" thread written by someone selling a course?",
@@ -3306,7 +3334,7 @@
   "uid": "31efc38746053407"
  },
  {
-  "rank": 136,
+  "rank": 137,
   "source": "reddit/r/SaaS",
   "source_id": "1xgeice",
   "title": "I read 6 of the biggest r/SaaS threads from the last month. Here’s what people agree on and where they split",
@@ -3329,7 +3357,7 @@
   "uid": "18252de863f72992"
  },
  {
-  "rank": 137,
+  "rank": 138,
   "source": "reddit/r/indiehackers",
   "source_id": "1w5k4oy",
   "title": "4 months in: 43 paying users, $1,247 MRR. Here's what actually worked.",
@@ -3352,7 +3380,7 @@
   "uid": "b8f4e13cc9666a81"
  },
  {
-  "rank": 138,
+  "rank": 139,
   "source": "devto",
   "source_id": "5258333",
   "title": "One person, part-time: Healthchecks.io at $14,043 a month",
@@ -3378,7 +3406,7 @@
   "uid": "daf9556cb87c89d4"
  },
  {
-  "rank": 139,
+  "rank": 140,
   "source": "devto",
   "source_id": "5192755",
   "title": "Sustainable Startup Sales for SaaS Ventures: Building Long Term Growth",
@@ -3404,7 +3432,7 @@
   "uid": "ba0709b288d1f71d"
  },
  {
-  "rank": 140,
+  "rank": 141,
   "source": "reddit/r/SaaS",
   "source_id": "1x22a0a",
   "title": "Any bootstrapped SaaS out there need an fractional Account Manager in exchange for some equity?",
@@ -3427,7 +3455,7 @@
   "uid": "bdbd817438d795a1"
  },
  {
-  "rank": 141,
+  "rank": 142,
   "source": "reddit/r/indiehackers",
   "source_id": "1xmuhn4",
   "title": "I left my CTO job and built an audience before a product. 2 of my first 3 products still made nothing.",
@@ -3450,7 +3478,7 @@
   "uid": "23144c354f31ec4b"
  },
  {
-  "rank": 142,
+  "rank": 143,
   "source": "reddit/r/SaaS",
   "source_id": "1xsrh2b",
   "title": "My new SaaS reached $1200 MRR!!",
@@ -3473,7 +3501,7 @@
   "uid": "2852f938e6b96222"
  },
  {
-  "rank": 143,
+  "rank": 144,
   "source": "hackernews/thread",
   "source_id": "50311023",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3498,7 +3526,7 @@
   "uid": "9c8b2d1bb5b02ea7"
  },
  {
-  "rank": 144,
+  "rank": 145,
   "source": "rss/medium_saas",
   "source_id": "https://medium.com/p/ec81a22fc1a7",
   "title": "How we got to $1,149 MRR, without spending on ads",
@@ -3521,7 +3549,7 @@
   "uid": "4daa84ce5a872e45"
  },
  {
-  "rank": 145,
+  "rank": 146,
   "source": "hackernews/comment",
   "source_id": "50027207",
   "title": "Comment on: Yes, and",
@@ -3547,7 +3575,7 @@
   "uid": "ad303622a59dd370"
  },
  {
-  "rank": 146,
+  "rank": 147,
   "source": "rss/medium_indie_hackers",
   "source_id": "https://medium.com/p/f21fa35c599c",
   "title": "He Built Readers for 12 Years. His AI Blog Tool Hit $2K MRR in a Week, Now $29K a Month",
@@ -3570,7 +3598,7 @@
   "uid": "ae9deee636dce17e"
  },
  {
-  "rank": 147,
+  "rank": 148,
   "source": "reddit/r/SaaS",
   "source_id": "1xblvsx",
   "title": "From 0 to €1k MRR: How fixing my SEO funnel turned my free D&D tool into a paying SaaS",
@@ -3595,7 +3623,7 @@
   "uid": "50e65bdd6af2fc12"
  },
  {
-  "rank": 148,
+  "rank": 149,
   "source": "hackernews/comment",
   "source_id": "50832822",
   "title": "Comment on: Do pricier colleges pay more? An analysis of the College Scorecard data",
@@ -3623,7 +3651,7 @@
   "uid": "1e951d72553f94b7"
  },
  {
-  "rank": 149,
+  "rank": 150,
   "source": "hackernews/comment",
   "source_id": "50300346",
   "title": "Comment on: Ask HN: Do you have side-projects that generate >$500 revenue/month?",
@@ -3649,7 +3677,7 @@
   "uid": "072b354f4498c312"
  },
  {
-  "rank": 150,
+  "rank": 151,
   "source": "devto",
   "source_id": "5115223",
   "title": "Show Me Your API Bill, Not Just Your MRR",
@@ -3677,7 +3705,7 @@
   "uid": "2d817d2ddec8c27e"
  },
  {
-  "rank": 151,
+  "rank": 152,
   "source": "hackernews/comment",
   "source_id": "50048217",
   "title": "Comment on: Two Steam games made $560K but the co-creator took home $15K/year",
